@@ -2635,14 +2635,34 @@
             try {
               const res = await this.api.triggerGithubFullBackup("chinese");
               if (res.ok) alert("全量题库、复习进度与收藏夹已成功备份至 GitHub！");
-              else alert(`备份失败：${res.error || "请检查 Worker 配置与 GitHub Token"}`);
+              else alert(`备份失败：${res.error || "请检查 GitHub Token 配置"}`);
             } finally {
               btn.disabled = false;
               btn.textContent = "立即全量备份至 GitHub";
             }
           });
-        }
 
+          // 👇 新增的：从 GitHub 恢复数据的按钮事件 👇
+          document.getElementById("btn-restore-github").addEventListener("click", async (e) => {
+            if (!confirm("⚠️ 警告：恢复数据将覆盖你当前的本地学习进度！确定要继续吗？")) return;
+            
+            const btn = e.target;
+            btn.disabled = true;
+            btn.textContent = "正在从 GitHub 拉取...";
+            try {
+              const res = await this.api.restoreFromGithub("chinese");
+              if (res.ok) {
+                alert(`✅ 成功从 GitHub 恢复了 ${res.count} 张卡片及进度！App 将自动刷新。`);
+                setTimeout(() => window.location.reload(), 1000); // 刷新页面重新加载数据
+              } else {
+                alert(`❌ 恢复失败：${res.error}`);
+              }
+            } finally {
+              btn.disabled = false;
+              btn.textContent = "从 GitHub 恢复数据";
+            }
+          });
+        } // 👈 这是 bindEvents() 方法的结束大括号，保留它！
         switchView(viewName) {
           this.activeView = viewName;
           document.querySelectorAll(".nav-tab").forEach(t => t.classList.toggle("active", t.dataset.view === viewName));

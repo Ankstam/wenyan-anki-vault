@@ -1,7 +1,6 @@
 [
   {
     "id": "jp_001",
-    "subject": "japanese",
     "subdeck": "N5核心词汇",
     "sentence": "{{大}}きい",
     "target": "大",
@@ -19,20 +18,19 @@
       "新的"
     ],
     "source": "大きい（おおきい）",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
-    "lapses": 0,
-    "correct_count": 0,
+    "lapses": 1,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
     "id": "jp_002",
-    "subject": "japanese",
     "subdeck": "N5核心词汇",
     "sentence": "{{小}}さい",
     "target": "小",
@@ -50,20 +48,19 @@
       "旧的"
     ],
     "source": "小さい（ちいさい）",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
-    "starred": 0,
+    "starred": 1,
     "reps": 0,
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
     "id": "jp_003",
-    "subject": "japanese",
     "subdeck": "N5核心词汇",
     "sentence": "{{学}}生",
     "target": "学",
@@ -81,7 +78,7 @@
       "医生"
     ],
     "source": "学生（がくせい）",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -89,7 +86,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   }
 ]

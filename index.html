@@ -577,6 +577,44 @@
       </div>
     </div>
 
+        <!-- 弹窗 3：编辑卡片 -->
+    <div id="modal-edit-card" class="modal-overlay hidden">
+      <div class="modal-card" style="gap: 10px;">
+        <div class="panel-header-row">
+          <h3 class="panel-title">修改卡片</h3>
+          <button id="btn-close-edit" class="mini-btn">取消</button>
+        </div>
+        <input type="hidden" id="edit-card-id" />
+        <div class="form-group">
+          <label>例句 (请用 {{词}} 标注目标词)</label>
+          <input id="edit-card-sentence" type="text" class="form-control" />
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>目标词</label>
+            <input id="edit-card-target" type="text" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label>词性</label>
+            <input id="edit-card-pos" type="text" class="form-control" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>意思</label>
+          <input id="edit-card-meaning" type="text" class="form-control" />
+        </div>
+        <div class="form-group">
+          <label>干扰项 (格式: 词性|意思，多个用 / 隔开)</label>
+          <input id="edit-card-distractors" type="text" class="form-control" />
+        </div>
+        <div class="form-group">
+          <label>出处与译文 (可选)</label>
+          <input id="edit-card-source" type="text" class="form-control" />
+        </div>
+        <button id="btn-save-edit" class="primary-action-btn" style="margin-top:10px;">保存修改</button>
+      </div>
+    </div>
+
     <!-- 视图 3：一词多义无例句盲选页面 -->
     <main id="view-polysemy" class="view-container">
       <div class="deck-bar">
@@ -2451,12 +2489,16 @@
                   </div>
                   <div class="starred-item-sub">${c.pos}｜${c.meaning}（${c.subdeck}）</div>
                 </div>
-                <button class="star-btn ${c.starred ? "starred" : ""}" data-toggle-star="${c.id}" title="收藏/取消">${c.starred ? "★" : "☆"}</button>
+                            <div style="display:flex; flex-direction:column; gap:4px; align-items:flex-end;">
+                  <button class="star-btn ${c.starred ? "starred" : ""}" data-toggle-star="${c.id}" title="收藏/取消" style="padding:0; font-size:20px;">${c.starred ? "★" : "☆"}</button>
+                  <button class="mini-btn" data-edit-card="${c.id}" style="padding:2px 6px; font-size:11px; background:rgba(26,115,232,0.14); color:#1456b8;">编辑</button>
+                  <button class="mini-btn" data-del-card="${c.id}" style="padding:2px 6px; font-size:11px; background:rgba(217,83,79,0.14); color:#d9534f;">删除</button>
+                </div>
               </div>
             `;
           }).join("");
 
-          box.querySelectorAll("[data-toggle-star]").forEach(btn => {
+               box.querySelectorAll("[data-toggle-star]").forEach(btn => {
             btn.addEventListener("click", async () => {
               const card = this.allCards.find(c => c.id === btn.dataset.toggleStar);
               if (card) {
@@ -2467,7 +2509,45 @@
               }
             });
           });
-        }
+
+          // 👇 新增的：删除按钮事件
+          box.querySelectorAll("[data-del-card]").forEach(btn => {
+            btn.addEventListener("click", () => {
+              const cardId = btn.dataset.delCard;
+              if (!confirm("确定要永久删除这张卡片吗？此操作无法撤销！")) return;
+              
+              // 1. 更新内存
+              this.allCards = this.allCards.filter(c => c.id !== cardId);
+              // 2. 更新本地存储的题库
+              let cards = JSON.parse(SafeStore.get(STORAGE_KEYS.CARDS) || "[]");
+              cards = cards.filter(c => c.id !== cardId);
+              SafeStore.set(STORAGE_KEYS.CARDS, JSON.stringify(cards));
+              // 3. 清除本地存储的进度
+              let progMap = JSON.parse(SafeStore.get(STORAGE_KEYS.PROGRESS) || "{}");
+              delete progMap[cardId];
+              SafeStore.set(STORAGE_KEYS.PROGRESS, JSON.stringify(progMap));
+
+              this.renderAllCardsList();
+              this.reloadCards(); // 刷新所有页面的数据
+            });
+          });
+
+          // 👇 新增的：编辑按钮事件（打开弹窗并填充数据）
+          box.querySelectorAll("[data-edit-card]").forEach(btn => {
+            btn.addEventListener("click", () => {
+              const card = this.allCards.find(c => c.id === btn.dataset.editCard);
+              if (!card) return;
+              document.getElementById("edit-card-id").value = card.id;
+              document.getElementById("edit-card-sentence").value = card.sentence;
+              document.getElementById("edit-card-target").value = card.target;
+              document.getElementById("edit-card-pos").value = card.pos;
+              document.getElementById("edit-card-meaning").value = card.meaning;
+              document.getElementById("edit-card-distractors").value = (card.distractors || []).join("/");
+              document.getElementById("edit-card-source").value = card.source || "";
+              document.getElementById("modal-edit-card").classList.remove("hidden");
+            });
+          });
+        } // 👈 这是 renderAllCardsList 的结束括号
 
         renderStarredList() {
           const starred = this.allCards.filter(c => Boolean(c.starred));
@@ -2672,6 +2752,53 @@
               btn.disabled = false;
               btn.textContent = "从 GitHub 恢复数据";
             }
+          });
+                    // 👇 新增：关闭编辑弹窗的按钮事件
+          document.getElementById("btn-close-edit").addEventListener("click", () => {
+            document.getElementById("modal-edit-card").classList.add("hidden");
+          });
+          
+          // 👇 新增：保存编辑卡片事件
+          document.getElementById("btn-save-edit").addEventListener("click", () => {
+            const id = document.getElementById("edit-card-id").value;
+            const sentence = document.getElementById("edit-card-sentence").value.trim();
+            const target = document.getElementById("edit-card-target").value.trim();
+            const pos = document.getElementById("edit-card-pos").value.trim();
+            const meaning = document.getElementById("edit-card-meaning").value.trim();
+            const distractorsStr = document.getElementById("edit-card-distractors").value.trim();
+            const source = document.getElementById("edit-card-source").value.trim();
+
+            if (!sentence || !target || !pos || !meaning) {
+              alert("例句、目标词、词性、意思不能为空！");
+              return;
+            }
+
+            const newDistractors = distractorsStr ? distractorsStr.split("/").map(s => s.trim()).filter(Boolean) : [];
+
+            // 1. 更新内存中的数据
+            const cardIndex = this.allCards.findIndex(c => c.id === id);
+            if (cardIndex > -1) {
+              this.allCards[cardIndex] = {
+                ...this.allCards[cardIndex],
+                sentence, target, pos, meaning, source, distractors: newDistractors
+              };
+            }
+
+            // 2. 更新本地题库存储
+            let cards = JSON.parse(SafeStore.get(STORAGE_KEYS.CARDS) || "[]");
+            const storageIndex = cards.findIndex(c => c.id === id);
+            if (storageIndex > -1) {
+              cards[storageIndex] = {
+                ...cards[storageIndex],
+                sentence, target, pos, meaning, source, distractors: newDistractors
+              };
+              SafeStore.set(STORAGE_KEYS.CARDS, JSON.stringify(cards));
+            }
+
+            document.getElementById("modal-edit-card").classList.add("hidden");
+            alert("✅ 卡片已修改！记得去设置里备份同步一下数据。");
+            this.renderAllCardsList(); // 刷新当前列表
+            this.reloadCards(); // 刷新新学和复习队列
           });
         } // 👈 这是 bindEvents() 方法的结束大括号，保留它！
         switchView(viewName) {

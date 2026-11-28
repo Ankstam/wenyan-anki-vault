@@ -656,7 +656,7 @@
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
-    "lapses": 0,
+    "lapses": 1,
     "correct_count": 0,
     "relearn_priority": 0
   },
@@ -672,7 +672,7 @@
       "副词|才、于是、就、竟然"
     ],
     "source": "《陈涉世家》｜应当立为皇帝的人是公子扶苏",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -680,7 +680,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
@@ -704,7 +704,7 @@
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
-    "lapses": 0,
+    "lapses": 1,
     "correct_count": 0,
     "relearn_priority": 0
   },
@@ -731,7 +731,7 @@
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
-    "lapses": 0,
+    "lapses": 1,
     "correct_count": 0,
     "relearn_priority": 0
   },

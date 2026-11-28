@@ -136,7 +136,7 @@
       "语气副词|大概、难道、还是"
     ],
     "source": "《师说》｜他懂得道理本来就比我早",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -144,7 +144,7 @@
     "ease_factor": 2.3,
     "due_at": 0,
     "lapses": 1,
-    "correct_count": 4,
+    "correct_count": 5,
     "relearn_priority": 1795906706165
   },
   {
@@ -903,7 +903,7 @@
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
-    "lapses": 0,
+    "lapses": 1,
     "correct_count": 0,
     "relearn_priority": 0
   },
@@ -921,7 +921,7 @@
       "判断动词|是"
     ],
     "source": "《劝学》｜木材经过墨线量过就变直",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -929,7 +929,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
@@ -946,7 +946,7 @@
       "判断动词|是"
     ],
     "source": "《寡人之于国也》｜那么就不要指望百姓比邻国多",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -954,7 +954,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
@@ -970,7 +970,7 @@
       "判断动词|是"
     ],
     "source": "《师说》｜对于他自己，却以从师学习为耻",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -978,7 +978,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {

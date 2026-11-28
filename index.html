@@ -2689,7 +2689,6 @@
             this.refreshActiveUI();
           }
         }
-
         renderSettingsPanel() {
           const targetInput = document.getElementById("set-mastery-target");
           const gapInput = document.getElementById("set-requeue-gap");
@@ -2697,14 +2696,13 @@
           const revModeSelect = document.getElementById("set-review-mode");
           const revChoiceInput = document.getElementById("set-rev-choice-count");
           const revBlurInput = document.getElementById("set-rev-blur-count");
-          const workerInput = document.getElementById("set-worker-url");
+          // 这里不再找 workerInput，因为 HTML 里已经删了
 
           targetInput.value = this.rules.mastery_target;
           gapInput.value = Math.max(3, this.rules.requeue_gap || 3);
           revModeSelect.value = this.rules.review_mode || "classic";
           revChoiceInput.value = typeof this.rules.review_choice_count === "number" ? this.rules.review_choice_count : 1;
           revBlurInput.value = typeof this.rules.review_blur_count === "number" ? this.rules.review_blur_count : 1;
-          workerInput.value = this.api.getWorkerUrl();
 
           const renderRows = () => {
             const count = Math.max(1, Math.min(8, parseInt(targetInput.value, 10) || 4));
@@ -2759,14 +2757,8 @@
             this.startNewStudySession();
             alert("阶梯与复习配置已更新！");
           });
-
-          document.getElementById("btn-save-endpoint").addEventListener("click", async () => {
-            this.api.setWorkerUrl(workerInput.value);
-            await this.reloadCards();
-            alert("后端地址已保存并完成同步！");
-          });
-        }
-      }
+        } // 👈 这是 renderSettingsPanel 方法结束的括号
+      }   // 👈 ⚠️ 必须要加上这个！这是用来闭合 class App 的！
 
       window.addEventListener("DOMContentLoaded", () => new App());
     })();

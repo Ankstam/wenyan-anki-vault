@@ -1022,12 +1022,14 @@
         }
 
         async syncProgress(updates, subject = "chinese", syncGithub = false) {
+          // 1. 正常把进度保存到本地
           const progMap = JSON.parse(SafeStore.get(STORAGE_KEYS.PROGRESS) || "{}");
           updates.forEach(u => {
             progMap[u.card_id] = { ...(progMap[u.card_id] || {}), ...u };
           });
           SafeStore.set(STORAGE_KEYS.PROGRESS, JSON.stringify(progMap));
 
+          // 2. 如果配置了 Worker，走 Worker (你目前没有配，所以会跳过)
           const workerUrl = this.getWorkerUrl();
           if (workerUrl) {
             await fetch(`${workerUrl}/api/progress`, {
@@ -1035,6 +1037,11 @@
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({ updates, subject, syncGithub })
             }).catch(() => {});
+          }
+
+          // 3. ⚠️ 最关键的新增部分：如果是用户手动点“同步进度至 GitHub”，直接调用直连备份！
+          if (syncGithub) {
+            await this.triggerGithubFullBackup(subject);
           }
         }
         async triggerGithubFullBackup(subject = "chinese") {

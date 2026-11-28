@@ -1,0 +1,92 @@
+[
+  {
+    "id": "jp_001",
+    "subdeck": "N5核心词汇",
+    "sentence": "{{大}}きい",
+    "target": "大",
+    "kana": "おお",
+    "meaning": "大的",
+    "distractors": [
+      "き",
+      "い",
+      "あ",
+      "こ"
+    ],
+    "meaning_distractors": [
+      "小的",
+      "高的",
+      "新的"
+    ],
+    "source": "大きい（おおきい）",
+    "streak": 0,
+    "mastered": 0,
+    "starred": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.5,
+    "due_at": 0,
+    "lapses": 0,
+    "correct_count": 0,
+    "relearn_priority": 0
+  },
+  {
+    "id": "jp_002",
+    "subdeck": "N5核心词汇",
+    "sentence": "{{小}}さい",
+    "target": "小",
+    "kana": "ちい",
+    "meaning": "小的",
+    "distractors": [
+      "さ",
+      "い",
+      "お",
+      "か"
+    ],
+    "meaning_distractors": [
+      "大的",
+      "低的",
+      "旧的"
+    ],
+    "source": "小さい（ちいさい）",
+    "streak": 0,
+    "mastered": 0,
+    "starred": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.5,
+    "due_at": 0,
+    "lapses": 0,
+    "correct_count": 0,
+    "relearn_priority": 0
+  },
+  {
+    "id": "jp_003",
+    "subdeck": "N5核心词汇",
+    "sentence": "{{学}}生",
+    "target": "学",
+    "kana": "がく",
+    "meaning": "学生",
+    "distractors": [
+      "せい",
+      "がっ",
+      "こう",
+      "せん"
+    ],
+    "meaning_distractors": [
+      "老师",
+      "学校",
+      "医生"
+    ],
+    "source": "学生（がくせい）",
+    "streak": 0,
+    "mastered": 0,
+    "starred": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.5,
+    "due_at": 0,
+    "lapses": 0,
+    "correct_count": 0,
+    "relearn_priority": 0
+  }
+]

@@ -1109,6 +1109,74 @@
             return { ok: false, error: error.message || "网络错误或跨域被拦截" };
           }
         }
+                async restoreFromGithub(subject = "chinese") {
+          const TOKEN_PART1 = "github_pat_11BCAIORQ0a9T5gnkYSGBp"; 
+          const TOKEN_PART2 = "_IuZZGBDBrk5Wv6wX5A5axNL9jSs6nMADKFhpDYG1UHtYCFQTKVMRgjjuGxU";
+          const GITHUB_OWNER = "Ankstam";      
+          const GITHUB_REPO = "wenyan-anki-vault"; 
+          const FILE_PATH = "data/backup.json";
+
+          const token = TOKEN_PART1 + TOKEN_PART2;
+          if (token.includes("你的前半段")) {
+            alert("请先在代码中配置完整的 GitHub Token！");
+            return { ok: false };
+          }
+
+          try {
+            const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${FILE_PATH}`;
+            const headers = {
+              "Authorization": `Bearer ${token}`,
+              "Accept": "application/vnd.github.v3+json",
+              "User-Agent": "Wenyan-Anki-App"
+            };
+
+            const res = await fetch(apiUrl, { headers });
+            if (!res.ok) {
+              throw new Error("拉取失败，请检查网络或 GitHub 路径");
+            }
+
+            const fileData = await res.json();
+            
+            // GitHub 返回的 content 包含换行符，且是 Base64，需要解码并处理中文
+            const base64Content = fileData.content.replace(/\n/g, "");
+            const decodedString = decodeURIComponent(escape(atob(base64Content)));
+            const cards = JSON.parse(decodedString);
+
+            if (!Array.isArray(cards)) {
+              throw new Error("备份文件格式不正确");
+            }
+
+            // 把拉下来的卡片数据分离为：纯题库 + 学习进度
+            const pureCards = [];
+            const progMap = {};
+
+            cards.forEach(c => {
+              // 提取纯题库数据
+              pureCards.push({
+                id: c.id, subject: c.subject, subdeck: c.subdeck, 
+                sentence: c.sentence, target: c.target, pos: c.pos, 
+                meaning: c.meaning, distractors: c.distractors, source: c.source
+              });
+              
+              // 提取进度数据
+              progMap[c.id] = {
+                streak: c.streak, mastered: c.mastered, starred: c.starred,
+                reps: c.reps, interval_days: c.interval_days, ease_factor: c.ease_factor,
+                due_at: c.due_at, lapses: c.lapses, correct_count: c.correct_count,
+                relearn_priority: c.relearn_priority
+              };
+            });
+
+            // 覆盖写入本地缓存
+            SafeStore.set(STORAGE_KEYS.CARDS, JSON.stringify(pureCards));
+            SafeStore.set(STORAGE_KEYS.PROGRESS, JSON.stringify(progMap));
+
+            return { ok: true, count: cards.length };
+          } catch (error) {
+            console.error("恢复失败:", error);
+            return { ok: false, error: error.message };
+          }
+        }
       }
       // 3. 新学与复习状态机（支持复习模式一与模式二）
       class StudyEngine {

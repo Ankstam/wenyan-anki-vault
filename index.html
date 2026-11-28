@@ -1215,16 +1215,18 @@
           }
 
           const unmastered = cardsPool.filter(c => !c.mastered);
-          const source = unmastered.length > 0 ? unmastered : cardsPool;
-
+          
           if (unmastered.length === 0) {
-            source.forEach(c => {
-              c.streak = 0;
-              c.mastered = 0;
-            });
+            // 如果所有卡片都已通关，不再强行清零，直接返回空队列
+            this.queue = [];
+            this.totalTarget = 0;
+            this.completedCount = 0;
+            this.pendingUpdates = [];
+            this.nextCard();
+            return;
           }
 
-          const sortedSource = [...source].sort((a, b) => (b.relearn_priority || 0) - (a.relearn_priority || 0));
+          const sortedSource = [...unmastered].sort((a, b) => (b.relearn_priority || 0) - (a.relearn_priority || 0));
           const selected = sortedSource.slice(0, sessionLimit);
 
           this.queue = [...selected];
@@ -2659,8 +2661,10 @@
             try {
               const res = await this.api.restoreFromGithub("chinese");
               if (res.ok) {
-                alert(`✅ 成功从 GitHub 恢复了 ${res.count} 张卡片及进度！App 将自动刷新。`);
-                setTimeout(() => window.location.reload(), 1000); // 刷新页面重新加载数据
+                alert(`✅ 成功从 GitHub 恢复了 ${res.count} 张卡片及进度！`);
+                // 不用 reload，直接重新加载数据并跳到复习页，最稳定
+                await this.reloadCards();
+                this.switchView("review");
               } else {
                 alert(`❌ 恢复失败：${res.error}`);
               }

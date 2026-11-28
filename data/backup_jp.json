@@ -18,15 +18,15 @@
       "新的"
     ],
     "source": "大きい（おおきい）",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
     "interval_days": 0,
     "ease_factor": 2.5,
     "due_at": 0,
-    "lapses": 0,
-    "correct_count": 0,
+    "lapses": 1,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
@@ -48,7 +48,7 @@
       "旧的"
     ],
     "source": "小さい（ちいさい）",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -56,7 +56,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   },
   {
@@ -78,7 +78,7 @@
       "医生"
     ],
     "source": "学生（がくせい）",
-    "streak": 0,
+    "streak": 1,
     "mastered": 0,
     "starred": 0,
     "reps": 0,
@@ -86,7 +86,7 @@
     "ease_factor": 2.5,
     "due_at": 0,
     "lapses": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "relearn_priority": 0
   }
 ]

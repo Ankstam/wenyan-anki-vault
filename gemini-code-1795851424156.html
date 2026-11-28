@@ -1,0 +1,2630 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>文言实虚词 · 阶梯记忆与科学复习</title>
+  <style>
+    :root {
+      --bg-top: #bfd3cd;
+      --bg-mid: #cddcd7;
+      --bg-bot: #dce6e2;
+      --card-bg: rgba(255, 255, 255, 0.54);
+      --card-hover: rgba(255, 255, 255, 0.78);
+      --card-correct: #7bc4a8;
+      --card-wrong: #e69d9d;
+      --text-main: #1f2926;
+      --text-sub: #5c6d68;
+      --accent-green: #1f9d74;
+      --accent-red: #d9534f;
+      --accent-amber: #d9822b;
+      --highlight-bg: rgba(31, 157, 116, 0.18);
+      --radius-lg: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Serif SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(165deg, var(--bg-top) 0%, var(--bg-mid) 50%, var(--bg-bot) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 560px;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      padding: 10px 16px 18px;
+      position: relative;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 42px;
+      margin-bottom: 8px;
+      gap: 6px;
+    }
+
+    .top-row-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .top-left { display: flex; align-items: center; gap: 6px; }
+    .progress-text { font-size: 15px; font-weight: 700; color: var(--text-sub); }
+    .stage-pill {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.55);
+      color: var(--text-sub);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .fullscreen-btn {
+      background: rgba(255, 255, 255, 0.52);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 8px;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-sub);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .fullscreen-btn:hover { background: rgba(255, 255, 255, 0.8); color: var(--text-main); }
+
+    .top-right { display: flex; align-items: center; gap: 2px; }
+
+    .star-btn {
+      background: none;
+      border: none;
+      font-size: 22px;
+      color: var(--text-sub);
+      cursor: pointer;
+      padding: 2px 6px;
+      line-height: 1;
+      transition: transform 0.12s ease;
+    }
+    .star-btn:active { transform: scale(1.2); }
+    .star-btn.starred { color: #e09f1f; }
+
+    .nav-tab {
+      background: transparent;
+      border: none;
+      padding: 5px 7px;
+      font-size: 13px;
+      color: var(--text-sub);
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+      position: relative;
+      white-space: nowrap;
+    }
+    .nav-tab.active {
+      background: rgba(255, 255, 255, 0.68);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    @media (max-width: 540px) {
+      .top-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+      }
+      .top-row-main {
+        width: 100%;
+      }
+      .top-right {
+        width: 100%;
+        justify-content: space-between;
+        background: rgba(255, 255, 255, 0.28);
+        padding: 3px 4px;
+        border-radius: 10px;
+      }
+      .nav-tab {
+        flex: 1;
+        text-align: center;
+        padding: 5px 2px;
+        font-size: 12.5px;
+      }
+    }
+
+    .due-badge {
+      display: inline-block;
+      background: var(--accent-red);
+      color: #fff;
+      font-size: 10px;
+      padding: 0 4px;
+      border-radius: 99px;
+      margin-left: 2px;
+      vertical-align: top;
+    }
+
+    .view-container { display: none; flex: 1; flex-direction: column; }
+    .view-container.active { display: flex; }
+
+    .deck-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill-select {
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 13px;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .session-limit-box { display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--text-sub); }
+    .session-limit-box input {
+      width: 40px; text-align: center; border: none; border-radius: 6px;
+      padding: 4px; background: rgba(255, 255, 255, 0.65); font-weight: 600;
+    }
+
+    .mini-btn {
+      background: rgba(31, 157, 116, 0.16);
+      color: #156d50;
+      border: none;
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mini-btn:hover { background: rgba(31, 157, 116, 0.25); }
+
+    .card-stage { flex: 1; display: flex; flex-direction: column; }
+    .sentence-hero { margin: 4px 0 10px; }
+    .target-badge {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--text-sub);
+      background: rgba(255, 255, 255, 0.5);
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 8px;
+    }
+
+    .classical-sentence { font-size: 24px; font-weight: 700; line-height: 1.5; color: var(--text-main); }
+    .classical-sentence mark.target-word {
+      background: var(--highlight-bg);
+      color: #0e6b4d;
+      padding: 0 5px;
+      border-radius: 6px;
+      border-bottom: 2px solid var(--accent-green);
+    }
+
+    .sub-prompt-tip { font-size: 13px; color: var(--text-sub); margin: 6px 0 10px; }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin: auto 0;
+      padding: 4px 0;
+    }
+    .option-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      min-height: 78px;
+      padding: 16px 20px;
+      cursor: pointer;
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+    .option-card:active { transform: scale(0.99); }
+    .option-card:hover { background: var(--card-hover); }
+    .option-card.selected {
+      background: rgba(31, 157, 116, 0.18);
+      border-color: var(--accent-green);
+    }
+    .option-card.correct { background: var(--card-correct); color: #10382a; border-color: #156d50; }
+    .option-card.wrong { background: var(--card-wrong); color: #4a1515; border-color: var(--accent-red); }
+    .option-card-pos {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+      line-height: 1.2;
+    }
+    .option-card.correct .option-card-pos { color: #164b39; }
+    .option-card.wrong .option-card-pos { color: #631d1d; }
+    .option-card-meaning {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .option-pos-tag {
+      display: inline-block;
+      font-size: 12px;
+      background: rgba(31, 41, 38, 0.08);
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin-right: 6px;
+      font-weight: 700;
+    }
+
+    .blur-box { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .blur-bar {
+      height: 22px; border-radius: 6px; width: 68%;
+      background: linear-gradient(90deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.18) 100%);
+    }
+    .blur-bar.short { width: 46%; }
+
+    .context-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-top: 12px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .bottom-bar {
+      margin-top: auto;
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* 对齐第3张参考图：无白框的简洁居中文字与底色条按钮 */
+    .bottom-action {
+      flex: 1;
+      min-height: 48px;
+      background: none;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 16px;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+    .bottom-action:active { opacity: 0.65; transform: scale(0.98); }
+    .bottom-action .sub-hint { font-size: 11px; font-weight: 500; color: var(--text-sub); }
+    .bottom-action .indicator { width: 15px; height: 3.5px; border-radius: 99px; }
+    .indicator.green { background: var(--accent-green); }
+    .indicator.red { background: var(--accent-red); }
+
+    /* 弹窗遮罩（排程监控 & 复习统计图表） */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 34, 31, 0.42);
+      backdrop-filter: blur(4px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      z-index: 999;
+    }
+    .modal-card {
+      width: 100%;
+      max-width: 520px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #e4edea;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .schedule-list { display: flex; flex-direction: column; gap: 6px; max-height: 55vh; overflow-y: auto; }
+    .schedule-item {
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .due-tag-ready { color: var(--accent-red); font-weight: 700; }
+    .due-tag-wait { color: #156d50; font-weight: 600; }
+
+    /* 统计图表卡片样式 */
+    .stat-section {
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .stat-section-title { font-size: 14px; font-weight: 700; color: var(--text-main); }
+    .donut-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .donut-legend { display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 6px;
+    }
+    .bar-chart-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    /* 多义盲考字头展示 */
+    .polysemy-word-hero {
+      text-align: center;
+      padding: 14px 12px;
+      background: rgba(255, 255, 255, 0.45);
+      border-radius: var(--radius-lg);
+      margin-bottom: 10px;
+    }
+    .polysemy-big-char {
+      font-size: 40px;
+      font-weight: 800;
+      color: #0e6b4d;
+      line-height: 1.2;
+    }
+
+    .starred-list { display: flex; flex-direction: column; gap: 10px; max-height: 64vh; overflow-y: auto; }
+    .starred-item {
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .starred-item-main { font-size: 14px; line-height: 1.5; }
+    .starred-item-sub { font-size: 12px; color: var(--text-sub); margin-top: 4px; }
+    .card-status-tag {
+      display: inline-block;
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: rgba(31, 157, 116, 0.14);
+      color: #156d50;
+      margin-left: 6px;
+      font-weight: 600;
+    }
+    .filter-bar { display: flex; gap: 8px; }
+    .filter-bar input { flex: 1; }
+
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .panel-header-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .btn-group-inline, .btn-group-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .btn-group-row > button { flex: 1; }
+    .panel-title { font-size: 17px; font-weight: 700; }
+    .panel-subtitle { font-size: 15px; font-weight: 600; }
+    .hint-text { font-size: 12px; color: var(--text-sub); line-height: 1.5; }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 460px) { .form-grid { grid-template-columns: 1fr; } }
+    .form-group { display: flex; flex-direction: column; gap: 5px; }
+    .form-group label { font-size: 12px; font-weight: 600; color: var(--text-sub); }
+    .form-control {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 13px;
+      outline: none;
+    }
+    .mono-text { font-family: ui-monospace, Menlo, Consolas, monospace; line-height: 1.5; }
+    .delimiter-row { display: flex; gap: 6px; }
+
+    .example-box {
+      background: rgba(31, 157, 116, 0.08);
+      border: 1px solid rgba(31, 157, 116, 0.25);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .example-header { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 600; color: #156d50; }
+    .field-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+    .field-tag { background: rgba(255, 255, 255, 0.84); padding: 2px 6px; border-radius: 5px; font-size: 11px; }
+    .example-code { background: rgba(255, 255, 255, 0.74); padding: 7px; border-radius: 6px; font-size: 12px; overflow-x: auto; white-space: pre; }
+
+    .preview-wrapper { border-radius: 10px; background: rgba(255, 255, 255, 0.74); padding: 8px; }
+    .table-scroll { overflow-x: auto; margin-top: 6px; }
+    .preview-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .preview-table th, .preview-table td { border-bottom: 1px solid rgba(0, 0, 0, 0.08); padding: 5px 7px; text-align: left; white-space: nowrap; }
+    .preview-table tr.row-error { background: rgba(217, 83, 79, 0.16); color: #8b1e1b; }
+
+    .primary-action-btn {
+      background: var(--accent-green); color: #fff; border: none; border-radius: 11px;
+      padding: 11px; font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .secondary-btn {
+      background: rgba(255, 255, 255, 0.84); color: var(--text-main); border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 11px; padding: 10px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .stages-config-list { display: flex; flex-direction: column; gap: 8px; }
+    .stage-config-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: rgba(255, 255, 255, 0.68); padding: 8px 10px; border-radius: 9px; font-size: 13px;
+    }
+    .divider { border: none; border-top: 1px solid rgba(0, 0, 0, 0.08); margin: 4px 0; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部导航与星标 -->
+    <header class="top-bar">
+      <div class="top-row-main">
+        <div class="top-left">
+          <span id="progress-counter" class="progress-text">0/15</span>
+          <span id="stage-badge" class="stage-pill">第1阶</span>
+          <button id="btn-fullscreen" class="fullscreen-btn" title="切换全屏">全屏</button>
+        </div>
+        <button id="btn-star-card" class="star-btn" title="收藏当前卡片">☆</button>
+      </div>
+      <div class="top-right">
+        <button class="nav-tab active" data-view="study">新学</button>
+        <button class="nav-tab" data-view="review">复习<span id="due-badge" class="due-badge hidden">0</span></button>
+        <button class="nav-tab" data-view="polysemy">多义考</button>
+        <button class="nav-tab" data-view="all">全部</button>
+        <button class="nav-tab" data-view="starred">收藏</button>
+        <button class="nav-tab" data-view="import">导入</button>
+        <button class="nav-tab" data-view="settings">设置</button>
+      </div>
+    </header>
+
+    <!-- 视图 1：新学主界面 -->
+    <main id="view-study" class="view-container active">
+      <div class="deck-bar">
+        <select id="select-subdeck" class="pill-select"></select>
+        <div class="session-limit-box">
+          <span>新学</span>
+          <input id="input-session-size" type="number" min="1" max="100" value="15" />
+          <span>张</span>
+          <button id="btn-restart-session" class="mini-btn">重新开始</button>
+        </div>
+      </div>
+      <section id="card-stage" class="card-stage"></section>
+      <footer id="bottom-action-bar" class="bottom-bar"></footer>
+    </main>
+
+    <!-- 视图 2：科学间隔复习界面 -->
+    <main id="view-review" class="view-container">
+      <div class="deck-bar">
+        <div style="display:flex; align-items:center; gap:6px;">
+          <select id="review-mode-quick" class="pill-select" style="padding:4px 8px; font-size:12px;">
+            <option value="classic">模式一：经典自测</option>
+            <option value="ladder">模式二：阶梯巩固</option>
+          </select>
+          <span id="review-summary-text" class="hint-text"></span>
+        </div>
+        <div class="btn-group-inline">
+          <button id="btn-open-monitor" class="mini-btn">排程(<span id="review-pool-count">0</span>)</button>
+          <button id="btn-open-stats" class="mini-btn" style="background:rgba(26,115,232,0.14);color:#1456b8;">统计</button>
+          <button id="btn-simulate-day" class="mini-btn" style="background:rgba(217,130,43,0.18);color:#9a5510;">快进1天</button>
+          <button id="btn-start-review" class="mini-btn">刷新</button>
+        </div>
+      </div>
+      <section id="review-stage" class="card-stage"></section>
+      <footer id="review-bottom-bar" class="bottom-bar"></footer>
+    </main>
+
+    <!-- 弹窗 1：SM-2 复习算法实时排程监控 -->
+    <div id="modal-monitor" class="modal-overlay hidden">
+      <div class="modal-card">
+        <div class="panel-header-row">
+          <h3 class="panel-title">SM-2 复习算法实时排程监控</h3>
+          <button id="btn-close-monitor" class="mini-btn">关闭</button>
+        </div>
+        <p class="hint-text">展示所有已通过新学4阶并进入科学复习池的卡片到期时间与记忆稳定度。</p>
+        <div id="review-schedule-list" class="schedule-list"></div>
+      </div>
+    </div>
+
+    <!-- 弹窗 2：复习统计与可视化图表 -->
+    <div id="modal-stats" class="modal-overlay hidden">
+      <div class="modal-card">
+        <div class="panel-header-row">
+          <h3 class="panel-title">学习与复习统计图表</h3>
+          <button id="btn-close-stats" class="mini-btn">关闭</button>
+        </div>
+        <div id="stats-content-box" style="display:flex; flex-direction:column; gap:12px;"></div>
+      </div>
+    </div>
+
+    <!-- 视图 3：一词多义无例句盲选页面 -->
+    <main id="view-polysemy" class="view-container">
+      <div class="deck-bar">
+        <select id="polysemy-word-select" class="pill-select"></select>
+        <button id="btn-polysemy-next" class="mini-btn">换一题 / 重置</button>
+      </div>
+      <section id="polysemy-stage" class="card-stage"></section>
+      <footer id="polysemy-bottom-bar" class="bottom-bar"></footer>
+    </main>
+
+    <!-- 视图 4：全部卡片一览界面 -->
+    <main id="view-all" class="view-container">
+      <div class="glass-panel">
+        <div class="panel-header-row">
+          <h2 class="panel-title">全部卡片 (<span id="all-cards-count">0</span>)</h2>
+        </div>
+        <div class="filter-bar">
+          <select id="all-filter-subdeck" class="form-control"></select>
+          <input id="all-search-input" type="text" class="form-control" placeholder="搜索例句、虚实词或释义..." />
+        </div>
+        <div id="all-cards-list-box" class="starred-list"></div>
+      </div>
+    </main>
+
+    <!-- 视图 5：收藏夹、独立加强学与导出 -->
+    <main id="view-starred" class="view-container">
+      <div id="starred-list-panel" class="glass-panel">
+        <div class="panel-header-row">
+          <h2 class="panel-title">已收藏卡片 (<span id="starred-count">0</span>)</h2>
+          <div class="btn-group-inline">
+            <button id="btn-start-starred-sandbox" class="mini-btn" style="background:rgba(224,159,31,0.22);color:#8a5b00;">专项加强(不计入复习)</button>
+            <button id="btn-export-starred-txt" class="mini-btn">导出TXT</button>
+            <button id="btn-export-starred-json" class="mini-btn">导出JSON</button>
+          </div>
+        </div>
+        <p class="hint-text">点击卡片右上角「☆」即可收藏重难点虚词/实词。「专项加强」仅做二次巩固，绝不改动原卡片的 SM-2 复习进度。</p>
+        <div id="starred-list-box" class="starred-list"></div>
+      </div>
+
+      <div id="starred-sandbox-panel" class="hidden" style="flex:1; display:flex; flex-direction:column;">
+        <div class="deck-bar">
+          <span class="stage-pill" style="background:rgba(224,159,31,0.22);color:#8a5b00;">收藏专项加强 · 独立沙盒（不影响复习算法）</span>
+          <button id="btn-exit-starred-sandbox" class="mini-btn">返回收藏列表</button>
+        </div>
+        <section id="starred-sandbox-stage" class="card-stage"></section>
+        <footer id="starred-sandbox-bottom" class="bottom-bar"></footer>
+      </div>
+    </main>
+
+    <!-- 视图 6：模组化批量导入界面 -->
+    <main id="view-import" class="view-container">
+      <div class="glass-panel">
+        <h2 class="panel-title">批量导入卡片</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>1. 选择卡片模组</label>
+            <select id="imp-template" class="form-control">
+              <option value="mod_wenyan_word">文言文实词与虚词精练模组（词性+意思合并）</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>2. 所属卡片组（学科）</label>
+            <select id="imp-subject" class="form-control">
+              <option value="chinese" selected>语文（文言文）</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>3. 选择或新建卡片组子集</label>
+            <input id="imp-subdeck" type="text" class="form-control" value="常见虚词-之" />
+          </div>
+          <div class="form-group">
+            <label>4. 字段分隔符</label>
+            <div class="delimiter-row">
+              <select id="imp-delimiter-type" class="form-control">
+                <option value="\t">制表符 (Tab / Excel直接粘贴)</option>
+                <option value="|">竖线 ( | )</option>
+                <option value="::">双冒号 ( :: )</option>
+                <option value="custom">自定义符号</option>
+              </select>
+              <input id="imp-custom-delimiter" type="text" class="form-control hidden" placeholder="输入分隔符" maxlength="5" />
+            </div>
+          </div>
+        </div>
+
+        <div class="example-box">
+          <div class="example-header">
+            <span>当前模组参数顺序（严格按列对应）：</span>
+            <button id="btn-fill-example" class="mini-btn">填入示例测试</button>
+          </div>
+          <div id="imp-field-tags" class="field-tags"></div>
+          <pre id="imp-example-line" class="example-code"></pre>
+        </div>
+
+        <div class="form-group">
+          <label>5. 粘贴卡片文本（每行一张卡片）</label>
+          <textarea id="imp-raw-text" rows="5" class="form-control mono-text" placeholder="在此粘贴多行文本..."></textarea>
+        </div>
+
+        <div id="imp-preview-wrapper" class="preview-wrapper hidden">
+          <div class="preview-header"><span id="imp-preview-stat">解析预览</span></div>
+          <div class="table-scroll">
+            <table class="preview-table">
+              <thead><tr id="imp-preview-thead"></tr></thead>
+              <tbody id="imp-preview-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <button id="btn-submit-import" class="primary-action-btn">确认导入并同步至 Cloudflare & GitHub</button>
+      </div>
+    </main>
+
+    <!-- 视图 7：阶梯规则、复习模式配置与 GitHub 备份 -->
+    <main id="view-settings" class="view-container">
+      <div class="glass-panel">
+        <h2 class="panel-title">自定义记忆阶梯规则</h2>
+        <div class="form-group">
+          <label>新学累计答对目标次数（达成后自动进入科学复习池）</label>
+          <input id="set-mastery-target" type="number" min="1" max="8" value="4" class="form-control" />
+        </div>
+        <div class="form-group">
+          <label>基础间隔卡片数（第1~3次成功后自动递增为 3 / 4 / 5 张后重现）</label>
+          <input id="set-requeue-gap" type="number" min="3" max="10" value="3" class="form-control" />
+        </div>
+        <div id="set-stages-list" class="stages-config-list"></div>
+
+        <hr class="divider" />
+        <h3 class="panel-subtitle">复习模式自定义</h3>
+        <div class="form-group">
+          <label>默认复习模式</label>
+          <select id="set-review-mode" class="form-control">
+            <option value="classic">模式一：经典自测（显示答案后选熟悉 / 不熟悉）</option>
+            <option value="ladder">模式二：延续学习模式（自定义四选一与盲测次数）</option>
+          </select>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>模式二 · 「四选一」次数（可设为0）</label>
+            <input id="set-rev-choice-count" type="number" min="0" max="8" value="1" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label>模式二 · 「只显示题目不显示答案」次数（可设为0）</label>
+            <input id="set-rev-blur-count" type="number" min="0" max="8" value="1" class="form-control" />
+          </div>
+        </div>
+
+        <button id="btn-save-rules" class="primary-action-btn">保存阶梯与复习配置</button>
+
+        <hr class="divider" />
+        <h3 class="panel-subtitle">Cloudflare Worker 与 GitHub 备份</h3>
+        <div class="form-group">
+          <input id="set-worker-url" type="url" class="form-control" placeholder="https://wenyan-anki.yourname.workers.dev" />
+        </div>
+        <div class="btn-group-row">
+          <button id="btn-save-endpoint" class="secondary-btn">保存 Worker 地址</button>
+          <button id="btn-backup-github" class="primary-action-btn">立即全量备份至 GitHub</button>
+        </div>
+        <button id="btn-export-all-json" class="secondary-btn">下载全库本地 JSON 备份</button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const DAY_MS = 24 * 60 * 60 * 1000;
+      const STORAGE_KEYS = {
+        CARDS: "wy_anki_cards_v2",
+        PROGRESS: "wy_anki_progress_v2",
+        RULES: "wy_anki_rules_v2",
+        WORKER_URL: "wy_anki_worker_url"
+      };
+
+      const clone = (obj) => JSON.parse(JSON.stringify(obj));
+
+      const SafeStore = {
+        mem: {},
+        get(key) {
+          try { return localStorage.getItem(key); } catch (_) { return this.mem[key] || null; }
+        },
+        set(key, val) {
+          this.mem[key] = val;
+          try { localStorage.setItem(key, val); } catch (_) {}
+        }
+      };
+
+      const DEFAULT_TEMPLATES = {
+        module_meta: {
+          id: "mod_wenyan_word",
+          name: "文言文实词与虚词精练模组",
+          fields: [
+            { key: "sentence", label: "1.文言例句({{词}}标注)", required: true, example: "句读{{之}}不知，惑之不解" },
+            { key: "target", label: "2.目标词", required: true, example: "之" },
+            { key: "pos", label: "3.词性", required: true, example: "助词（宾语前置标志）" },
+            { key: "meaning", label: "4.意思", required: true, example: "提宾标志，不译" },
+            { key: "distractors", label: "5.干扰项(词性|意思/分隔)", required: true, example: "代词|代指句读/结构助词|的/动词|到、往" },
+            { key: "source", label: "6.出处与译文", required: false, example: "《师说》｜不通晓句读，不能解决疑惑" }
+          ]
+        },
+        templates: {
+          tpl_choice_4: {
+            name: "四选一（词性+意思一体）",
+            steps: [
+              { step_id: 1, type: "single_choice", sub_prompt: "请选择例句中标注词的【词性与意思】", allow_peek_answer: true }
+            ]
+          },
+          tpl_blur_direct: {
+            name: "模糊遮挡自测（点认识直接积累）",
+            steps: [
+              { step_id: 1, type: "blur_self_check", sub_prompt: "盲测回想标注词的【词性与意思】" }
+            ]
+          },
+          tpl_blur_reveal: {
+            name: "模糊遮挡自测 → 亮解析核对",
+            steps: [
+              { step_id: 1, type: "blur_self_check", sub_prompt: "先回想标注词的【词性与意思】" },
+              { step_id: 2, type: "reveal_card", next_button_text: "核对无误，继续" }
+            ]
+          }
+        }
+      };
+
+      const DEFAULT_RULES = {
+        default_session_size: 15,
+        requeue_gap: 3,
+        mastery_target: 4,
+        review_mode: "classic", // "classic" | "ladder"
+        review_choice_count: 1,
+        review_blur_count: 1,
+        stages: [
+          { streak: 0, template_id: "tpl_choice_4" },
+          { streak: 1, template_id: "tpl_blur_reveal" },
+          { streak: 2, template_id: "tpl_choice_4" },
+          { streak: 3, template_id: "tpl_blur_reveal" }
+        ]
+      };
+
+      const SEED_CARDS = [
+        {
+          id: "wy_zhi_001",
+          subject: "chinese",
+          subdeck: "常见虚词-之",
+          sentence: "句读{{之}}不知，惑之不解",
+          target: "之",
+          pos: "助词（宾语前置标志）",
+          meaning: "提宾标志，不译",
+          distractors: ["代词|代指句读", "结构助词|的", "动词|到、往"],
+          source: "《师说》｜不通晓句读，不能解决疑惑"
+        },
+        {
+          id: "wy_zhi_002",
+          subject: "chinese",
+          subdeck: "常见虚词-之",
+          sentence: "蚓无爪牙{{之}}利，筋骨之强",
+          target: "之",
+          pos: "助词（定语后置标志）",
+          meaning: "定语后置标志，不译",
+          distractors: ["结构助词|的", "代词|代指爪牙", "助词|凑足音节"],
+          source: "《劝学》｜蚯蚓没有锋利的爪子和牙齿，强健的筋骨"
+        },
+        {
+          id: "wy_zhi_003",
+          subject: "chinese",
+          subdeck: "常见虚词-之",
+          sentence: "吾欲{{之}}南海，何如？",
+          target: "之",
+          pos: "动词",
+          meaning: "到、往",
+          distractors: ["结构助词|的", "代词|代指南海", "助词|取消句子独立性"],
+          source: "《为学》｜我想要到南海去，你看怎么样？"
+        },
+        {
+          id: "wy_zhi_004",
+          subject: "chinese",
+          subdeck: "常见虚词-之",
+          sentence: "师道{{之}}不传也久矣",
+          target: "之",
+          pos: "助词（主谓之间）",
+          meaning: "取消句子独立性，不译",
+          distractors: ["结构助词|的", "动词|到、往", "代词|代指老师"],
+          source: "《师说》｜从师学习的风尚不流传已经很久了"
+        },
+        {
+          id: "wy_zhi_005",
+          subject: "chinese",
+          subdeck: "常见虚词-之",
+          sentence: "顷{{之}}，烟炎张天",
+          target: "之",
+          pos: "音节助词",
+          meaning: "补足音节，无实义",
+          distractors: ["代词|代指时间", "结构助词|的", "动词|前往"],
+          source: "《赤壁之战》｜一会儿，浓烟烈火遮满天空"
+        }
+      ];
+
+      // 1. SM-2 科学间隔复习算法
+      class SM2Scheduler {
+        static schedule(card, isFamiliar) {
+          let reps = card.reps || 0;
+          let interval = card.interval_days || 0;
+          let ease = card.ease_factor || 2.5;
+          const now = Date.now();
+
+          if (!isFamiliar) {
+            ease = Math.max(1.3, +(ease - 0.2).toFixed(2));
+            return {
+              reps: 0,
+              interval_days: 0,
+              ease_factor: ease,
+              due_at: 0,
+              nextLabel: "退回新学"
+            };
+          }
+
+          if (reps === 0) interval = 1;
+          else if (reps === 1) interval = 3;
+          else interval = Math.round(interval * ease);
+          reps += 1;
+
+          return {
+            reps,
+            interval_days: interval,
+            ease_factor: ease,
+            due_at: now + Math.round(interval * DAY_MS),
+            nextLabel: `${interval}天后`
+          };
+        }
+
+        static previewNextFamiliar(card) {
+          return this.schedule(card, true).nextLabel;
+        }
+
+        static isDue(card, now = Date.now()) {
+          return Boolean(card.mastered) && (card.due_at || 0) <= now;
+        }
+      }
+
+      // 2. 数据读写与双端同步客户端
+      class ApiClient {
+        getWorkerUrl() {
+          return (SafeStore.get(STORAGE_KEYS.WORKER_URL) || "").replace(/\/$/, "");
+        }
+
+        setWorkerUrl(url) {
+          SafeStore.set(STORAGE_KEYS.WORKER_URL, url.trim());
+        }
+
+        getRules() {
+          try {
+            const raw = SafeStore.get(STORAGE_KEYS.RULES);
+            if (!raw) return clone(DEFAULT_RULES);
+            const parsed = JSON.parse(raw);
+            parsed.requeue_gap = Math.max(3, parsed.requeue_gap || 3);
+            parsed.review_mode = parsed.review_mode || "classic";
+            parsed.review_choice_count = typeof parsed.review_choice_count === "number" ? parsed.review_choice_count : 1;
+            parsed.review_blur_count = typeof parsed.review_blur_count === "number" ? parsed.review_blur_count : 1;
+            parsed.stages = (parsed.stages || []).map(s => ({
+              ...s,
+              template_id: DEFAULT_TEMPLATES.templates[s.template_id] ? s.template_id : "tpl_blur_reveal"
+            }));
+            return parsed;
+          } catch (_) {
+            return clone(DEFAULT_RULES);
+          }
+        }
+
+        saveRules(rules) {
+          SafeStore.set(STORAGE_KEYS.RULES, JSON.stringify(rules));
+        }
+
+        async fetchCards(subject = "chinese") {
+          const workerUrl = this.getWorkerUrl();
+          if (workerUrl) {
+            try {
+              const res = await fetch(`${workerUrl}/api/cards?subject=${subject}`);
+              const data = await res.json();
+              if (data.ok && Array.isArray(data.cards)) {
+                if (data.cards.length === 0) {
+                  await this.importCards("chinese", "常见虚词-之", SEED_CARDS);
+                  return clone(SEED_CARDS).map(c => ({
+                    ...c, streak: 0, mastered: 0, starred: 0, reps: 0, interval_days: 0, ease_factor: 2.5, due_at: 0, lapses: 0, correct_count: 0, relearn_priority: 0
+                  }));
+                }
+                SafeStore.set(STORAGE_KEYS.CARDS, JSON.stringify(data.cards));
+                return data.cards;
+              }
+            } catch (e) {
+              console.warn("Worker拉取失败，切换本地缓存:", e);
+            }
+          }
+
+          const raw = SafeStore.get(STORAGE_KEYS.CARDS);
+          const cards = raw ? JSON.parse(raw) : clone(SEED_CARDS);
+          if (!raw) SafeStore.set(STORAGE_KEYS.CARDS, JSON.stringify(cards));
+
+          const progMap = JSON.parse(SafeStore.get(STORAGE_KEYS.PROGRESS) || "{}");
+          return cards.map(c => ({
+            ...c,
+            streak: progMap[c.id]?.streak || 0,
+            mastered: progMap[c.id]?.mastered || 0,
+            starred: progMap[c.id]?.starred || 0,
+            reps: progMap[c.id]?.reps || 0,
+            interval_days: progMap[c.id]?.interval_days || 0,
+            ease_factor: progMap[c.id]?.ease_factor || 2.5,
+            due_at: progMap[c.id]?.due_at || 0,
+            lapses: progMap[c.id]?.lapses || 0,
+            correct_count: progMap[c.id]?.correct_count || 0,
+            relearn_priority: progMap[c.id]?.relearn_priority || 0
+          }));
+        }
+
+        async toggleStar(cardId, starred) {
+          const progMap = JSON.parse(SafeStore.get(STORAGE_KEYS.PROGRESS) || "{}");
+          progMap[cardId] = { ...(progMap[cardId] || {}), starred: starred ? 1 : 0 };
+          SafeStore.set(STORAGE_KEYS.PROGRESS, JSON.stringify(progMap));
+
+          const workerUrl = this.getWorkerUrl();
+          if (workerUrl) {
+            await fetch(`${workerUrl}/api/star`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ card_id: cardId, starred: starred ? 1 : 0 })
+            }).catch(() => {});
+          }
+        }
+
+        async importCards(subject, subdeck, newCards) {
+          const raw = SafeStore.get(STORAGE_KEYS.CARDS);
+          const existing = raw ? JSON.parse(raw) : clone(SEED_CARDS);
+          const mergedMap = new Map(existing.map(c => [c.id, c]));
+          newCards.forEach(c => mergedMap.set(c.id, c));
+          SafeStore.set(STORAGE_KEYS.CARDS, JSON.stringify(Array.from(mergedMap.values())));
+
+          const workerUrl = this.getWorkerUrl();
+          if (workerUrl) {
+            const res = await fetch(`${workerUrl}/api/import`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ subject, subdeck, cards: newCards })
+            });
+            return await res.json();
+          }
+          return { ok: true, imported: newCards.length };
+        }
+
+        async syncProgress(updates, subject = "chinese", syncGithub = false) {
+          const progMap = JSON.parse(SafeStore.get(STORAGE_KEYS.PROGRESS) || "{}");
+          updates.forEach(u => {
+            progMap[u.card_id] = { ...(progMap[u.card_id] || {}), ...u };
+          });
+          SafeStore.set(STORAGE_KEYS.PROGRESS, JSON.stringify(progMap));
+
+          const workerUrl = this.getWorkerUrl();
+          if (workerUrl) {
+            await fetch(`${workerUrl}/api/progress`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ updates, subject, syncGithub })
+            }).catch(() => {});
+          }
+        }
+
+        async triggerGithubFullBackup(subject = "chinese") {
+          const workerUrl = this.getWorkerUrl();
+          if (!workerUrl) {
+            alert("请先在上方填写并保存你的 Cloudflare Worker 地址！");
+            return { ok: false };
+          }
+          const res = await fetch(`${workerUrl}/api/backup`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ subject })
+          });
+          return await res.json();
+        }
+      }
+
+      // 3. 新学与复习状态机（支持复习模式一与模式二）
+      class StudyEngine {
+        constructor(rules, templatesConfig, isSandbox = false) {
+          this.rules = rules;
+          this.templates = templatesConfig.templates;
+          this.isSandbox = isSandbox;
+          this.mode = "study";
+          this.queue = [];
+          this.totalTarget = 0;
+          this.completedCount = 0;
+          this.currentCard = null;
+          this.currentStepIndex = 0;
+          this.cardShownAt = Date.now();
+          this.pendingUpdates = [];
+        }
+
+        startStudySession(cardsPool, sessionLimit) {
+          this.mode = "study";
+          if (this.isSandbox) {
+            const cloned = clone(cardsPool).slice(0, sessionLimit);
+            cloned.forEach(c => { c.streak = 0; c.mastered = 0; });
+            this.queue = cloned;
+            this.totalTarget = cloned.length;
+            this.completedCount = 0;
+            this.pendingUpdates = [];
+            this.nextCard();
+            return;
+          }
+
+          const unmastered = cardsPool.filter(c => !c.mastered);
+          const source = unmastered.length > 0 ? unmastered : cardsPool;
+
+          if (unmastered.length === 0) {
+            source.forEach(c => {
+              c.streak = 0;
+              c.mastered = 0;
+            });
+          }
+
+          const sortedSource = [...source].sort((a, b) => (b.relearn_priority || 0) - (a.relearn_priority || 0));
+          const selected = sortedSource.slice(0, sessionLimit);
+
+          this.queue = [...selected];
+          this.totalTarget = selected.length;
+          this.completedCount = 0;
+          this.pendingUpdates = [];
+          this.nextCard();
+        }
+
+        prependRelearnCard(card) {
+          if (this.mode !== "study") return;
+          this.queue = this.queue.filter(c => c.id !== card.id);
+          if (this.currentCard && this.currentCard.id === card.id) {
+            this.currentStepIndex = 0;
+            return;
+          }
+          if (this.currentCard) {
+            this.queue.unshift(this.currentCard);
+          } else {
+            this.totalTarget += 1;
+          }
+          this.currentCard = card;
+          this.currentStepIndex = 0;
+          this.cardShownAt = Date.now();
+        }
+
+        startReviewSession(allCards) {
+          this.mode = "review";
+          const now = Date.now();
+          const dueCards = allCards
+            .filter(c => SM2Scheduler.isDue(c, now))
+            .sort((a, b) => (a.due_at || 0) - (b.due_at || 0));
+
+          dueCards.forEach(c => {
+            c._revStreak = 0;
+          });
+
+          this.queue = [...dueCards];
+          this.totalTarget = dueCards.length;
+          this.completedCount = 0;
+          this.pendingUpdates = [];
+          this.nextCard();
+        }
+
+        nextCard() {
+          if (this.queue.length === 0) {
+            this.currentCard = null;
+            return null;
+          }
+          this.currentCard = this.queue.shift();
+          this.currentStepIndex = 0;
+          this.cardShownAt = Date.now();
+          return this.currentCard;
+        }
+
+        getReviewLadderCounts() {
+          let cCount = Math.max(0, parseInt(this.rules.review_choice_count, 10) || 0);
+          let bCount = Math.max(0, parseInt(this.rules.review_blur_count, 10) || 0);
+          if (cCount === 0 && bCount === 0) bCount = 1;
+          return { cCount, bCount, total: cCount + bCount };
+        }
+
+        getActiveStageConfig() {
+          if (!this.currentCard) return null;
+          if (this.mode === "review") {
+            if (this.rules.review_mode === "ladder") {
+              const { cCount, total } = this.getReviewLadderCounts();
+              const revStreak = this.currentCard._revStreak || 0;
+              const tpl = revStreak < cCount
+                ? this.templates.tpl_choice_4
+                : this.templates.tpl_blur_reveal;
+              return {
+                streak: revStreak,
+                stageLabel: `复习巩固 (${revStreak}/${total})`,
+                template: tpl,
+                step: tpl.steps[this.currentStepIndex],
+                isLastStep: this.currentStepIndex >= tpl.steps.length - 1
+              };
+            }
+
+            return {
+              streak: this.currentCard.reps || 0,
+              stageLabel: `复习 · 第${(this.currentCard.reps || 0) + 1}轮`,
+              step: { type: "sm2_review", sub_prompt: "先回想标注词的【词性与意思】" },
+              isLastStep: true
+            };
+          }
+
+          const streak = this.currentCard.streak || 0;
+          const stages = this.rules.stages || [];
+          const found = stages.find(s => s.streak === streak) || stages[stages.length - 1];
+          const tpl = this.templates[found.template_id] || Object.values(this.templates)[0];
+          return {
+            streak,
+            stageLabel: `${this.isSandbox ? "加强" : "第"}${streak + 1}阶 (${streak}/${this.rules.mastery_target})`,
+            template: tpl,
+            step: tpl.steps[this.currentStepIndex],
+            isLastStep: this.currentStepIndex >= tpl.steps.length - 1
+          };
+        }
+
+        advanceStep() {
+          this.currentStepIndex += 1;
+        }
+
+        computeRequeueGap(card, currentStreakValue) {
+          const baseGap = Math.max(3, this.rules.requeue_gap || 3);
+          const streakOffset = Math.max(0, (currentStreakValue || 1) - 1);
+          let gap = Math.min(baseGap + 2, baseGap + streakOffset);
+
+          const elapsedMs = Date.now() - (this.cardShownAt || Date.now());
+          const likelyToForget = (card._sessionLapses || 0) > 0 || elapsedMs > 7000;
+          if (likelyToForget) {
+            gap = Math.max(3, gap - 1);
+          }
+          return gap;
+        }
+
+        recordCardSuccess() {
+          const card = this.currentCard;
+
+          // 复习模式二（延续学习阶梯）通关分支
+          if (this.mode === "review" && this.rules.review_mode === "ladder") {
+            const { total } = this.getReviewLadderCounts();
+            card._revStreak = (card._revStreak || 0) + 1;
+            card.correct_count = (card.correct_count || 0) + 1;
+
+            if (card._revStreak >= total) {
+              const result = SM2Scheduler.schedule(card, true);
+              Object.assign(card, { mastered: 1, relearn_priority: 0, ...result });
+              this.completedCount += 1;
+              this.pendingUpdates.push({
+                card_id: card.id,
+                streak: card.streak || this.rules.mastery_target,
+                mastered: 1,
+                starred: card.starred || 0,
+                lapsed: false,
+                lapses: card.lapses || 0,
+                correct_count: card.correct_count || 0,
+                relearn_priority: 0,
+                reps: card.reps,
+                interval_days: card.interval_days,
+                ease_factor: card.ease_factor,
+                due_at: card.due_at
+              });
+            } else {
+              const dynamicGap = this.computeRequeueGap(card, card._revStreak);
+              const insertPos = Math.min(dynamicGap, this.queue.length);
+              this.queue.splice(insertPos, 0, card);
+            }
+            return this.nextCard();
+          }
+
+          card.streak = (card.streak || 0) + 1;
+          if (!this.isSandbox) {
+            card.correct_count = (card.correct_count || 0) + 1;
+          }
+
+          if (card.streak >= this.rules.mastery_target) {
+            this.completedCount += 1;
+            if (!this.isSandbox) {
+              const initialSchedule = SM2Scheduler.schedule(card, true);
+              Object.assign(card, { mastered: 1, relearn_priority: 0, ...initialSchedule });
+              this.pendingUpdates.push({
+                card_id: card.id,
+                streak: card.streak,
+                mastered: 1,
+                starred: card.starred || 0,
+                lapsed: false,
+                lapses: card.lapses || 0,
+                correct_count: card.correct_count || 0,
+                relearn_priority: 0,
+                reps: card.reps,
+                interval_days: card.interval_days,
+                ease_factor: card.ease_factor,
+                due_at: card.due_at
+              });
+            }
+          } else {
+            const dynamicGap = this.computeRequeueGap(card, card.streak);
+            const insertPos = Math.min(dynamicGap, this.queue.length);
+            this.queue.splice(insertPos, 0, card);
+            if (!this.isSandbox) {
+              this.pendingUpdates.push({
+                card_id: card.id,
+                streak: card.streak,
+                mastered: 0,
+                starred: card.starred || 0,
+                lapsed: false,
+                lapses: card.lapses || 0,
+                correct_count: card.correct_count || 0,
+                relearn_priority: card.relearn_priority || 0
+              });
+            }
+          }
+          return this.nextCard();
+        }
+
+        recordCardFailure() {
+          const card = this.currentCard;
+
+          // 复习模式二（延续学习阶梯）失误分支：清零本轮复习阶梯并重置SM-2间隔，在当前复习队列间隔后重测
+          if (this.mode === "review" && this.rules.review_mode === "ladder") {
+            card._revStreak = 0;
+            card._sessionLapses = (card._sessionLapses || 0) + 1;
+            card.lapses = (card.lapses || 0) + 1;
+            card.reps = 0;
+            card.interval_days = 0;
+            card.ease_factor = Math.max(1.3, +((card.ease_factor || 2.5) - 0.2).toFixed(2));
+            const insertPos = Math.min(Math.max(3, this.rules.requeue_gap || 3), this.queue.length);
+            this.queue.splice(insertPos, 0, card);
+            this.pendingUpdates.push({
+              card_id: card.id,
+              streak: card.streak || this.rules.mastery_target,
+              mastered: 1,
+              starred: card.starred || 0,
+              lapsed: true,
+              lapses: card.lapses || 0,
+              correct_count: card.correct_count || 0,
+              relearn_priority: 0,
+              reps: 0,
+              interval_days: 0,
+              ease_factor: card.ease_factor,
+              due_at: card.due_at || Date.now()
+            });
+            return this.nextCard();
+          }
+
+          card.streak = 0;
+          card.mastered = 0;
+          card._sessionLapses = (card._sessionLapses || 0) + 1;
+          if (!this.isSandbox) {
+            card.lapses = (card.lapses || 0) + 1;
+          }
+          const insertPos = Math.min(Math.max(3, this.rules.requeue_gap || 3), this.queue.length);
+          this.queue.splice(insertPos, 0, card);
+          if (!this.isSandbox) {
+            this.pendingUpdates.push({
+              card_id: card.id,
+              streak: 0,
+              mastered: 0,
+              starred: card.starred || 0,
+              lapsed: true,
+              lapses: card.lapses || 0,
+              correct_count: card.correct_count || 0,
+              relearn_priority: card.relearn_priority || 0
+            });
+          }
+          return this.nextCard();
+        }
+
+        recordReviewOutcome(isFamiliar) {
+          const card = this.currentCard;
+          const result = SM2Scheduler.schedule(card, isFamiliar);
+
+          if (isFamiliar) {
+            card.correct_count = (card.correct_count || 0) + 1;
+            Object.assign(card, { mastered: 1, relearn_priority: 0, ...result });
+            this.completedCount += 1;
+            this.pendingUpdates.push({
+              card_id: card.id,
+              streak: card.streak || this.rules.mastery_target,
+              mastered: 1,
+              starred: card.starred || 0,
+              lapsed: false,
+              lapses: card.lapses || 0,
+              correct_count: card.correct_count || 0,
+              relearn_priority: 0,
+              reps: card.reps,
+              interval_days: card.interval_days,
+              ease_factor: card.ease_factor,
+              due_at: card.due_at
+            });
+          } else {
+            card.lapses = (card.lapses || 0) + 1;
+            Object.assign(card, {
+              streak: 0,
+              mastered: 0,
+              relearn_priority: Date.now(),
+              ...result
+            });
+            this.completedCount += 1;
+            this.pendingUpdates.push({
+              card_id: card.id,
+              streak: 0,
+              mastered: 0,
+              starred: card.starred || 0,
+              lapsed: true,
+              lapses: card.lapses || 0,
+              correct_count: card.correct_count || 0,
+              relearn_priority: card.relearn_priority,
+              reps: 0,
+              interval_days: 0,
+              ease_factor: card.ease_factor,
+              due_at: 0
+            });
+          }
+
+          const next = this.nextCard();
+          return { next, demotedCard: isFamiliar ? null : card };
+        }
+
+        flushUpdates() {
+          if (this.isSandbox) return [];
+          const copy = [...this.pendingUpdates];
+          this.pendingUpdates = [];
+          return copy;
+        }
+      }
+
+      // 4. 视图渲染引擎
+      class CardRenderer {
+        constructor(stageEl, bottomBarEl, callbacks) {
+          this.stageEl = stageEl;
+          this.bottomBarEl = bottomBarEl;
+          this.callbacks = callbacks;
+        }
+
+        renderEmpty(isReview = false, isSandbox = false) {
+          let title = isReview ? "🎉 今日到期复习卡片已全部清空！" : "🎉 本轮新学卡片已全部通关！";
+          let desc = isReview ? "科学间隔算法已为你安排好下次复习时间。" : "已自动加入科学复习池，1天后将按遗忘曲线提醒你复习。";
+          if (isSandbox) {
+            title = "🎉 收藏卡片专项加强已完成！";
+            desc = "本次巩固未对原有复习算法时间轴产生任何影响。";
+          }
+
+          this.stageEl.innerHTML = `
+            <div class="context-card" style="text-align:center; margin-top:40px;">
+              <h3 style="margin-bottom:8px;">${title}</h3>
+              <p class="hint-text">${desc}</p>
+            </div>
+          `;
+          this.bottomBarEl.innerHTML = isSandbox ? `
+            <button class="bottom-action" id="btn-sandbox-done">
+              <span>返回收藏夹</span>
+              <span class="indicator green"></span>
+            </button>
+          ` : `
+            <button class="bottom-action" id="btn-finish-sync">
+              <span>同步进度至 GitHub</span>
+              <span class="indicator green"></span>
+            </button>
+          `;
+          document.getElementById("btn-finish-sync")?.addEventListener("click", () => this.callbacks.onManualSync?.());
+          document.getElementById("btn-sandbox-done")?.addEventListener("click", () => this.callbacks.onSandboxExit?.());
+        }
+
+        renderCard(card, stageInfo) {
+          const { step } = stageInfo;
+          const headerHtml = this.buildSentenceHeader(card, step.sub_prompt);
+
+          if (step.type === "sm2_review") {
+            this.renderSM2Review(card, headerHtml);
+          } else if (step.type === "single_choice") {
+            this.renderSingleChoice(card, step, headerHtml);
+          } else if (step.type === "blur_self_check") {
+            this.renderBlurCheck(card, headerHtml);
+          } else if (step.type === "reveal_card") {
+            this.renderRevealCard(card, step, headerHtml);
+          }
+        }
+
+        buildSentenceHeader(card, subPrompt) {
+          const formattedSentence = card.sentence.replace(
+            /\{\{(.+?)\}\}/g,
+            `<mark class="target-word">$1</mark>`
+          );
+          return `
+            <div class="sentence-hero">
+              <span class="target-badge">考查词：【${card.target}】 · ${card.subdeck}</span>
+              <div class="classical-sentence">${formattedSentence}</div>
+              ${subPrompt ? `<div class="sub-prompt-tip">${subPrompt}</div>` : ""}
+            </div>
+          `;
+        }
+
+        renderSM2Review(card, headerHtml) {
+          this.stageEl.innerHTML = `
+            ${headerHtml}
+            <div class="blur-box">
+              <div class="blur-bar"></div>
+              <div class="blur-bar short"></div>
+            </div>
+            <div class="context-card">
+              <div style="font-size:13px; color:var(--text-sub); margin-bottom:4px;">语境提示</div>
+              <div>请结合上下文回想「${card.target}」的词性与意思</div>
+            </div>
+          `;
+
+          this.bottomBarEl.innerHTML = `
+            <button class="bottom-action" id="btn-show-sm2-answer">
+              <span>显示答案</span>
+              <span class="indicator green"></span>
+            </button>
+          `;
+
+          document.getElementById("btn-show-sm2-answer")?.addEventListener("click", () => {
+            const nextLabel = SM2Scheduler.previewNextFamiliar(card);
+            this.stageEl.innerHTML = `
+              ${this.buildSentenceHeader(card, "核对词性与释义，判断是否熟悉")}
+              <div class="context-card">
+                <div style="font-size:17px; font-weight:700; margin-bottom:8px;">
+                  <span class="option-pos-tag">${card.pos}</span>${card.meaning}
+                </div>
+                <div style="font-size:13px; color:var(--text-sub); border-top:1px solid rgba(0,0,0,0.06); padding-top:8px;">
+                  ${card.source || ""}
+                </div>
+              </div>
+            `;
+
+            this.bottomBarEl.innerHTML = `
+              <button class="bottom-action" id="btn-review-familiar">
+                <span>熟悉</span>
+                <span class="sub-hint">${nextLabel}再复习</span>
+                <span class="indicator green"></span>
+              </button>
+              <button class="bottom-action" id="btn-review-unfamiliar">
+                <span>不熟悉</span>
+                <span class="sub-hint">退回新学最前方</span>
+                <span class="indicator red"></span>
+              </button>
+            `;
+
+            document.getElementById("btn-review-familiar")?.addEventListener("click", () => {
+              this.callbacks.onReviewOutcome?.(true);
+            });
+            document.getElementById("btn-review-unfamiliar")?.addEventListener("click", () => {
+              this.callbacks.onReviewOutcome?.(false);
+            });
+          });
+        }
+
+        renderSingleChoice(card, step, headerHtml) {
+          const parsedDistractors = (card.distractors || []).map(item => {
+            const [p, m] = item.split("|");
+            return { pos: p || "词性", meaning: m || item, isCorrect: false };
+          });
+
+          const options = this.shuffle([
+            { pos: card.pos, meaning: card.meaning, isCorrect: true },
+            ...parsedDistractors.slice(0, 3)
+          ]);
+
+          const optionsHtml = options.map(opt => `
+            <div class="option-card" data-correct="${opt.isCorrect ? "1" : "0"}">
+              <div class="option-card-pos">${opt.pos}</div>
+              <div class="option-card-meaning">${opt.meaning}</div>
+            </div>
+          `).join("");
+
+          this.stageEl.innerHTML = `${headerHtml}<div class="options-list">${optionsHtml}</div>`;
+          this.bottomBarEl.innerHTML = step.allow_peek_answer ? `
+            <button class="bottom-action" id="btn-peek">
+              <span>看答案</span>
+              <span class="indicator red"></span>
+            </button>
+          ` : "";
+
+          let locked = false;
+          this.stageEl.querySelectorAll(".option-card").forEach(el => {
+            el.addEventListener("click", () => {
+              if (locked) return;
+              locked = true;
+              if (el.dataset.correct === "1") {
+                el.classList.add("correct");
+                setTimeout(() => this.callbacks.onStepPass(), 360);
+              } else {
+                el.classList.add("wrong");
+                this.stageEl.querySelector('.option-card[data-correct="1"]')?.classList.add("correct");
+                setTimeout(() => this.showFailureReview(card), 600);
+              }
+            });
+          });
+
+          document.getElementById("btn-peek")?.addEventListener("click", () => {
+            if (locked) return;
+            locked = true;
+            this.showFailureReview(card);
+          });
+        }
+
+        renderBlurCheck(card, headerHtml) {
+          this.stageEl.innerHTML = `
+            ${headerHtml}
+            <div class="blur-box">
+              <div class="blur-bar"></div>
+              <div class="blur-bar short"></div>
+            </div>
+            <div class="context-card">
+              <div style="font-size:13px; color:var(--text-sub); margin-bottom:4px;">语境提示</div>
+              <div>请结合上下文回想「${card.target}」的词性与意思</div>
+            </div>
+          `;
+
+          this.bottomBarEl.innerHTML = `
+            <button class="bottom-action" id="btn-know">
+              <span>认识</span>
+              <span class="indicator green"></span>
+            </button>
+            <button class="bottom-action" id="btn-dont-know">
+              <span>不认识</span>
+              <span class="indicator red"></span>
+            </button>
+          `;
+
+          document.getElementById("btn-know")?.addEventListener("click", () => this.callbacks.onStepPass());
+          document.getElementById("btn-dont-know")?.addEventListener("click", () => this.showFailureReview(card));
+        }
+
+        renderRevealCard(card, step, headerHtml) {
+          this.stageEl.innerHTML = `
+            ${headerHtml}
+            <div class="context-card">
+              <div style="font-size:17px; font-weight:700; margin-bottom:8px;">
+                <span class="option-pos-tag">${card.pos}</span>${card.meaning}
+              </div>
+              <div style="font-size:13px; color:var(--text-sub); border-top:1px solid rgba(0,0,0,0.06); padding-top:8px;">
+                ${card.source || ""}
+              </div>
+            </div>
+          `;
+
+          this.bottomBarEl.innerHTML = `
+            <button class="bottom-action" id="btn-next-step">
+              <span>${step.next_button_text || "下一步"}</span>
+              <span class="indicator green"></span>
+            </button>
+          `;
+
+          document.getElementById("btn-next-step")?.addEventListener("click", () => this.callbacks.onStepPass());
+        }
+
+        showFailureReview(card) {
+          this.stageEl.innerHTML = `
+            ${this.buildSentenceHeader(card, "已重置本卡进度，稍后将重新测试")}
+            <div class="context-card">
+              <div style="font-size:17px; font-weight:700; margin-bottom:8px;">
+                <span class="option-pos-tag">${card.pos}</span>${card.meaning}
+              </div>
+              <div style="font-size:13px; color:var(--text-sub); border-top:1px solid rgba(0,0,0,0.06); padding-top:8px;">
+                ${card.source || ""}
+              </div>
+            </div>
+          `;
+          this.bottomBarEl.innerHTML = `
+            <button class="bottom-action" id="btn-ack-fail">
+              <span>下一题</span>
+              <span class="indicator green"></span>
+            </button>
+          `;
+          document.getElementById("btn-ack-fail")?.addEventListener("click", () => this.callbacks.onFail());
+        }
+
+        shuffle(arr) {
+          const a = [...arr];
+          for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+          }
+          return a;
+        }
+      }
+
+      // 5. 模组化批量导入器
+      class CardImporter {
+        constructor(templatesConfig, apiClient, onImportSuccess) {
+          this.meta = templatesConfig.module_meta;
+          this.api = apiClient;
+          this.onImportSuccess = onImportSuccess;
+          this.parsedCards = [];
+          this.bindElements();
+          this.renderModuleExample();
+        }
+
+        bindElements() {
+          this.subjectEl = document.getElementById("imp-subject");
+          this.subdeckEl = document.getElementById("imp-subdeck");
+          this.delimTypeEl = document.getElementById("imp-delimiter-type");
+          this.customDelimEl = document.getElementById("imp-custom-delimiter");
+          this.fieldTagsEl = document.getElementById("imp-field-tags");
+          this.exampleLineEl = document.getElementById("imp-example-line");
+          this.rawTextEl = document.getElementById("imp-raw-text");
+          this.previewWrapEl = document.getElementById("imp-preview-wrapper");
+          this.previewTheadEl = document.getElementById("imp-preview-thead");
+          this.previewTbodyEl = document.getElementById("imp-preview-tbody");
+          this.previewStatEl = document.getElementById("imp-preview-stat");
+
+          this.delimTypeEl.addEventListener("change", () => {
+            this.customDelimEl.classList.toggle("hidden", this.delimTypeEl.value !== "custom");
+            this.renderModuleExample();
+            this.parseInput();
+          });
+
+          this.customDelimEl.addEventListener("input", () => {
+            this.renderModuleExample();
+            this.parseInput();
+          });
+
+          document.getElementById("btn-fill-example").addEventListener("click", () => {
+            const sep = this.getDelimiter();
+            const row1 = this.meta.fields.map(f => f.example).join(sep);
+            const row2 = [
+              "吾妻{{之}}美我者，私我也",
+              "之",
+              "助词（主谓之间）",
+              "取消句子独立性，不译",
+              "结构助词|的/代词|代指我/动词|到、往",
+              "《邹忌讽齐王纳谏》｜我的妻子认为我美，是偏爱我"
+            ].join(sep);
+            this.rawTextEl.value = `${row1}\n${row2}`;
+            this.parseInput();
+          });
+
+          this.rawTextEl.addEventListener("input", () => this.parseInput());
+          document.getElementById("btn-submit-import").addEventListener("click", () => this.submit());
+        }
+
+        getDelimiter() {
+          const val = this.delimTypeEl.value;
+          if (val === "\\t") return "\t";
+          if (val === "custom") return this.customDelimEl.value || "|";
+          return val;
+        }
+
+        renderModuleExample() {
+          const sep = this.getDelimiter();
+          const displaySep = sep === "\t" ? "  [Tab]  " : ` ${sep} `;
+
+          this.fieldTagsEl.innerHTML = this.meta.fields
+            .map(f => `<span class="field-tag">${f.label}${f.required ? "*" : ""}</span>`)
+            .join("");
+
+          this.exampleLineEl.textContent = this.meta.fields.map(f => f.example).join(displaySep);
+        }
+
+        parseInput() {
+          const raw = this.rawTextEl.value.trim();
+          if (!raw) {
+            this.previewWrapEl.classList.add("hidden");
+            this.parsedCards = [];
+            return;
+          }
+
+          const sep = this.getDelimiter();
+          const lines = raw.split(/\r?\n/).filter(l => l.trim().length > 0);
+          const subject = this.subjectEl.value;
+          const subdeck = this.subdeckEl.value.trim() || "默认子集";
+
+          this.previewTheadEl.innerHTML = `<th>状态</th>` + this.meta.fields.map(f => `<th>${f.label}</th>`).join("");
+          this.previewTbodyEl.innerHTML = "";
+          this.parsedCards = [];
+
+          let errorCount = 0;
+
+          lines.forEach((line, idx) => {
+            const cols = line.split(sep).map(c => c.trim());
+            const [sentence, target, pos, meaning, distractorsRaw, source] = cols;
+            const isValid = Boolean(sentence && target && pos && meaning && distractorsRaw);
+
+            if (!isValid) errorCount += 1;
+
+            const tr = document.createElement("tr");
+            if (!isValid) tr.className = "row-error";
+
+            tr.innerHTML = `<td>${isValid ? "✅ 正常" : "❌ 缺必填列"}</td>` +
+              this.meta.fields.map((_, colIdx) => `<td>${cols[colIdx] || "-"}</td>`).join("");
+            this.previewTbodyEl.appendChild(tr);
+
+            if (isValid) {
+              this.parsedCards.push({
+                id: `wy_${Date.now()}_${idx}`,
+                subject,
+                subdeck,
+                sentence: sentence.includes("{{") ? sentence : sentence.replace(target, `{{${target}}}`),
+                target,
+                pos,
+                meaning,
+                distractors: distractorsRaw.split("/").map(s => s.trim()).filter(Boolean),
+                source: source || ""
+              });
+            }
+          });
+
+          this.previewWrapEl.classList.remove("hidden");
+          this.previewStatEl.textContent = `共解析 ${lines.length} 行：有效 ${this.parsedCards.length} 张，异常 ${errorCount} 行`;
+        }
+
+        async submit() {
+          if (this.parsedCards.length === 0) {
+            alert("没有可导入的有效卡片，请检查分隔符和必填列。");
+            return;
+          }
+          const subject = this.subjectEl.value;
+          const subdeck = this.subdeckEl.value.trim() || "默认子集";
+
+          const btn = document.getElementById("btn-submit-import");
+          btn.disabled = true;
+          btn.textContent = "正在同步至 Cloudflare & GitHub...";
+
+          try {
+            const res = await this.api.importCards(subject, subdeck, this.parsedCards);
+            alert(`成功导入 ${res.imported} 张文言文卡片至「${subdeck}」！`);
+            this.rawTextEl.value = "";
+            this.previewWrapEl.classList.add("hidden");
+            this.onImportSuccess?.(subdeck);
+          } finally {
+            btn.disabled = false;
+            btn.textContent = "确认导入并同步至 Cloudflare & GitHub";
+          }
+        }
+      }
+
+      // 6. 全局主控应用
+      class App {
+        constructor() {
+          this.api = new ApiClient();
+          this.rules = this.api.getRules();
+          this.allCards = [];
+          this.activeView = "study";
+          this.isStarredSandboxActive = false;
+
+          this.studyEngine = new StudyEngine(this.rules, DEFAULT_TEMPLATES, false);
+          this.reviewEngine = new StudyEngine(this.rules, DEFAULT_TEMPLATES, false);
+          this.starredSandboxEngine = new StudyEngine(this.rules, DEFAULT_TEMPLATES, true);
+
+          this.studyRenderer = new CardRenderer(
+            document.getElementById("card-stage"),
+            document.getElementById("bottom-action-bar"),
+            {
+              onStepPass: () => this.handleStepPass(this.studyEngine),
+              onFail: () => this.handleCardFail(this.studyEngine),
+              onManualSync: () => this.syncNow(this.studyEngine, true)
+            }
+          );
+
+          this.reviewRenderer = new CardRenderer(
+            document.getElementById("review-stage"),
+            document.getElementById("review-bottom-bar"),
+            {
+              onReviewOutcome: (isFamiliar) => this.handleReviewOutcome(isFamiliar),
+              onStepPass: () => this.handleStepPass(this.reviewEngine),
+              onFail: () => this.handleCardFail(this.reviewEngine),
+              onManualSync: () => this.syncNow(this.reviewEngine, true)
+            }
+          );
+
+          this.sandboxRenderer = new CardRenderer(
+            document.getElementById("starred-sandbox-stage"),
+            document.getElementById("starred-sandbox-bottom"),
+            {
+              onStepPass: () => this.handleStepPass(this.starredSandboxEngine),
+              onFail: () => this.handleCardFail(this.starredSandboxEngine),
+              onSandboxExit: () => this.exitStarredSandbox()
+            }
+          );
+
+          this.importer = new CardImporter(DEFAULT_TEMPLATES, this.api, async (newSubdeck) => {
+            await this.reloadCards(newSubdeck);
+            this.switchView("study");
+          });
+
+          this.bindEvents();
+          this.renderSettingsPanel();
+          this.init();
+        }
+
+        async init() {
+          try {
+            await this.reloadCards();
+          } catch (err) {
+            document.getElementById("card-stage").innerHTML =
+              `<div class="context-card">初始化加载失败：${err.message}</div>`;
+          }
+        }
+
+        async reloadCards(preferredSubdeck = null) {
+          this.allCards = await this.api.fetchCards("chinese");
+          const subdecks = Array.from(new Set(this.allCards.map(c => c.subdeck)));
+
+          const selectEl = document.getElementById("select-subdeck");
+          selectEl.innerHTML = `<option value="__ALL__">全部文言子集 (${this.allCards.length}张)</option>` +
+            subdecks.map(sd => `<option value="${sd}">${sd}</option>`).join("");
+
+          const allFilterEl = document.getElementById("all-filter-subdeck");
+          allFilterEl.innerHTML = `<option value="__ALL__">全部子集</option>` +
+            subdecks.map(sd => `<option value="${sd}">${sd}</option>`).join("");
+
+          if (preferredSubdeck && subdecks.includes(preferredSubdeck)) {
+            selectEl.value = preferredSubdeck;
+          }
+          this.updateDueBadge();
+          this.renderReviewMonitor();
+          this.populatePolysemyWords();
+          this.renderAllCardsList();
+          this.renderStarredList();
+          this.startNewStudySession();
+        }
+
+        updateDueBadge() {
+          const dueCount = this.allCards.filter(c => SM2Scheduler.isDue(c)).length;
+          const badge = document.getElementById("due-badge");
+          badge.textContent = dueCount;
+          badge.classList.toggle("hidden", dueCount === 0);
+
+          const masteredCount = this.allCards.filter(c => Boolean(c.mastered)).length;
+          document.getElementById("review-pool-count").textContent = masteredCount;
+          document.getElementById("review-summary-text").textContent =
+            dueCount > 0 ? `到期${dueCount}张` : "已清空";
+        }
+
+        renderReviewMonitor() {
+          const masteredCards = this.allCards.filter(c => Boolean(c.mastered));
+          document.getElementById("review-pool-count").textContent = masteredCards.length;
+          const listEl = document.getElementById("review-schedule-list");
+
+          if (masteredCards.length === 0) {
+            listEl.innerHTML = `<p class="hint-text">暂无进入复习池的卡片（在「新学」完成4阶通关后会自动进入此处）。</p>`;
+            return;
+          }
+
+          const now = Date.now();
+          const sorted = [...masteredCards].sort((a, b) => (a.due_at || 0) - (b.due_at || 0));
+          listEl.innerHTML = sorted.map(c => {
+            const isDue = (c.due_at || 0) <= now;
+            const dueDateStr = c.due_at
+              ? new Date(c.due_at).toLocaleString("zh-CN", { month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" })
+              : "立即到期";
+            return `
+              <div class="schedule-item">
+                <div>
+                  <strong>【${c.target}】</strong> ${c.sentence.replace(/\{\{|\}\}/g, "").slice(0, 14)}...
+                  <div style="color:var(--text-sub); margin-top:2px;">巩固${c.reps || 0}次 · 间隔${c.interval_days || 0}天 · EF ${(c.ease_factor || 2.5).toFixed(2)}</div>
+                </div>
+                <div class="${isDue ? "due-tag-ready" : "due-tag-wait"}">
+                  ${isDue ? "● 已到期可复习" : `下次: ${dueDateStr}`}
+                </div>
+              </div>
+            `;
+          }).join("");
+        }
+
+        renderStatsModal() {
+          const box = document.getElementById("stats-content-box");
+          const totalCorrect = this.allCards.reduce((sum, c) => sum + (c.correct_count || 0), 0);
+          const totalErrors = this.allCards.reduce((sum, c) => sum + (c.lapses || 0), 0);
+          const totalAttempts = totalCorrect + totalErrors;
+          const accPct = totalAttempts > 0 ? Math.round((totalCorrect / totalAttempts) * 100) : 0;
+          const errPct = totalAttempts > 0 ? 100 - accPct : 0;
+
+          const circumference = 226.2;
+          const accDash = totalAttempts > 0 ? (accPct / 100) * circumference : 0;
+
+          const now = Date.now();
+          const buckets = [
+            { label: "今天", count: 0 },
+            { label: "第1天", count: 0 },
+            { label: "第2天", count: 0 },
+            { label: "第3天", count: 0 },
+            { label: "第4天", count: 0 },
+            { label: "第5天", count: 0 },
+            { label: "第6天", count: 0 },
+            { label: "7天+", count: 0 }
+          ];
+
+          this.allCards.filter(c => Boolean(c.mastered)).forEach(c => {
+            const diffDays = Math.ceil(((c.due_at || 0) - now) / DAY_MS);
+            if (diffDays <= 0) buckets[0].count += 1;
+            else if (diffDays >= 7) buckets[7].count += 1;
+            else buckets[diffDays].count += 1;
+          });
+
+          const maxCount = Math.max(1, ...buckets.map(b => b.count));
+
+          const topWrongCards = this.allCards
+            .filter(c => (c.lapses || 0) > 0)
+            .sort((a, b) => (b.lapses || 0) - (a.lapses || 0))
+            .slice(0, 8);
+
+          box.innerHTML = `
+            <div class="stat-section">
+              <div class="stat-section-title">累计答题正确率与错误率</div>
+              <div class="donut-row">
+                <svg width="92" height="92" viewBox="0 0 92 92">
+                  <circle cx="46" cy="46" r="36" fill="none" stroke="${totalAttempts > 0 ? "#e69d9d" : "#cfd9d6"}" stroke-width="11" />
+                  <circle cx="46" cy="46" r="36" fill="none" stroke="#1f9d74" stroke-width="11"
+                    stroke-dasharray="${accDash} ${circumference}"
+                    transform="rotate(-90 46 46)" stroke-linecap="round" />
+                  <text x="46" y="50" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2926">${accPct}%</text>
+                </svg>
+                <div class="donut-legend">
+                  <div><span class="legend-dot" style="background:#1f9d74;"></span>正确率：<strong>${accPct}%</strong>（${totalCorrect} 次）</div>
+                  <div><span class="legend-dot" style="background:#d9534f;"></span>错误率：<strong>${errPct}%</strong>（${totalErrors} 次）</div>
+                  <div class="hint-text">总累计判定：${totalAttempts} 次</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stat-section">
+              <div class="stat-section-title">未来各天待复习卡片分布（按 SM-2 曲线）</div>
+              <div class="bar-chart-wrap">
+                <svg width="100%" height="135" viewBox="0 0 400 135">
+                  ${buckets.map((b, i) => {
+                    const x = 14 + i * 48;
+                    const barH = Math.round((b.count / maxCount) * 80);
+                    const y = 102 - barH;
+                    const fill = i === 0 && b.count > 0 ? "#d9534f" : "#1f9d74";
+                    return `
+                      <text x="${x + 14}" y="${y - 5}" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2926">${b.count}张</text>
+                      <rect x="${x}" y="${y}" width="28" height="${Math.max(3, barH)}" rx="5" fill="${fill}" opacity="0.85" />
+                      <text x="${x + 14}" y="120" text-anchor="middle" font-size="11" fill="#5c6d68">${b.label}</text>
+                    `;
+                  }).join("")}
+                </svg>
+              </div>
+            </div>
+
+            <div class="stat-section">
+              <div class="stat-section-title">高频常错卡片排行（按累计出错次数）</div>
+              ${topWrongCards.length === 0
+                ? `<p class="hint-text">暂无错题记录，继续保持！</p>`
+                : topWrongCards.map((c, idx) => {
+                    const cTotal = (c.correct_count || 0) + (c.lapses || 0);
+                    const cErrRate = cTotal > 0 ? Math.round(((c.lapses || 0) / cTotal) * 100) : 0;
+                    return `
+                      <div class="schedule-item">
+                        <div>
+                          <strong>#${idx + 1} 【${c.target}】</strong> ${c.sentence.replace(/\{\{|\}\}/g, "").slice(0, 15)}
+                          <div style="color:var(--text-sub); margin-top:2px;">${c.pos}｜${c.meaning}</div>
+                        </div>
+                        <div style="text-align:right; white-space:nowrap;">
+                          <div class="due-tag-ready">错 ${c.lapses} 次</div>
+                          <div style="font-size:11px; color:var(--text-sub);">错误率 ${cErrRate}%</div>
+                        </div>
+                      </div>
+                    `;
+                  }).join("")
+              }
+            </div>
+          `;
+        }
+
+        populatePolysemyWords() {
+          const words = Array.from(new Set(this.allCards.map(c => c.target).filter(Boolean)));
+          const sel = document.getElementById("polysemy-word-select");
+          const prev = sel.value;
+          sel.innerHTML = words.map(w => `<option value="${w}">考虚实词：【${w}】</option>`).join("");
+          if (prev && words.includes(prev)) sel.value = prev;
+        }
+
+        renderPolysemyQuiz() {
+          const targetWord = document.getElementById("polysemy-word-select").value;
+          const stageEl = document.getElementById("polysemy-stage");
+          const bottomEl = document.getElementById("polysemy-bottom-bar");
+
+          if (!targetWord) {
+            stageEl.innerHTML = `<div class="context-card">暂无可用词汇</div>`;
+            bottomEl.innerHTML = "";
+            return;
+          }
+
+          const matchingCards = this.allCards.filter(c => c.target === targetWord);
+          const correctMap = new Map();
+          const distractorMap = new Map();
+
+          matchingCards.forEach(c => {
+            const key = `${c.pos}｜${c.meaning}`;
+            correctMap.set(key, { key, pos: c.pos, meaning: c.meaning, isCorrect: true });
+          });
+
+          matchingCards.forEach(c => {
+            (c.distractors || []).forEach(d => {
+              const [p, m] = d.split("|");
+              const pos = p || "词性";
+              const meaning = m || d;
+              const key = `${pos}｜${meaning}`;
+              if (!correctMap.has(key) && !distractorMap.has(key)) {
+                distractorMap.set(key, { key, pos, meaning, isCorrect: false });
+              }
+            });
+          });
+
+          const distractors = Array.from(distractorMap.values()).slice(0, 4);
+          const allOptions = this.studyRenderer.shuffle([
+            ...Array.from(correctMap.values()),
+            ...distractors
+          ]);
+
+          stageEl.innerHTML = `
+            <div class="polysemy-word-hero">
+              <div class="target-badge">一词多义全选考核（无例句提示）</div>
+              <div class="polysemy-big-char">${targetWord}</div>
+              <div class="sub-prompt-tip" style="margin-bottom:0;">请选出「${targetWord}」的所有正确【词性与意思】（共 ${correctMap.size} 项，全选对才通过）</div>
+            </div>
+            <div class="options-list">
+              ${allOptions.map((opt, idx) => `
+                <div class="option-card poly-opt" data-idx="${idx}" data-correct="${opt.isCorrect ? "1" : "0"}">
+                  <div class="option-card-pos">${opt.pos}</div>
+                  <div class="option-card-meaning">${opt.meaning}</div>
+                </div>
+              `).join("")}
+            </div>
+          `;
+
+          bottomEl.innerHTML = `
+            <button class="bottom-action" id="btn-submit-polysemy">
+              <span>提交多选答案</span>
+              <span class="indicator green"></span>
+            </button>
+          `;
+
+          let submitted = false;
+          stageEl.querySelectorAll(".poly-opt").forEach(el => {
+            el.addEventListener("click", () => {
+              if (submitted) return;
+              el.classList.toggle("selected");
+            });
+          });
+
+          document.getElementById("btn-submit-polysemy").addEventListener("click", () => {
+            if (submitted) return;
+            const opts = Array.from(stageEl.querySelectorAll(".poly-opt"));
+            const selectedCount = opts.filter(el => el.classList.contains("selected")).length;
+            if (selectedCount === 0) {
+              alert("请至少选择一项后再提交！");
+              return;
+            }
+            submitted = true;
+
+            let allMatched = true;
+            opts.forEach(el => {
+              const isCorr = el.dataset.correct === "1";
+              const isSel = el.classList.contains("selected");
+              el.classList.remove("selected");
+              if (isCorr && isSel) {
+                el.classList.add("correct");
+              } else if (isCorr && !isSel) {
+                el.classList.add("correct");
+                allMatched = false;
+              } else if (!isCorr && isSel) {
+                el.classList.add("wrong");
+                allMatched = false;
+              }
+            });
+
+            const tipEl = stageEl.querySelector(".sub-prompt-tip");
+            if (allMatched) {
+              tipEl.innerHTML = `<strong style="color:#156d50;">✅ 全部选对！已掌握「${targetWord}」的全部 ${correctMap.size} 项用法。</strong>`;
+            } else {
+              tipEl.innerHTML = `<strong style="color:#d9534f;">❌ 存在漏选或错选（绿色为全部正确项，红色为误选项）。</strong>`;
+            }
+
+            bottomEl.innerHTML = `
+              <button class="bottom-action" id="btn-retry-polysemy">
+                <span>${allMatched ? "再练一次" : "重新作答"}</span>
+                <span class="indicator green"></span>
+              </button>
+            `;
+            document.getElementById("btn-retry-polysemy").addEventListener("click", () => this.renderPolysemyQuiz());
+          });
+        }
+
+        startStarredSandbox() {
+          const starred = this.allCards.filter(c => Boolean(c.starred));
+          if (starred.length === 0) {
+            alert("请先收藏至少一张卡片再开启专项加强！");
+            return;
+          }
+          this.isStarredSandboxActive = true;
+          document.getElementById("starred-list-panel").classList.add("hidden");
+          document.getElementById("starred-sandbox-panel").classList.remove("hidden");
+          this.starredSandboxEngine.startStudySession(starred, starred.length);
+          this.refreshActiveUI();
+        }
+
+        exitStarredSandbox() {
+          this.isStarredSandboxActive = false;
+          document.getElementById("starred-sandbox-panel").classList.add("hidden");
+          document.getElementById("starred-list-panel").classList.remove("hidden");
+          this.renderStarredList();
+          this.refreshActiveUI();
+        }
+
+        startNewStudySession() {
+          const selectedSubdeck = document.getElementById("select-subdeck").value;
+          const limit = Math.max(1, parseInt(document.getElementById("input-session-size").value, 10) || 15);
+          const pool = selectedSubdeck === "__ALL__"
+            ? this.allCards
+            : this.allCards.filter(c => c.subdeck === selectedSubdeck);
+
+          this.studyEngine.startStudySession(pool, limit);
+          if (this.activeView === "study") this.refreshActiveUI();
+        }
+
+        startReviewSession() {
+          this.reviewEngine.startReviewSession(this.allCards);
+          this.renderReviewMonitor();
+          if (this.activeView === "review") this.refreshActiveUI();
+        }
+
+        handleStepPass(engine) {
+          const stageInfo = engine.getActiveStageConfig();
+          if (!stageInfo) return;
+          if (!stageInfo.isLastStep) {
+            engine.advanceStep();
+            this.refreshActiveUI();
+            return;
+          }
+          engine.recordCardSuccess();
+          if (!engine.isSandbox) {
+            this.syncNow(engine, false);
+            this.updateDueBadge();
+            this.renderReviewMonitor();
+          }
+          this.refreshActiveUI();
+        }
+
+        handleCardFail(engine) {
+          engine.recordCardFailure();
+          if (!engine.isSandbox) {
+            this.syncNow(engine, false);
+            this.updateDueBadge();
+            this.renderReviewMonitor();
+          }
+          this.refreshActiveUI();
+        }
+
+        handleReviewOutcome(isFamiliar) {
+          const { demotedCard } = this.reviewEngine.recordReviewOutcome(isFamiliar);
+          if (demotedCard) {
+            this.studyEngine.prependRelearnCard(demotedCard);
+          }
+          this.syncNow(this.reviewEngine, false);
+          this.updateDueBadge();
+          this.renderReviewMonitor();
+          this.refreshActiveUI();
+        }
+
+        refreshActiveUI() {
+          const starBtn = document.getElementById("btn-star-card");
+
+          if (this.activeView === "starred" && this.isStarredSandboxActive) {
+            starBtn.classList.add("hidden");
+            document.getElementById("progress-counter").textContent =
+              `${this.starredSandboxEngine.completedCount}/${this.starredSandboxEngine.totalTarget}`;
+            const stageInfo = this.starredSandboxEngine.getActiveStageConfig();
+            if (!stageInfo) {
+              document.getElementById("stage-badge").textContent = "加强完成";
+              this.sandboxRenderer.renderEmpty(false, true);
+              return;
+            }
+            document.getElementById("stage-badge").textContent = stageInfo.stageLabel;
+            this.sandboxRenderer.renderCard(this.starredSandboxEngine.currentCard, stageInfo);
+            return;
+          }
+
+          if (this.activeView !== "study" && this.activeView !== "review") {
+            starBtn.classList.add("hidden");
+            return;
+          }
+
+          const isReview = this.activeView === "review";
+          const engine = isReview ? this.reviewEngine : this.studyEngine;
+          const renderer = isReview ? this.reviewRenderer : this.studyRenderer;
+
+          starBtn.classList.remove("hidden");
+          document.getElementById("progress-counter").textContent =
+            `${engine.completedCount}/${engine.totalTarget}`;
+
+          const stageInfo = engine.getActiveStageConfig();
+          if (!stageInfo) {
+            document.getElementById("stage-badge").textContent = "已清空";
+            starBtn.textContent = "☆";
+            starBtn.classList.remove("starred");
+            renderer.renderEmpty(isReview, false);
+            this.syncNow(engine, true);
+            return;
+          }
+
+          const card = engine.currentCard;
+          starBtn.textContent = card.starred ? "★" : "☆";
+          starBtn.classList.toggle("starred", Boolean(card.starred));
+          document.getElementById("stage-badge").textContent = stageInfo.stageLabel;
+          renderer.renderCard(card, stageInfo);
+        }
+
+        async syncNow(engine, syncGithub = false) {
+          const updates = engine.flushUpdates();
+          if (updates.length > 0 || syncGithub) {
+            await this.api.syncProgress(updates, "chinese", syncGithub);
+          }
+        }
+
+        renderAllCardsList() {
+          const filterSubdeck = document.getElementById("all-filter-subdeck").value || "__ALL__";
+          const keyword = (document.getElementById("all-search-input").value || "").trim().toLowerCase();
+
+          const filtered = this.allCards.filter(c => {
+            if (filterSubdeck !== "__ALL__" && c.subdeck !== filterSubdeck) return false;
+            if (!keyword) return true;
+            const text = `${c.sentence} ${c.target} ${c.pos} ${c.meaning} ${c.source || ""}`.toLowerCase();
+            return text.includes(keyword);
+          });
+
+          document.getElementById("all-cards-count").textContent = filtered.length;
+          const box = document.getElementById("all-cards-list-box");
+
+          if (filtered.length === 0) {
+            box.innerHTML = `<p class="hint-text" style="text-align:center; padding:24px 0;">没有匹配的卡片。</p>`;
+            return;
+          }
+
+          box.innerHTML = filtered.map(c => {
+            const statusText = c.mastered
+              ? `已通关 · 巩固${c.reps || 0}次`
+              : (c.streak > 0 ? `学习中 · 第${c.streak + 1}阶` : "未开始");
+            return `
+              <div class="starred-item">
+                <div>
+                  <div class="starred-item-main">
+                    <strong>【${c.target}】</strong> ${c.sentence.replace(/\{\{|\}\}/g, "")}
+                    <span class="card-status-tag">${statusText}</span>
+                  </div>
+                  <div class="starred-item-sub">${c.pos}｜${c.meaning}（${c.subdeck}）</div>
+                </div>
+                <button class="star-btn ${c.starred ? "starred" : ""}" data-toggle-star="${c.id}" title="收藏/取消">${c.starred ? "★" : "☆"}</button>
+              </div>
+            `;
+          }).join("");
+
+          box.querySelectorAll("[data-toggle-star]").forEach(btn => {
+            btn.addEventListener("click", async () => {
+              const card = this.allCards.find(c => c.id === btn.dataset.toggleStar);
+              if (card) {
+                card.starred = card.starred ? 0 : 1;
+                await this.api.toggleStar(card.id, Boolean(card.starred));
+                this.renderAllCardsList();
+                this.renderStarredList();
+              }
+            });
+          });
+        }
+
+        renderStarredList() {
+          const starred = this.allCards.filter(c => Boolean(c.starred));
+          document.getElementById("starred-count").textContent = starred.length;
+          const box = document.getElementById("starred-list-box");
+
+          if (starred.length === 0) {
+            box.innerHTML = `<p class="hint-text" style="text-align:center; padding:24px 0;">暂无收藏卡片，做题时点击右上角「☆」即可加入此处。</p>`;
+            return;
+          }
+
+          box.innerHTML = starred.map(c => `
+            <div class="starred-item">
+              <div>
+                <div class="starred-item-main"><strong>【${c.target}】</strong> ${c.sentence.replace(/\{\{|\}\}/g, "")}</div>
+                <div class="starred-item-sub">${c.pos}｜${c.meaning}（${c.subdeck}）</div>
+              </div>
+              <button class="mini-btn" data-unstar="${c.id}">取消</button>
+            </div>
+          `).join("");
+
+          box.querySelectorAll("[data-unstar]").forEach(btn => {
+            btn.addEventListener("click", async () => {
+              const card = this.allCards.find(c => c.id === btn.dataset.unstar);
+              if (card) {
+                card.starred = 0;
+                await this.api.toggleStar(card.id, false);
+                this.renderStarredList();
+              }
+            });
+          });
+        }
+
+        downloadFile(filename, content, mimeType = "text/plain;charset=utf-8") {
+          const blob = new Blob([content], { type: mimeType });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = filename;
+          a.click();
+          URL.revokeObjectURL(url);
+        }
+
+        exportCards(onlyStarred, format) {
+          const list = onlyStarred ? this.allCards.filter(c => Boolean(c.starred)) : this.allCards;
+          if (list.length === 0) {
+            alert("当前没有可导出的卡片！");
+            return;
+          }
+          const dateStr = new Date().toISOString().slice(0, 10);
+          if (format === "json") {
+            this.downloadFile(`wenyan-${onlyStarred ? "starred" : "all"}-${dateStr}.json`, JSON.stringify(list, null, 2), "application/json");
+          } else {
+            const lines = list.map(c => [
+              c.sentence, c.target, c.pos, c.meaning,
+              (c.distractors || []).join("/"),
+              c.source || ""
+            ].join("\t"));
+            this.downloadFile(`wenyan-starred-${dateStr}.txt`, lines.join("\n"));
+          }
+        }
+
+        bindEvents() {
+          const fsBtn = document.getElementById("btn-fullscreen");
+          fsBtn.addEventListener("click", async () => {
+            try {
+              if (!document.fullscreenElement) {
+                await document.documentElement.requestFullscreen();
+                fsBtn.textContent = "退出";
+              } else {
+                await document.exitFullscreen();
+                fsBtn.textContent = "全屏";
+              }
+            } catch (_) {}
+          });
+          document.addEventListener("fullscreenchange", () => {
+            fsBtn.textContent = document.fullscreenElement ? "退出" : "全屏";
+          });
+
+          const monitorModal = document.getElementById("modal-monitor");
+          const statsModal = document.getElementById("modal-stats");
+
+          document.getElementById("btn-open-monitor").addEventListener("click", () => {
+            this.renderReviewMonitor();
+            monitorModal.classList.remove("hidden");
+          });
+          document.getElementById("btn-close-monitor").addEventListener("click", () => monitorModal.classList.add("hidden"));
+          monitorModal.addEventListener("click", (e) => { if (e.target === monitorModal) monitorModal.classList.add("hidden"); });
+
+          document.getElementById("btn-open-stats").addEventListener("click", () => {
+            this.renderStatsModal();
+            statsModal.classList.remove("hidden");
+          });
+          document.getElementById("btn-close-stats").addEventListener("click", () => statsModal.classList.add("hidden"));
+          statsModal.addEventListener("click", (e) => { if (e.target === statsModal) statsModal.classList.add("hidden"); });
+
+          document.querySelectorAll(".nav-tab").forEach(btn => {
+            btn.addEventListener("click", () => this.switchView(btn.dataset.view));
+          });
+
+          document.getElementById("btn-restart-session").addEventListener("click", () => this.startNewStudySession());
+          document.getElementById("select-subdeck").addEventListener("change", () => this.startNewStudySession());
+          document.getElementById("btn-start-review").addEventListener("click", () => this.startReviewSession());
+
+          // 复习页顶部快捷切换复习模式一 / 模式二
+          const quickRevMode = document.getElementById("review-mode-quick");
+          quickRevMode.value = this.rules.review_mode || "classic";
+          quickRevMode.addEventListener("change", () => {
+            this.rules.review_mode = quickRevMode.value;
+            document.getElementById("set-review-mode").value = this.rules.review_mode;
+            this.api.saveRules(this.rules);
+            this.reviewEngine.rules = this.rules;
+            this.refreshActiveUI();
+          });
+
+          document.getElementById("btn-simulate-day").addEventListener("click", () => {
+            const mastered = this.allCards.filter(c => Boolean(c.mastered));
+            if (mastered.length === 0) {
+              alert("当前还没有已通关的卡片！请先在「新学」页完成至少1张卡片的4阶学习。");
+              return;
+            }
+            const updates = [];
+            mastered.forEach(c => {
+              c.due_at = (c.due_at || Date.now()) - DAY_MS;
+              updates.push({
+                card_id: c.id,
+                streak: c.streak,
+                mastered: 1,
+                starred: c.starred || 0,
+                lapsed: false,
+                lapses: c.lapses || 0,
+                correct_count: c.correct_count || 0,
+                relearn_priority: 0,
+                reps: c.reps || 0,
+                interval_days: c.interval_days || 0,
+                ease_factor: c.ease_factor || 2.5,
+                due_at: c.due_at
+              });
+            });
+            this.api.syncProgress(updates, "chinese", false);
+            this.updateDueBadge();
+            this.startReviewSession();
+          });
+
+          document.getElementById("polysemy-word-select").addEventListener("change", () => this.renderPolysemyQuiz());
+          document.getElementById("btn-polysemy-next").addEventListener("click", () => this.renderPolysemyQuiz());
+
+          document.getElementById("btn-start-starred-sandbox").addEventListener("click", () => this.startStarredSandbox());
+          document.getElementById("btn-exit-starred-sandbox").addEventListener("click", () => this.exitStarredSandbox());
+
+          document.getElementById("all-filter-subdeck").addEventListener("change", () => this.renderAllCardsList());
+          document.getElementById("all-search-input").addEventListener("input", () => this.renderAllCardsList());
+
+          document.getElementById("btn-star-card").addEventListener("click", async () => {
+            const activeEngine = this.activeView === "review" ? this.reviewEngine : this.studyEngine;
+            const card = activeEngine.currentCard;
+            if (!card) return;
+            card.starred = card.starred ? 0 : 1;
+            const starBtn = document.getElementById("btn-star-card");
+            starBtn.textContent = card.starred ? "★" : "☆";
+            starBtn.classList.toggle("starred", Boolean(card.starred));
+            await this.api.toggleStar(card.id, Boolean(card.starred));
+            this.renderStarredList();
+          });
+
+          document.getElementById("btn-export-starred-txt").addEventListener("click", () => this.exportCards(true, "txt"));
+          document.getElementById("btn-export-starred-json").addEventListener("click", () => this.exportCards(true, "json"));
+          document.getElementById("btn-export-all-json").addEventListener("click", () => this.exportCards(false, "json"));
+
+          document.getElementById("btn-backup-github").addEventListener("click", async (e) => {
+            const btn = e.target;
+            btn.disabled = true;
+            btn.textContent = "正在推送备份至 GitHub...";
+            try {
+              const res = await this.api.triggerGithubFullBackup("chinese");
+              if (res.ok) alert("全量题库、复习进度与收藏夹已成功备份至 GitHub！");
+              else alert(`备份失败：${res.error || "请检查 Worker 配置与 GitHub Token"}`);
+            } finally {
+              btn.disabled = false;
+              btn.textContent = "立即全量备份至 GitHub";
+            }
+          });
+        }
+
+        switchView(viewName) {
+          this.activeView = viewName;
+          document.querySelectorAll(".nav-tab").forEach(t => t.classList.toggle("active", t.dataset.view === viewName));
+          document.querySelectorAll(".view-container").forEach(v => v.classList.toggle("active", v.id === `view-${viewName}`));
+
+          if (viewName === "review") {
+            document.getElementById("review-mode-quick").value = this.rules.review_mode || "classic";
+            this.renderReviewMonitor();
+            if (!this.reviewEngine.currentCard) this.startReviewSession();
+            else this.refreshActiveUI();
+          } else if (viewName === "polysemy") {
+            this.populatePolysemyWords();
+            this.renderPolysemyQuiz();
+            this.refreshActiveUI();
+          } else if (viewName === "study") {
+            this.refreshActiveUI();
+          } else if (viewName === "all") {
+            this.renderAllCardsList();
+            this.refreshActiveUI();
+          } else if (viewName === "starred") {
+            if (!this.isStarredSandboxActive) this.renderStarredList();
+            this.refreshActiveUI();
+          } else {
+            this.refreshActiveUI();
+          }
+        }
+
+        renderSettingsPanel() {
+          const targetInput = document.getElementById("set-mastery-target");
+          const gapInput = document.getElementById("set-requeue-gap");
+          const listEl = document.getElementById("set-stages-list");
+          const revModeSelect = document.getElementById("set-review-mode");
+          const revChoiceInput = document.getElementById("set-rev-choice-count");
+          const revBlurInput = document.getElementById("set-rev-blur-count");
+          const workerInput = document.getElementById("set-worker-url");
+
+          targetInput.value = this.rules.mastery_target;
+          gapInput.value = Math.max(3, this.rules.requeue_gap || 3);
+          revModeSelect.value = this.rules.review_mode || "classic";
+          revChoiceInput.value = typeof this.rules.review_choice_count === "number" ? this.rules.review_choice_count : 1;
+          revBlurInput.value = typeof this.rules.review_blur_count === "number" ? this.rules.review_blur_count : 1;
+          workerInput.value = this.api.getWorkerUrl();
+
+          const renderRows = () => {
+            const count = Math.max(1, Math.min(8, parseInt(targetInput.value, 10) || 4));
+            const tplOptions = Object.entries(DEFAULT_TEMPLATES.templates)
+              .map(([id, t]) => `<option value="${id}">${t.name}</option>`).join("");
+
+            listEl.innerHTML = "";
+            for (let i = 0; i < count; i++) {
+              const existingTpl = this.rules.stages[i]?.template_id || "tpl_choice_4";
+              const row = document.createElement("div");
+              row.className = "stage-config-row";
+              row.innerHTML = `
+                <span>第 ${i + 1} 阶（累计 ${i} 次时）</span>
+                <select class="form-control stage-tpl-select" data-streak="${i}">${tplOptions}</select>
+              `;
+              row.querySelector("select").value = existingTpl;
+              listEl.appendChild(row);
+            }
+          };
+
+          renderRows();
+          targetInput.addEventListener("change", renderRows);
+
+          document.getElementById("btn-save-rules").addEventListener("click", () => {
+            const selects = listEl.querySelectorAll(".stage-tpl-select");
+            const newStages = Array.from(selects).map(s => ({
+              streak: parseInt(s.dataset.streak, 10),
+              template_id: s.value
+            }));
+
+            const revChoice = Math.max(0, Math.min(8, parseInt(revChoiceInput.value, 10) || 0));
+            let revBlur = Math.max(0, Math.min(8, parseInt(revBlurInput.value, 10) || 0));
+            if (revChoice === 0 && revBlur === 0) {
+              revBlur = 1;
+              revBlurInput.value = 1;
+            }
+
+            this.rules = {
+              default_session_size: parseInt(document.getElementById("input-session-size").value, 10) || 15,
+              requeue_gap: Math.max(3, parseInt(gapInput.value, 10) || 3),
+              mastery_target: newStages.length,
+              review_mode: revModeSelect.value,
+              review_choice_count: revChoice,
+              review_blur_count: revBlur,
+              stages: newStages
+            };
+            this.api.saveRules(this.rules);
+            this.studyEngine.rules = this.rules;
+            this.reviewEngine.rules = this.rules;
+            this.starredSandboxEngine.rules = this.rules;
+            document.getElementById("review-mode-quick").value = this.rules.review_mode;
+            this.startNewStudySession();
+            alert("阶梯与复习配置已更新！");
+          });
+
+          document.getElementById("btn-save-endpoint").addEventListener("click", async () => {
+            this.api.setWorkerUrl(workerInput.value);
+            await this.reloadCards();
+            alert("后端地址已保存并完成同步！");
+          });
+        }
+      }
+
+      window.addEventListener("DOMContentLoaded", () => new App());
+    })();
+  </script>
+</body>
+</html>

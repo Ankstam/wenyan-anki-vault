@@ -1,6 +1,7 @@
 [
   {
     "id": "jp_001",
+    "subject": "japanese",
     "subdeck": "N5核心词汇",
     "sentence": "{{大}}きい",
     "target": "大",
@@ -24,13 +25,14 @@
     "reps": 1,
     "interval_days": 1,
     "ease_factor": 2.5,
-    "due_at": 1795996782949,
-    "lapses": 2,
-    "correct_count": 7,
+    "due_at": 1795996910487,
+    "lapses": 1,
+    "correct_count": 4,
     "relearn_priority": 0
   },
   {
     "id": "jp_002",
+    "subject": "japanese",
     "subdeck": "N5核心词汇",
     "sentence": "{{小}}さい",
     "target": "小",
@@ -54,13 +56,14 @@
     "reps": 1,
     "interval_days": 1,
     "ease_factor": 2.5,
-    "due_at": 1795996769648,
-    "lapses": 0,
-    "correct_count": 4,
+    "due_at": 1795996921176,
+    "lapses": 2,
+    "correct_count": 6,
     "relearn_priority": 0
   },
   {
     "id": "jp_003",
+    "subject": "japanese",
     "subdeck": "N5核心词汇",
     "sentence": "{{学}}生",
     "target": "学",
@@ -84,8 +87,8 @@
     "reps": 1,
     "interval_days": 1,
     "ease_factor": 2.5,
-    "due_at": 1795996770644,
-    "lapses": 0,
+    "due_at": 1795996915671,
+    "lapses": 1,
     "correct_count": 4,
     "relearn_priority": 0
   }

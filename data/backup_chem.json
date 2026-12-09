@@ -56,5 +56,34 @@
     "lapses": 0,
     "correct_count": 1,
     "relearn_priority": 0
+  },
+  {
+    "id": "chem_1796826043078_0",
+    "subject": "chemistry",
+    "subdeck": "元素与化合物",
+    "stem": "下列关于氢氧燃料电池（碱性环境）正、负极反应方程式组合正确的是？",
+    "target": "碱性氢氧燃料电池",
+    "answer": "负极：$H_2 - 2e^- + 2OH^- = 2H_2O$；正极：$O_2 + 4e^- + 2H_2O = 4OH^-$",
+    "meaning": "碱性条件下，负极消耗$OH^-$，正极生成$OH^-$，不会出现$H^+$",
+    "distractors": [
+      "负极：$H_2 - 2e^- = 2H^+$；正极：$O_2 + 4e^- + 4H^+ = 2H_2O$",
+      "负极：$H_2 - 2e^- + 2OH^- = 2H_2O$；正极：$O_2 + 4e^- = 2O^{2-}$",
+      "负极：$H_2 - 2e^- = 2H^+$；正极：$O_2 + 4e^- + 2H_2O = 4OH^-$"
+    ],
+    "source": "碱式氢氧，负耗氢氧，正生氢氧",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
+    "streak": 1,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 0.5,
+    "ease_factor": 2,
+    "due_at": 1796869297433,
+    "lapses": 0,
+    "correct_count": 1,
+    "relearn_priority": 0
   }
 ]

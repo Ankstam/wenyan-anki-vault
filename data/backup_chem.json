@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "id": "chem_1796825777543_0",
+    "subject": "chemistry",
+    "subdeck": "元素与化合物",
+    "stem": "下列哪个是电解池阳极离子放电顺序？",
+    "target": "阳极放电顺序",
+    "answer": "$S^{2-}>I^->Br^->Cl^->OH^->含氧酸根>F^-$",
+    "meaning": "阳极还原性越强优先失电子，遵循该放电顺序",
+    "distractors": [
+      "$I^->S^{2-}>Br^->Cl^->OH^->含氧酸根>F^-$",
+      "$S^{2-}>Br^->I^->Cl^->OH^->含氧酸根>F^-$",
+      "$S^{2-}>I^->Cl^->Br^->OH^->含氧酸根>F^-$"
+    ],
+    "source": "硫碘溴氯氢氧根，酸根氟放最后",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
+    "streak": 1,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 0.5,
+    "ease_factor": 2,
+    "due_at": 1796869000248,
+    "lapses": 0,
+    "correct_count": 1,
+    "relearn_priority": 0
+  },
+  {
+    "id": "chem_1796825809412_0",
+    "subject": "chemistry",
+    "subdeck": "原电池",
+    "stem": "下列哪个是电解池阴极离子放电顺序？",
+    "target": "阴极放电顺序",
+    "answer": "$Ag^+>Fe^{3+}>Cu^{2+}>H^+(酸)>Fe^{2+}>Zn^{2+}$",
+    "meaning": "阴极氧化性越强优先得电子，银离子氧化性最强",
+    "distractors": [
+      "$Fe^{3+}>Ag^+>Cu^{2+}>H^+(酸)>Fe^{2+}>Zn^{2+}$",
+      "$Ag^+>Cu^{2+}>Fe^{3+}>H^+(酸)>Fe^{2+}>Zn^{2+}$",
+      "$Ag^+>Fe^{3+}>H^+(酸)>Cu^{2+}>Fe^{2+}>Zn^{2+}$"
+    ],
+    "source": "银三铁铜酸氢铁锌",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
+    "streak": 1,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 0.5,
+    "ease_factor": 2,
+    "due_at": 1796869023394,
+    "lapses": 0,
+    "correct_count": 1,
+    "relearn_priority": 0
+  }
+]

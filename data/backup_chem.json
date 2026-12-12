@@ -1,34 +1,5 @@
 [
   {
-    "id": "chem_1796825777543_0",
-    "subject": "chemistry",
-    "subdeck": "元素与化合物",
-    "stem": "下列哪个是电解池阳极离子放电顺序？",
-    "target": "阳极放电顺序",
-    "answer": "$S^{2-}>I^->Br^->Cl^->OH^->含氧酸根>F^-$",
-    "meaning": "阳极还原性越强优先失电子，遵循该放电顺序",
-    "distractors": [
-      "$I^->S^{2-}>Br^->Cl^->OH^->含氧酸根>F^-$",
-      "$S^{2-}>Br^->I^->Cl^->OH^->含氧酸根>F^-$",
-      "$S^{2-}>I^->Cl^->Br^->OH^->含氧酸根>F^-$"
-    ],
-    "source": "硫碘溴氯氢氧根，酸根氟放最后",
-    "template": "tpl_choice",
-    "params": {
-      "optionCount": 4
-    },
-    "streak": 1,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 0.5,
-    "ease_factor": 2,
-    "due_at": 1796869000248,
-    "lapses": 0,
-    "correct_count": 1,
-    "relearn_priority": 0
-  },
-  {
     "id": "chem_1796825809412_0",
     "subject": "chemistry",
     "subdeck": "原电池",
@@ -46,21 +17,108 @@
     "params": {
       "optionCount": 4
     },
+    "streak": 0,
+    "mastered": 0,
+    "starred": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.6,
+    "due_at": 0,
+    "lapses": 2,
+    "correct_count": 2,
+    "relearn_priority": 1797084724464
+  },
+  {
+    "id": "chem_1796826517845_0",
+    "subject": "chemistry",
+    "subdeck": "原电池",
+    "stem": "下列关于电镀和粗铜精炼电极选择说法正确的是？",
+    "target": "电镀、铜的电解精炼",
+    "answer": "镀层金属（粗铜）作阳极，待镀金属（纯铜）作阴极",
+    "meaning": "电镀：阳极是镀层金属；粗铜精炼：粗铜放阳极；阴极都是被保护/析出纯铜的一方",
+    "distractors": [
+      "待镀金属作阳极，镀层金属作阴极",
+      "纯铜作阳极，粗铜作阴极",
+      "阴阳极都用粗铜"
+    ],
+    "source": "镀阳精粗，阴待镀纯铜",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
+    "streak": 1,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 0.5,
+    "ease_factor": 1.6,
+    "due_at": 1797127888661,
+    "lapses": 2,
+    "correct_count": 1,
+    "relearn_priority": 0
+  },
+  {
+    "id": "chem_1796826517845_1",
+    "subject": "chemistry",
+    "subdeck": "原电池",
+    "stem": "下列口诀对应电解池电极连接正确的是？",
+    "target": "电解池电极连接口诀",
+    "answer": "接正阳，接负阴",
+    "meaning": "电源正极接阳极，电源负极接阴极，阳极发生氧化反应，阴极发生还原反应",
+    "distractors": [
+      "接正阴，接负阳",
+      "阳负接，阴正接",
+      "阳是负，阴是正"
+    ],
+    "source": "正阳负阴，阳氧阴还",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
+    "streak": 1,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 3,
+    "interval_days": 2,
+    "ease_factor": 2,
+    "due_at": 1797257533380,
+    "lapses": 0,
+    "correct_count": 5,
+    "relearn_priority": 0
+  },
+  {
+    "id": "chem_1796826517845_2",
+    "subject": "chemistry",
+    "subdeck": "原电池",
+    "stem": "下列关于氢氧燃料电池（酸性环境）正、负极反应方程式组合正确的是？",
+    "target": "酸性氢氧燃料电池",
+    "answer": "负极：$H_2 - 2e^- = 2H^+$；正极：$O_2 + 4e^- + 4H^+ = 2H_2O$",
+    "meaning": "酸性体系有大量$H^+$，正极结合氢离子生成水，无$OH^-$参与",
+    "distractors": [
+      "负极：$H_2 - 2e^- + 2OH^- = 2H_2O$；正极：$O_2 + 4e^- + 4H^+ = 2H_2O$",
+      "负极：$H_2 - 2e^- = 2H^+$；正极：$O_2 + 4e^- + 2H_2O = 4OH^-$",
+      "负极：$H_2 - 2e^- + 2H_2O = 4H^+$；正极：$O_2 + 4e^- = 2O^{2-}$"
+    ],
+    "source": "酸式氢氧，负出氢离子，正合氢离子",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
     "streak": 1,
     "mastered": 1,
     "starred": 0,
     "reps": 1,
     "interval_days": 0.5,
     "ease_factor": 2,
-    "due_at": 1796869023394,
+    "due_at": 1797127826142,
     "lapses": 0,
     "correct_count": 1,
     "relearn_priority": 0
   },
   {
-    "id": "chem_1796826043078_0",
+    "id": "chem_1796826517845_3",
     "subject": "chemistry",
-    "subdeck": "元素与化合物",
+    "subdeck": "原电池",
     "stem": "下列关于氢氧燃料电池（碱性环境）正、负极反应方程式组合正确的是？",
     "target": "碱性氢氧燃料电池",
     "answer": "负极：$H_2 - 2e^- + 2OH^- = 2H_2O$；正极：$O_2 + 4e^- + 2H_2O = 4OH^-$",
@@ -81,7 +139,36 @@
     "reps": 1,
     "interval_days": 0.5,
     "ease_factor": 2,
-    "due_at": 1796869297433,
+    "due_at": 1797127838838,
+    "lapses": 0,
+    "correct_count": 1,
+    "relearn_priority": 0
+  },
+  {
+    "id": "chem_1796826517846_4",
+    "subject": "chemistry",
+    "subdeck": "原电池",
+    "stem": "下列关于$Fe^{2+}$、$Fe^{3+}$检验描述正确的是？",
+    "target": "亚铁离子、铁离子检验",
+    "answer": "$Fe^{3+}$加KSCN溶液，溶液变为血红色；$Fe^{2+}$先加KSCN无明显现象，再加氯水变血红色",
+    "meaning": "$Fe^{3+}$与$SCN^-$结合显血红色；$Fe^{2+}$本身不和KSCN显色，需要被氧化为$Fe^{3+}$才显色",
+    "distractors": [
+      "$Fe^{3+}$加KSCN产生红色沉淀；$Fe^{2+}$加KSCN直接变血红色",
+      "$Fe^{3+}$加KSCN无现象；$Fe^{2+}$加氯水后再加KSCN无变化",
+      "$Fe^{3+}$滴入NaOH生成白色沉淀；$Fe^{2+}$滴入NaOH直接得到红褐色沉淀"
+    ],
+    "source": "铁红亚铁无，加氯才变红",
+    "template": "tpl_choice",
+    "params": {
+      "optionCount": 4
+    },
+    "streak": 1,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 0.5,
+    "ease_factor": 2,
+    "due_at": 1797127854901,
     "lapses": 0,
     "correct_count": 1,
     "relearn_priority": 0

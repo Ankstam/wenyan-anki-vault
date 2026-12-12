@@ -3720,5 +3720,129 @@
     "lapses": 1,
     "correct_count": 6,
     "relearn_priority": 0
+  },
+  {
+    "id": "jp_1797056048912_0",
+    "subject": "japanese",
+    "subdeck": "形容词",
+    "sentence": "{{特別}}",
+    "target": "特別",
+    "kana": "とくべつ",
+    "meaning": "特别的",
+    "distractors": [
+      "じ",
+      "ゆ",
+      "う",
+      "り"
+    ],
+    "meaning_distractors": [
+      "自由的",
+      "普通的",
+      "简单的"
+    ],
+    "source": "特別（とくべつ）",
+    "streak": 5,
+    "mastered": 1,
+    "starred": 1,
+    "reps": 1,
+    "interval_days": 1,
+    "ease_factor": 2.1,
+    "due_at": 1797142701296,
+    "lapses": 2,
+    "correct_count": 6,
+    "relearn_priority": 0
+  },
+  {
+    "id": "jp_1797056048912_1",
+    "subject": "japanese",
+    "subdeck": "形容词",
+    "sentence": "{{自由}}",
+    "target": "自由",
+    "kana": "じゆう",
+    "meaning": "自由的",
+    "distractors": [
+      "と",
+      "く",
+      "べ",
+      "つ"
+    ],
+    "meaning_distractors": [
+      "特别的",
+      "忙碌的",
+      "严格的"
+    ],
+    "source": "自由（じゆう）",
+    "streak": 5,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 1,
+    "ease_factor": 2.5,
+    "due_at": 1797142654532,
+    "lapses": 0,
+    "correct_count": 5,
+    "relearn_priority": 0
+  },
+  {
+    "id": "jp_1797056048912_2",
+    "subject": "japanese",
+    "subdeck": "形容词",
+    "sentence": "{{立派}}",
+    "target": "立派",
+    "kana": "りっぱ",
+    "meaning": "出色的，气派的，优秀的",
+    "distractors": [
+      "い",
+      "ろ",
+      "と",
+      "く"
+    ],
+    "meaning_distractors": [
+      "普通的",
+      "简陋的",
+      "自由的"
+    ],
+    "source": "立派（りっぱ）",
+    "streak": 5,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 1,
+    "ease_factor": 2.3,
+    "due_at": 1797142680681,
+    "lapses": 1,
+    "correct_count": 5,
+    "relearn_priority": 0
+  },
+  {
+    "id": "jp_1797056048912_3",
+    "subject": "japanese",
+    "subdeck": "形容词",
+    "sentence": "{{色々}}",
+    "target": "色々",
+    "kana": "いろいろ",
+    "meaning": "各种各样的",
+    "distractors": [
+      "り",
+      "っ",
+      "ぱ",
+      "じ"
+    ],
+    "meaning_distractors": [
+      "单一的",
+      "特别的",
+      "出色的"
+    ],
+    "source": "色々（いろいろ）",
+    "streak": 5,
+    "mastered": 1,
+    "starred": 0,
+    "reps": 1,
+    "interval_days": 1,
+    "ease_factor": 2.5,
+    "due_at": 1797142663592,
+    "lapses": 0,
+    "correct_count": 5,
+    "relearn_priority": 0
   }
 ]

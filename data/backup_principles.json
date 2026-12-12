@@ -1,0 +1,155 @@
+[
+  {
+    "id": "pr_1797079373805",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "我的未来是什么",
+    "answer": "拥有学历的智慧与健康的身体，去寻找我所爱的翔子",
+    "distractors": [
+      "在中国与垃圾结伴为友，成为小混混或庸俗的人，被中国人亲手弄死",
+      "成为庸俗的人，在隐蔽的小角落看着虚拟的色情重复自慰",
+      "自暴自弃，早自己找点努力就好，然后成为庸俗一员"
+    ],
+    "note": "我是我",
+    "starred": 0,
+    "correct_count": 1,
+    "lapses": 0,
+    "created_at": 1797079373805
+  },
+  {
+    "id": "pr_1797079743168",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "对中国人的定义",
+    "answer": "人材与利用",
+    "distractors": [
+      "同类",
+      "同伴",
+      "同伙"
+    ],
+    "note": "他们伤害我太多了",
+    "starred": 0,
+    "correct_count": 1,
+    "lapses": 0,
+    "created_at": 1797079743168
+  },
+  {
+    "id": "pr_1797079961764",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "如何对待中国人",
+    "answer": "得到他们的智慧，成为自己的智慧",
+    "distractors": [
+      "同类对待，他开心我开心，他伤心我伤心",
+      "施暴者对待，他打我我不还，他骂我我内耗",
+      "敌人对待，他们的东西都是脏的，我不要高考"
+    ],
+    "note": "不要自己害了自己",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797079961764
+  },
+  {
+    "id": "pr_1797080150225",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "我要在一天中做什么",
+    "answer": "高考备考，三分难度四分难度进行训练，直到会写满分",
+    "distractors": [
+      "刷短视频，将一天的时间就不浪费",
+      "看色情，看虚拟的恶魔侵蚀自己",
+      "重复内耗，使精力耗空让自己不想学习"
+    ],
+    "note": "每时每刻生命都在消失",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797080150225
+  },
+  {
+    "id": "pr_1797080489061",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "对网络的态度",
+    "answer": "用于对自己有利，如学业的提升，体质的提高，生命的安全",
+    "distractors": [
+      "学习千奇百怪的知识，如IT新闻，VPN知识，两性知识",
+      "看色情，如雄性强暴雌性，虚拟Vtber的中年男人用变声器进行asmr",
+      "成为网络的奴隶，他们给我看什么我就看什么，被吸引到我就直接点击看"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797080489061
+  },
+  {
+    "id": "pr_1797080807423",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "对于网络的各种内容",
+    "answer": "反不是提高学业的都不要",
+    "distractors": [
+      "反不是女孩色情的都不要",
+      "反不是吸引我注意力的都不要",
+      "反不是有害信息的我都要"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797080807423
+  },
+  {
+    "id": "pr_1797081054058",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "对于知识",
+    "answer": "得到知识，记住知识，立马写题，重复写题",
+    "distractors": [
+      "得到知识，忘记知识，知道忘记，在次得到",
+      "得到知识，写在笔记，摔到一边，没有意义",
+      "不想学习，自暴自弃，成为庸俗的人"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797081054058
+  },
+  {
+    "id": "pr_1797081396281",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "我在哪里",
+    "answer": "中国，我必须离开中国，",
+    "distractors": [
+      "日本，我正在旅行，我正十分开心",
+      "新加坡，我正在工作，这些钱够我开心",
+      "中国，我正在玩手机，浪费时间，不想努力"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797081396281
+  },
+  {
+    "id": "pr_1797081485189",
+    "category": "决策与判断",
+    "type": "choice4",
+    "prompt": "周围的中国人对我怎么样",
+    "answer": "害我",
+    "distractors": [
+      "爱我",
+      "想我",
+      "亲我"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 0,
+    "lapses": 0,
+    "created_at": 1797081485189
+  }
+]

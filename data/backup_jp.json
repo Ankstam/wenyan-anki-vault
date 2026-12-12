@@ -4795,15 +4795,15 @@
       "旅行"
     ],
     "source": "残業する（ざんぎょうする）",
-    "streak": 0,
-    "mastered": 0,
+    "streak": 5,
+    "mastered": 1,
     "starred": 0,
-    "reps": 0,
-    "interval_days": 0,
-    "ease_factor": 2.5,
-    "due_at": 0,
-    "lapses": 0,
-    "correct_count": 0,
+    "reps": 1,
+    "interval_days": 1,
+    "ease_factor": 2.1,
+    "due_at": 1797152135151,
+    "lapses": 2,
+    "correct_count": 5,
     "relearn_priority": 0
   }
 ]

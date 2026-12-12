@@ -12,9 +12,10 @@
     ],
     "note": "我是我",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 4,
     "lapses": 0,
-    "created_at": 1797079373805
+    "created_at": 1797079373805,
+    "_requeued": false
   },
   {
     "id": "pr_1797079743168",
@@ -29,16 +30,17 @@
     ],
     "note": "他们伤害我太多了",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 4,
     "lapses": 0,
-    "created_at": 1797079743168
+    "created_at": 1797079743168,
+    "_requeued": false
   },
   {
     "id": "pr_1797079961764",
     "category": "决策与判断",
     "type": "choice4",
     "prompt": "如何对待中国人",
-    "answer": "得到他们的智慧，成为自己的智慧",
+    "answer": "得到高智商的智慧，忽略低等",
     "distractors": [
       "同类对待，他开心我开心，他伤心我伤心",
       "施暴者对待，他打我我不还，他骂我我内耗",
@@ -46,9 +48,10 @@
     ],
     "note": "不要自己害了自己",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 2,
     "lapses": 0,
-    "created_at": 1797079961764
+    "created_at": 1797079961764,
+    "_requeued": false
   },
   {
     "id": "pr_1797080150225",
@@ -57,15 +60,16 @@
     "prompt": "我要在一天中做什么",
     "answer": "高考备考，三分难度四分难度进行训练，直到会写满分",
     "distractors": [
-      "刷短视频，将一天的时间就不浪费",
+      "刷短视频，将一天的时间浪费",
       "看色情，看虚拟的恶魔侵蚀自己",
       "重复内耗，使精力耗空让自己不想学习"
     ],
     "note": "每时每刻生命都在消失",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "lapses": 0,
-    "created_at": 1797080150225
+    "created_at": 1797080150225,
+    "_requeued": false
   },
   {
     "id": "pr_1797080489061",
@@ -80,9 +84,10 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "lapses": 0,
-    "created_at": 1797080489061
+    "created_at": 1797080489061,
+    "_requeued": false
   },
   {
     "id": "pr_1797080807423",
@@ -97,9 +102,10 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "lapses": 0,
-    "created_at": 1797080807423
+    "created_at": 1797080807423,
+    "_requeued": false
   },
   {
     "id": "pr_1797081054058",
@@ -114,9 +120,10 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "lapses": 0,
-    "created_at": 1797081054058
+    "created_at": 1797081054058,
+    "_requeued": false
   },
   {
     "id": "pr_1797081396281",
@@ -131,9 +138,10 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "lapses": 0,
-    "created_at": 1797081396281
+    "created_at": 1797081396281,
+    "_requeued": false
   },
   {
     "id": "pr_1797081485189",
@@ -148,8 +156,9 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 0,
+    "correct_count": 1,
     "lapses": 0,
-    "created_at": 1797081485189
+    "created_at": 1797081485189,
+    "_requeued": false
   }
 ]

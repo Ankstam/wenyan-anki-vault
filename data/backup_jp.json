@@ -25,7 +25,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798680648585,
+    "due_at": 1798594248585,
     "lapses": 0,
     "correct_count": 10,
     "relearn_priority": 0
@@ -56,7 +56,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798212065253,
+    "due_at": 1798125665253,
     "lapses": 1,
     "correct_count": 12,
     "relearn_priority": 0
@@ -87,7 +87,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798680642757,
+    "due_at": 1798594242757,
     "lapses": 0,
     "correct_count": 10,
     "relearn_priority": 0
@@ -118,7 +118,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798680647483,
+    "due_at": 1798594247483,
     "lapses": 0,
     "correct_count": 10,
     "relearn_priority": 0
@@ -149,7 +149,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798212065822,
+    "due_at": 1798125665822,
     "lapses": 1,
     "correct_count": 10,
     "relearn_priority": 0
@@ -180,7 +180,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798680662142,
+    "due_at": 1798594262142,
     "lapses": 0,
     "correct_count": 10,
     "relearn_priority": 0
@@ -211,7 +211,7 @@
     "reps": 4,
     "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797779977213,
+    "due_at": 1797693577213,
     "lapses": 3,
     "correct_count": 10,
     "relearn_priority": 0
@@ -239,13 +239,13 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 3,
-    "interval_days": 5,
+    "reps": 4,
+    "interval_days": 9,
     "ease_factor": 1.7,
-    "due_at": 1797088877403,
+    "due_at": 1797896502862,
     "lapses": 4,
-    "correct_count": 20,
-    "relearn_priority": 1796078571414
+    "correct_count": 22,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044849_8",
@@ -273,10 +273,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797303062269,
+    "due_at": 1797216662269,
     "lapses": 17,
     "correct_count": 30,
-    "relearn_priority": 1796952691370
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_9",
@@ -304,7 +304,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1798075840750,
+    "due_at": 1797989440750,
     "lapses": 2,
     "correct_count": 15,
     "relearn_priority": 0
@@ -335,10 +335,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797212061700,
+    "due_at": 1797125661700,
     "lapses": 2,
     "correct_count": 11,
-    "relearn_priority": 1796829616821
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_11",
@@ -366,7 +366,7 @@
     "reps": 4,
     "interval_days": 8,
     "ease_factor": 1.5,
-    "due_at": 1797348218039,
+    "due_at": 1797261818039,
     "lapses": 5,
     "correct_count": 13,
     "relearn_priority": 0
@@ -397,7 +397,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798680720018,
+    "due_at": 1798594320018,
     "lapses": 0,
     "correct_count": 10,
     "relearn_priority": 0
@@ -428,7 +428,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798212066412,
+    "due_at": 1798125666412,
     "lapses": 1,
     "correct_count": 10,
     "relearn_priority": 0
@@ -459,7 +459,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1798075838905,
+    "due_at": 1797989438905,
     "lapses": 2,
     "correct_count": 15,
     "relearn_priority": 0
@@ -490,10 +490,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797212051381,
+    "due_at": 1797125651381,
     "lapses": 10,
     "correct_count": 28,
-    "relearn_priority": 1796656997925
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_16",
@@ -521,7 +521,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1797952778067,
+    "due_at": 1797866378067,
     "lapses": 2,
     "correct_count": 10,
     "relearn_priority": 0
@@ -552,7 +552,7 @@
     "reps": 4,
     "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797779988736,
+    "due_at": 1797693588736,
     "lapses": 3,
     "correct_count": 14,
     "relearn_priority": 0
@@ -580,13 +580,13 @@
     "streak": 5,
     "mastered": 1,
     "starred": 1,
-    "reps": 3,
-    "interval_days": 6,
+    "reps": 4,
+    "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1797175416778,
+    "due_at": 1798243265719,
     "lapses": 2,
-    "correct_count": 11,
-    "relearn_priority": 1796189626719
+    "correct_count": 13,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_19",
@@ -614,7 +614,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1797952785705,
+    "due_at": 1797866385705,
     "lapses": 2,
     "correct_count": 10,
     "relearn_priority": 0
@@ -642,13 +642,13 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 3,
-    "interval_days": 6,
+    "reps": 4,
+    "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1797175416063,
+    "due_at": 1798243264648,
     "lapses": 2,
-    "correct_count": 11,
-    "relearn_priority": 1796189660298
+    "correct_count": 13,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_21",
@@ -673,12 +673,12 @@
     "streak": 4,
     "mastered": 1,
     "starred": 0,
-    "reps": 4,
-    "interval_days": 5,
+    "reps": 5,
+    "interval_days": 7,
     "ease_factor": 1.3,
-    "due_at": 1797088875330,
+    "due_at": 1797723689563,
     "lapses": 6,
-    "correct_count": 18,
+    "correct_count": 20,
     "relearn_priority": 0
   },
   {
@@ -707,7 +707,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1797952788164,
+    "due_at": 1797866388164,
     "lapses": 2,
     "correct_count": 15,
     "relearn_priority": 0
@@ -738,7 +738,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1798075837293,
+    "due_at": 1797989437293,
     "lapses": 2,
     "correct_count": 15,
     "relearn_priority": 0
@@ -766,13 +766,13 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 3,
-    "interval_days": 5,
+    "reps": 4,
+    "interval_days": 9,
     "ease_factor": 1.7,
-    "due_at": 1797089005769,
+    "due_at": 1797896501847,
     "lapses": 4,
-    "correct_count": 11,
-    "relearn_priority": 1796189716899
+    "correct_count": 13,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_25",
@@ -797,13 +797,13 @@
     "streak": 6,
     "mastered": 1,
     "starred": 1,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797130344321,
+    "due_at": 1797378522779,
     "lapses": 13,
-    "correct_count": 20,
-    "relearn_priority": 1797043690290
+    "correct_count": 22,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_26",
@@ -831,7 +831,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1798075829540,
+    "due_at": 1797989429540,
     "lapses": 2,
     "correct_count": 12,
     "relearn_priority": 0
@@ -862,10 +862,10 @@
     "reps": 3,
     "interval_days": 7,
     "ease_factor": 2.3,
-    "due_at": 1797261817405,
+    "due_at": 1797175417405,
     "lapses": 1,
     "correct_count": 11,
-    "relearn_priority": 1796189686128
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_28",
@@ -894,10 +894,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797212055808,
+    "due_at": 1797125655808,
     "lapses": 2,
     "correct_count": 11,
-    "relearn_priority": 1796829643375
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_29",
@@ -926,7 +926,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1797952786508,
+    "due_at": 1797866386508,
     "lapses": 2,
     "correct_count": 10,
     "relearn_priority": 0
@@ -957,7 +957,7 @@
     "reps": 4,
     "interval_days": 13,
     "ease_factor": 2.1,
-    "due_at": 1798075846478,
+    "due_at": 1797989446478,
     "lapses": 2,
     "correct_count": 11,
     "relearn_priority": 0
@@ -988,7 +988,7 @@
     "reps": 4,
     "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797779987510,
+    "due_at": 1797693587510,
     "lapses": 3,
     "correct_count": 12,
     "relearn_priority": 0
@@ -1019,10 +1019,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797212050059,
+    "due_at": 1797125650059,
     "lapses": 7,
     "correct_count": 25,
-    "relearn_priority": 1796656968253
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_33",
@@ -1050,7 +1050,7 @@
     "reps": 4,
     "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797779989307,
+    "due_at": 1797693589307,
     "lapses": 3,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1081,7 +1081,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798212067143,
+    "due_at": 1798125667143,
     "lapses": 1,
     "correct_count": 10,
     "relearn_priority": 0
@@ -1112,7 +1112,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798212067708,
+    "due_at": 1798125667708,
     "lapses": 1,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1140,13 +1140,13 @@
     "streak": 7,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797130349869,
+    "due_at": 1797378525123,
     "lapses": 7,
-    "correct_count": 22,
-    "relearn_priority": 1797043671965
+    "correct_count": 24,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_37",
@@ -1174,10 +1174,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797303057996,
+    "due_at": 1797216657996,
     "lapses": 22,
     "correct_count": 32,
-    "relearn_priority": 1796952795494
+    "relearn_priority": 0
   },
   {
     "id": "jp_1795914044850_38",
@@ -1205,7 +1205,7 @@
     "reps": 4,
     "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797780018046,
+    "due_at": 1797693618046,
     "lapses": 3,
     "correct_count": 13,
     "relearn_priority": 0
@@ -1236,10 +1236,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.9,
-    "due_at": 1797212061024,
+    "due_at": 1797125661024,
     "lapses": 3,
     "correct_count": 14,
-    "relearn_priority": 1796829576171
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_0",
@@ -1267,10 +1267,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797212077253,
+    "due_at": 1797125677253,
     "lapses": 10,
     "correct_count": 19,
-    "relearn_priority": 1796338040327
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_1",
@@ -1298,10 +1298,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.9,
-    "due_at": 1797303061155,
+    "due_at": 1797216661155,
     "lapses": 3,
     "correct_count": 20,
-    "relearn_priority": 1796952860141
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_2",
@@ -1329,7 +1329,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771767232,
+    "due_at": 1798685367232,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1360,7 +1360,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798335276512,
+    "due_at": 1798248876512,
     "lapses": 1,
     "correct_count": 13,
     "relearn_priority": 0
@@ -1391,7 +1391,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771768472,
+    "due_at": 1798685368472,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1422,10 +1422,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.9,
-    "due_at": 1797211951404,
+    "due_at": 1797125551404,
     "lapses": 3,
     "correct_count": 21,
-    "relearn_priority": 1796656833042
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_6",
@@ -1453,10 +1453,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.5,
-    "due_at": 1797211981805,
+    "due_at": 1797125581805,
     "lapses": 5,
     "correct_count": 16,
-    "relearn_priority": 1796338629442
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_7",
@@ -1481,13 +1481,13 @@
     "streak": 6,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797130335075,
+    "due_at": 1797378521186,
     "lapses": 1,
-    "correct_count": 10,
-    "relearn_priority": 1797043701078
+    "correct_count": 12,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_8",
@@ -1515,7 +1515,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771785297,
+    "due_at": 1798685385297,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1546,7 +1546,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771769711,
+    "due_at": 1798685369711,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1577,7 +1577,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771783168,
+    "due_at": 1798685383168,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1608,7 +1608,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771787728,
+    "due_at": 1798685387728,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1639,7 +1639,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771786554,
+    "due_at": 1798685386554,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1670,7 +1670,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771798868,
+    "due_at": 1798685398868,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1701,10 +1701,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797303059397,
+    "due_at": 1797216659397,
     "lapses": 2,
     "correct_count": 16,
-    "relearn_priority": 1796952854711
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_15",
@@ -1729,13 +1729,13 @@
     "streak": 6,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797130331532,
+    "due_at": 1797378526118,
     "lapses": 1,
-    "correct_count": 10,
-    "relearn_priority": 1797043790849
+    "correct_count": 12,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_16",
@@ -1763,7 +1763,7 @@
     "reps": 4,
     "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797903041894,
+    "due_at": 1797816641894,
     "lapses": 3,
     "correct_count": 17,
     "relearn_priority": 0
@@ -1794,10 +1794,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.7,
-    "due_at": 1797211950648,
+    "due_at": 1797125550648,
     "lapses": 4,
     "correct_count": 14,
-    "relearn_priority": 1796338725213
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707397_18",
@@ -1825,7 +1825,7 @@
     "reps": 4,
     "interval_days": 8,
     "ease_factor": 1.5,
-    "due_at": 1797520864610,
+    "due_at": 1797434464610,
     "lapses": 5,
     "correct_count": 15,
     "relearn_priority": 0
@@ -1856,7 +1856,7 @@
     "reps": 4,
     "interval_days": 16,
     "ease_factor": 2.3,
-    "due_at": 1798335277940,
+    "due_at": 1798248877940,
     "lapses": 1,
     "correct_count": 11,
     "relearn_priority": 0
@@ -1884,13 +1884,13 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 3,
-    "interval_days": 6,
+    "reps": 4,
+    "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797175307517,
+    "due_at": 1798070462785,
     "lapses": 3,
-    "correct_count": 16,
-    "relearn_priority": 1796078983994
+    "correct_count": 18,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_21",
@@ -1915,13 +1915,13 @@
     "streak": 6,
     "mastered": 1,
     "starred": 1,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797130302032,
+    "due_at": 1797378519881,
     "lapses": 12,
-    "correct_count": 24,
-    "relearn_priority": 1797043851597
+    "correct_count": 26,
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_22",
@@ -1949,10 +1949,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797211947995,
+    "due_at": 1797125547995,
     "lapses": 1,
     "correct_count": 14,
-    "relearn_priority": 1796338754876
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_23",
@@ -1974,16 +1974,16 @@
       "跳跃"
     ],
     "source": "登る（のぼる）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 3,
-    "interval_days": 6,
-    "ease_factor": 1.9,
-    "due_at": 1797175276437,
-    "lapses": 3,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.7,
+    "due_at": 0,
+    "lapses": 4,
     "correct_count": 14,
-    "relearn_priority": 1796078990956
+    "relearn_priority": 1797120031109
   },
   {
     "id": "jp_1796048707398_24",
@@ -2011,7 +2011,7 @@
     "reps": 4,
     "interval_days": 20,
     "ease_factor": 2.5,
-    "due_at": 1798771840870,
+    "due_at": 1798685440870,
     "lapses": 0,
     "correct_count": 11,
     "relearn_priority": 0
@@ -2042,7 +2042,7 @@
     "reps": 3,
     "interval_days": 8,
     "ease_factor": 2.5,
-    "due_at": 1797348092893,
+    "due_at": 1797261692893,
     "lapses": 0,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2073,7 +2073,7 @@
     "reps": 3,
     "interval_days": 7,
     "ease_factor": 2.3,
-    "due_at": 1797261678571,
+    "due_at": 1797175278571,
     "lapses": 1,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2104,10 +2104,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797303060327,
+    "due_at": 1797216660327,
     "lapses": 6,
     "correct_count": 15,
-    "relearn_priority": 1796952779094
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_28",
@@ -2135,7 +2135,7 @@
     "reps": 3,
     "interval_days": 7,
     "ease_factor": 2.3,
-    "due_at": 1797261693802,
+    "due_at": 1797175293802,
     "lapses": 1,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2166,10 +2166,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.9,
-    "due_at": 1797211949857,
+    "due_at": 1797125549857,
     "lapses": 3,
     "correct_count": 16,
-    "relearn_priority": 1796656858154
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_30",
@@ -2197,7 +2197,7 @@
     "reps": 3,
     "interval_days": 7,
     "ease_factor": 2.3,
-    "due_at": 1797261706664,
+    "due_at": 1797175306664,
     "lapses": 1,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2228,7 +2228,7 @@
     "reps": 3,
     "interval_days": 7,
     "ease_factor": 2.3,
-    "due_at": 1797261784151,
+    "due_at": 1797175384151,
     "lapses": 1,
     "correct_count": 13,
     "relearn_priority": 0
@@ -2259,10 +2259,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797211947089,
+    "due_at": 1797125547089,
     "lapses": 2,
     "correct_count": 14,
-    "relearn_priority": 1796656903507
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_33",
@@ -2290,7 +2290,7 @@
     "reps": 3,
     "interval_days": 8,
     "ease_factor": 2.5,
-    "due_at": 1797348176241,
+    "due_at": 1797261776241,
     "lapses": 0,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2321,7 +2321,7 @@
     "reps": 3,
     "interval_days": 8,
     "ease_factor": 2.5,
-    "due_at": 1797348183244,
+    "due_at": 1797261783244,
     "lapses": 0,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2352,10 +2352,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.3,
-    "due_at": 1797303052931,
+    "due_at": 1797216652931,
     "lapses": 12,
     "correct_count": 25,
-    "relearn_priority": 1796952813430
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_36",
@@ -2383,10 +2383,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 1.5,
-    "due_at": 1797212037200,
+    "due_at": 1797125637200,
     "lapses": 5,
     "correct_count": 12,
-    "relearn_priority": 1796338242528
+    "relearn_priority": 0
   },
   {
     "id": "jp_1796048707398_37",
@@ -2414,7 +2414,7 @@
     "reps": 3,
     "interval_days": 8,
     "ease_factor": 2.5,
-    "due_at": 1797348185043,
+    "due_at": 1797261785043,
     "lapses": 0,
     "correct_count": 9,
     "relearn_priority": 0
@@ -2442,12 +2442,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 1,
-    "reps": 3,
-    "interval_days": 6,
+    "reps": 4,
+    "interval_days": 11,
     "ease_factor": 1.9,
-    "due_at": 1797175386880,
+    "due_at": 1798070463549,
     "lapses": 3,
-    "correct_count": 9,
+    "correct_count": 11,
     "relearn_priority": 0
   },
   {
@@ -2476,10 +2476,10 @@
     "reps": 2,
     "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797211949040,
+    "due_at": 1797125549040,
     "lapses": 1,
     "correct_count": 14,
-    "relearn_priority": 1796656942904
+    "relearn_priority": 0
   },
   {
     "id": "jp_1797040637517_0",
@@ -2504,12 +2504,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797127946731,
+    "due_at": 1797378103820,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -2535,12 +2535,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.9,
-    "due_at": 1797128023939,
+    "due_at": 1797378105003,
     "lapses": 3,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -2563,16 +2563,16 @@
       "白色的"
     ],
     "source": "重い（おもい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797127607019,
-    "lapses": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797118820446
   },
   {
     "id": "jp_1797040637517_3",
@@ -2594,16 +2594,16 @@
       "圆的"
     ],
     "source": "軽い（かるい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797128675375,
-    "lapses": 13,
+    "due_at": 0,
+    "lapses": 14,
     "correct_count": 12,
-    "relearn_priority": 0
+    "relearn_priority": 1797118943576
   },
   {
     "id": "jp_1797040637517_4",
@@ -2628,12 +2628,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.5,
-    "due_at": 1797128589596,
+    "due_at": 1797378332836,
     "lapses": 5,
-    "correct_count": 13,
+    "correct_count": 15,
     "relearn_priority": 0
   },
   {
@@ -2656,16 +2656,16 @@
       "圆的"
     ],
     "source": "弱い（よわい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.9,
-    "due_at": 1797128230729,
-    "lapses": 3,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.7,
+    "due_at": 0,
+    "lapses": 4,
     "correct_count": 7,
-    "relearn_priority": 0
+    "relearn_priority": 1797118870593
   },
   {
     "id": "jp_1797040637517_6",
@@ -2687,16 +2687,16 @@
       "沉重的"
     ],
     "source": "明るい（あかるい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.9,
-    "due_at": 1797128144628,
-    "lapses": 3,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.7,
+    "due_at": 0,
+    "lapses": 4,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797118860376
   },
   {
     "id": "jp_1797040637517_7",
@@ -2718,16 +2718,16 @@
       "年轻的"
     ],
     "source": "暗い（くらい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797128659476,
-    "lapses": 11,
+    "due_at": 0,
+    "lapses": 12,
     "correct_count": 9,
-    "relearn_priority": 0
+    "relearn_priority": 1797118927909
   },
   {
     "id": "jp_1797040637517_8",
@@ -2749,16 +2749,16 @@
       "红色的"
     ],
     "source": "若い（わかい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797128403521,
-    "lapses": 6,
+    "due_at": 0,
+    "lapses": 7,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797118885063
   },
   {
     "id": "jp_1797040637517_9",
@@ -2780,16 +2780,16 @@
       "弱的"
     ],
     "source": "丸い（まるい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.7,
-    "due_at": 1797128577358,
-    "lapses": 4,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.5,
+    "due_at": 0,
+    "lapses": 5,
     "correct_count": 10,
-    "relearn_priority": 0
+    "relearn_priority": 1797118900749
   },
   {
     "id": "jp_1797040637517_10",
@@ -2811,16 +2811,16 @@
       "吵闹的"
     ],
     "source": "危ない（あぶない）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797129682032,
-    "lapses": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 7,
-    "relearn_priority": 0
+    "relearn_priority": 1797118964042
   },
   {
     "id": "jp_1797040637517_11",
@@ -2842,16 +2842,16 @@
       "黑色的"
     ],
     "source": "汚い（きたない）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797129771630,
-    "lapses": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 6,
-    "relearn_priority": 0
+    "relearn_priority": 1797119211441
   },
   {
     "id": "jp_1797040637517_12",
@@ -2873,16 +2873,16 @@
       "轻的"
     ],
     "source": "煩い（うるさい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.9,
-    "due_at": 1797129834681,
-    "lapses": 3,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.7,
+    "due_at": 0,
+    "lapses": 4,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119159847
   },
   {
     "id": "jp_1797040637517_13",
@@ -2907,12 +2907,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797129624959,
+    "due_at": 1797378383869,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -2938,12 +2938,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797129691745,
+    "due_at": 1797378385381,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -2969,12 +2969,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797129708115,
+    "due_at": 1797378386629,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -2997,16 +2997,16 @@
       "圆的"
     ],
     "source": "黒い（くろい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797129964285,
-    "lapses": 7,
+    "due_at": 0,
+    "lapses": 8,
     "correct_count": 8,
-    "relearn_priority": 0
+    "relearn_priority": 1797119182366
   },
   {
     "id": "jp_1797040637517_17",
@@ -3031,12 +3031,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797129748599,
+    "due_at": 1797378413051,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3059,16 +3059,16 @@
       "昏暗的"
     ],
     "source": "青い（あおい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797129978434,
-    "lapses": 10,
+    "due_at": 0,
+    "lapses": 11,
     "correct_count": 7,
-    "relearn_priority": 0
+    "relearn_priority": 1797119202135
   },
   {
     "id": "jp_1797040637517_19",
@@ -3090,16 +3090,16 @@
       "白色的"
     ],
     "source": "黄色い（きいろい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797129887207,
-    "lapses": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119172490
   },
   {
     "id": "jp_1797040637517_20",
@@ -3121,16 +3121,16 @@
       "黑色的"
     ],
     "source": "茶色い（ちゃいろい）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.1,
-    "due_at": 1797130689798,
-    "lapses": 2,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.9,
+    "due_at": 0,
+    "lapses": 3,
     "correct_count": 7,
-    "relearn_priority": 0
+    "relearn_priority": 1797119317557
   },
   {
     "id": "jp_1797040637517_21",
@@ -3152,16 +3152,16 @@
       "吵闹的"
     ],
     "source": "素晴らしい（すばらしい）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797130673372,
-    "lapses": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119303678
   },
   {
     "id": "jp_1797040637517_22",
@@ -3186,12 +3186,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797130638002,
+    "due_at": 1797378531603,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3217,12 +3217,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797130649377,
+    "due_at": 1797378526987,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3248,12 +3248,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797130658970,
+    "due_at": 1797378530774,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3279,12 +3279,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797141702288,
+    "due_at": 1797378661622,
     "lapses": 1,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3310,12 +3310,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797141735320,
+    "due_at": 1797378666527,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3338,16 +3338,16 @@
       "重要的"
     ],
     "source": "親切（しんせつ）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.9,
-    "due_at": 1797141875401,
-    "lapses": 3,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.7,
+    "due_at": 0,
+    "lapses": 4,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119455733
   },
   {
     "id": "jp_1797040637518_28",
@@ -3372,12 +3372,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797141715727,
+    "due_at": 1797378664786,
     "lapses": 1,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3403,12 +3403,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797141823728,
+    "due_at": 1797378678164,
     "lapses": 2,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3434,12 +3434,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797141778687,
+    "due_at": 1797378669717,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3465,12 +3465,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797141728545,
+    "due_at": 1797378665719,
     "lapses": 1,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3493,16 +3493,16 @@
       "温暖的"
     ],
     "source": "静か（しずか）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.1,
-    "due_at": 1797141837455,
-    "lapses": 2,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.9,
+    "due_at": 0,
+    "lapses": 3,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119429105
   },
   {
     "id": "jp_1797040637518_33",
@@ -3527,12 +3527,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797141771378,
+    "due_at": 1797378668219,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3558,12 +3558,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797142000140,
+    "due_at": 1797378778872,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3589,12 +3589,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797142167692,
+    "due_at": 1797378783771,
     "lapses": 2,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3617,16 +3617,16 @@
       "简单的"
     ],
     "source": "大切（たいせつ）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.5,
-    "due_at": 1797142247122,
-    "lapses": 5,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.3,
+    "due_at": 0,
+    "lapses": 6,
     "correct_count": 6,
-    "relearn_priority": 0
+    "relearn_priority": 1797119535906
   },
   {
     "id": "jp_1797040637518_37",
@@ -3651,12 +3651,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797142129273,
+    "due_at": 1797378779621,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3682,12 +3682,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.7,
-    "due_at": 1797142269253,
+    "due_at": 1797378801201,
     "lapses": 4,
-    "correct_count": 9,
+    "correct_count": 11,
     "relearn_priority": 0
   },
   {
@@ -3713,12 +3713,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797142196973,
+    "due_at": 1797378784728,
     "lapses": 1,
-    "correct_count": 6,
+    "correct_count": 8,
     "relearn_priority": 0
   },
   {
@@ -3741,16 +3741,16 @@
       "简单的"
     ],
     "source": "特別（とくべつ）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 1,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.1,
-    "due_at": 1797142701296,
-    "lapses": 2,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.9,
+    "due_at": 0,
+    "lapses": 3,
     "correct_count": 6,
-    "relearn_priority": 0
+    "relearn_priority": 1797119599036
   },
   {
     "id": "jp_1797056048912_1",
@@ -3775,12 +3775,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797142654532,
+    "due_at": 1797378802454,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3803,16 +3803,16 @@
       "自由的"
     ],
     "source": "立派（りっぱ）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797142680681,
-    "lapses": 1,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119577692
   },
   {
     "id": "jp_1797056048912_3",
@@ -3837,12 +3837,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797142663592,
+    "due_at": 1797378803516,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3868,12 +3868,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797150090761,
+    "due_at": 1797378959876,
     "lapses": 1,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3899,12 +3899,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150036023,
+    "due_at": 1797378957481,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3930,12 +3930,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150039853,
+    "due_at": 1797378960856,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3961,12 +3961,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150123133,
+    "due_at": 1797378965053,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -3992,12 +3992,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150169357,
+    "due_at": 1797378962487,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4023,12 +4023,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797150535243,
+    "due_at": 1797379052901,
     "lapses": 1,
-    "correct_count": 9,
+    "correct_count": 11,
     "relearn_priority": 0
   },
   {
@@ -4054,12 +4054,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150227322,
+    "due_at": 1797378966189,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4085,12 +4085,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797150237783,
+    "due_at": 1797378970799,
     "lapses": 1,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4113,16 +4113,16 @@
       "回答"
     ],
     "source": "忘れる（わすれる）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.5,
-    "due_at": 1797150660891,
-    "lapses": 5,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.3,
+    "due_at": 0,
+    "lapses": 6,
     "correct_count": 9,
-    "relearn_priority": 0
+    "relearn_priority": 1797119797582
   },
   {
     "id": "jp_1797063141306_9",
@@ -4144,16 +4144,16 @@
       "开始"
     ],
     "source": "覚える（おぼえる）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.5,
-    "due_at": 1797150617169,
-    "lapses": 5,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.3,
+    "due_at": 0,
+    "lapses": 6,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119786262
   },
   {
     "id": "jp_1797063141306_10",
@@ -4175,16 +4175,16 @@
       "忘记"
     ],
     "source": "疲れる（つかれる）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.5,
-    "due_at": 1797150671795,
-    "lapses": 5,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.3,
+    "due_at": 0,
+    "lapses": 6,
     "correct_count": 9,
-    "relearn_priority": 0
+    "relearn_priority": 1797119808997
   },
   {
     "id": "jp_1797063141306_11",
@@ -4209,12 +4209,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150300859,
+    "due_at": 1797378966928,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4237,16 +4237,16 @@
       "教"
     ],
     "source": "答える（こたえる）",
-    "streak": 5,
-    "mastered": 1,
-    "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.1,
-    "due_at": 1797150623059,
-    "lapses": 2,
+    "streak": 0,
+    "mastered": 0,
+    "starred": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.9,
+    "due_at": 0,
+    "lapses": 3,
     "correct_count": 7,
-    "relearn_priority": 0
+    "relearn_priority": 1797119791619
   },
   {
     "id": "jp_1797063141306_13",
@@ -4271,12 +4271,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797150402741,
+    "due_at": 1797378967861,
     "lapses": 1,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4302,12 +4302,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797150507041,
+    "due_at": 1797378968596,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4333,12 +4333,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797151334338,
+    "due_at": 1797379092819,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4361,16 +4361,16 @@
       "下车"
     ],
     "source": "居る（いる）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.5,
-    "due_at": 1797151512539,
-    "lapses": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.3,
+    "due_at": 0,
+    "lapses": 1,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119838950
   },
   {
     "id": "jp_1797063141306_17",
@@ -4392,16 +4392,16 @@
       "来"
     ],
     "source": "消える（きえる）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797151951702,
-    "lapses": 9,
+    "due_at": 0,
+    "lapses": 10,
     "correct_count": 8,
-    "relearn_priority": 0
+    "relearn_priority": 1797119970912
   },
   {
     "id": "jp_1797063141306_18",
@@ -4426,12 +4426,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797151405708,
+    "due_at": 1797379094550,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4457,12 +4457,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797151578965,
+    "due_at": 1797379119869,
     "lapses": 2,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4488,12 +4488,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.3,
-    "due_at": 1797151680618,
+    "due_at": 1797379135505,
     "lapses": 1,
-    "correct_count": 7,
+    "correct_count": 9,
     "relearn_priority": 0
   },
   {
@@ -4516,16 +4516,16 @@
       "驾驶"
     ],
     "source": "散歩する（さんぽする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.5,
-    "due_at": 1797151442031,
-    "lapses": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.3,
+    "due_at": 0,
+    "lapses": 1,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119830553
   },
   {
     "id": "jp_1797063141306_22",
@@ -4547,16 +4547,16 @@
       "约定"
     ],
     "source": "電話する（でんわする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.5,
-    "due_at": 1797151966739,
-    "lapses": 5,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.3,
+    "due_at": 0,
+    "lapses": 6,
     "correct_count": 13,
-    "relearn_priority": 0
+    "relearn_priority": 1797119977505
   },
   {
     "id": "jp_1797063141306_23",
@@ -4581,12 +4581,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 1.9,
-    "due_at": 1797151793927,
+    "due_at": 1797379136525,
     "lapses": 3,
-    "correct_count": 7,
+    "correct_count": 9,
     "relearn_priority": 0
   },
   {
@@ -4612,12 +4612,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.1,
-    "due_at": 1797151631280,
+    "due_at": 1797379133550,
     "lapses": 2,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4640,16 +4640,16 @@
       "运动"
     ],
     "source": "洗濯する（せんたくする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 1.5,
-    "due_at": 1797151841180,
-    "lapses": 5,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.3,
+    "due_at": 0,
+    "lapses": 6,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119932418
   },
   {
     "id": "jp_1797063141306_26",
@@ -4674,12 +4674,12 @@
     "streak": 5,
     "mastered": 1,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 2,
+    "interval_days": 3,
     "ease_factor": 2.5,
-    "due_at": 1797151665027,
+    "due_at": 1797379134672,
     "lapses": 0,
-    "correct_count": 5,
+    "correct_count": 7,
     "relearn_priority": 0
   },
   {
@@ -4702,16 +4702,16 @@
       "约定"
     ],
     "source": "運動する（うんどうする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.5,
-    "due_at": 1797151833909,
-    "lapses": 0,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.3,
+    "due_at": 0,
+    "lapses": 1,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119918071
   },
   {
     "id": "jp_1797063141306_28",
@@ -4733,16 +4733,16 @@
       "加班"
     ],
     "source": "旅行する（りょこうする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
+    "reps": 0,
+    "interval_days": 0,
     "ease_factor": 1.3,
-    "due_at": 1797152043341,
-    "lapses": 6,
+    "due_at": 0,
+    "lapses": 7,
     "correct_count": 17,
-    "relearn_priority": 0
+    "relearn_priority": 1797119989207
   },
   {
     "id": "jp_1797063141306_29",
@@ -4764,16 +4764,16 @@
       "加班"
     ],
     "source": "約束する（やくそくする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.3,
-    "due_at": 1797151893457,
-    "lapses": 1,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 2.1,
+    "due_at": 0,
+    "lapses": 2,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797119954951
   },
   {
     "id": "jp_1797063141306_30",
@@ -4795,15 +4795,15 @@
       "旅行"
     ],
     "source": "残業する（ざんぎょうする）",
-    "streak": 5,
-    "mastered": 1,
+    "streak": 0,
+    "mastered": 0,
     "starred": 0,
-    "reps": 1,
-    "interval_days": 1,
-    "ease_factor": 2.1,
-    "due_at": 1797152135151,
-    "lapses": 2,
+    "reps": 0,
+    "interval_days": 0,
+    "ease_factor": 1.9,
+    "due_at": 0,
+    "lapses": 3,
     "correct_count": 5,
-    "relearn_priority": 0
+    "relearn_priority": 1797120017147
   }
 ]

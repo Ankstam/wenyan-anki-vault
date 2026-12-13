@@ -8,11 +8,11 @@
     "distractors": [
       "在中国与垃圾结伴为友，成为小混混或庸俗的人，被中国人亲手弄死",
       "成为庸俗的人，在隐蔽的小角落看着虚拟的色情重复自慰",
-      "自暴自弃，早自己找点努力就好，然后成为庸俗一员"
+      "自暴自弃，早知道自己努力就好，然后成为庸俗一员"
     ],
     "note": "我是我",
     "starred": 0,
-    "correct_count": 4,
+    "correct_count": 6,
     "lapses": 0,
     "created_at": 1797079373805,
     "_requeued": false
@@ -30,7 +30,7 @@
     ],
     "note": "他们伤害我太多了",
     "starred": 0,
-    "correct_count": 4,
+    "correct_count": 6,
     "lapses": 0,
     "created_at": 1797079743168,
     "_requeued": false
@@ -48,7 +48,7 @@
     ],
     "note": "不要自己害了自己",
     "starred": 0,
-    "correct_count": 2,
+    "correct_count": 4,
     "lapses": 0,
     "created_at": 1797079961764,
     "_requeued": false
@@ -66,7 +66,7 @@
     ],
     "note": "每时每刻生命都在消失",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 3,
     "lapses": 0,
     "created_at": 1797080150225,
     "_requeued": false
@@ -84,7 +84,7 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 3,
     "lapses": 0,
     "created_at": 1797080489061,
     "_requeued": false
@@ -102,7 +102,7 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 3,
     "lapses": 0,
     "created_at": 1797080807423,
     "_requeued": false
@@ -120,7 +120,7 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 3,
     "lapses": 0,
     "created_at": 1797081054058,
     "_requeued": false
@@ -138,7 +138,7 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 3,
     "lapses": 0,
     "created_at": 1797081396281,
     "_requeued": false
@@ -156,9 +156,43 @@
     ],
     "note": "",
     "starred": 0,
-    "correct_count": 1,
+    "correct_count": 3,
     "lapses": 0,
     "created_at": 1797081485189,
     "_requeued": false
+  },
+  {
+    "id": "pr_1797118124710",
+    "category": "情绪与心态",
+    "type": "choice4",
+    "prompt": "我是人吗",
+    "answer": "能控制本能的就是人类",
+    "distractors": [
+      "出生到死一直就是人类",
+      "我就是人类",
+      "我一直就是人类"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 3,
+    "lapses": 0,
+    "created_at": 1797118124710
+  },
+  {
+    "id": "pr_1797144204562",
+    "category": "情绪与心态",
+    "type": "choice4",
+    "prompt": "对于网络的使用",
+    "answer": "只局限于知识与健康，其他一切都是假的",
+    "distractors": [
+      "丰富且高质量，一切都要有",
+      "对自己有利的都要，其他不要",
+      "找任何有用的，花费一切时间"
+    ],
+    "note": "",
+    "starred": 0,
+    "correct_count": 1,
+    "lapses": 0,
+    "created_at": 1797144204562
   }
 ]

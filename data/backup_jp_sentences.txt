@@ -1,0 +1,170 @@
+{
+  "schema": "jp_sentence_backup_v1",
+  "exported_at": "2026-12-26T06:52:21.929Z",
+  "cards": [
+    {
+      "id": "jp_sent_001",
+      "subdeck": "N5日常造句",
+      "zh": "我每天早上喝咖啡",
+      "chunks": [
+        "私",
+        "は",
+        "毎朝",
+        "コーヒー",
+        "を",
+        "飲み",
+        "ます"
+      ],
+      "kana": "わたし は まいあさ コーヒー を のみ ます",
+      "note": "「は」提示主题，「を」提示动作宾语，「ます」为礼貌助动词。"
+    },
+    {
+      "id": "jp_sent_002",
+      "subdeck": "N5日常造句",
+      "zh": "明天去图书馆学习",
+      "chunks": [
+        "明日",
+        "図書館",
+        "へ",
+        "勉強",
+        "し",
+        "に",
+        "行き",
+        "ます"
+      ],
+      "kana": "あした としょかん へ べんきょう し に いき ます",
+      "note": "「へ」表移动方向，「に」表目的，「し」为する连用形，「ます」表礼貌。"
+    },
+    {
+      "id": "jp_sent_003",
+      "subdeck": "N5日常造句",
+      "zh": "这座公园安静又漂亮",
+      "chunks": [
+        "この",
+        "公園",
+        "は",
+        "静か",
+        "で",
+        "きれい",
+        "です"
+      ],
+      "kana": "この こうえん は しずか で きれい です",
+      "note": "连体词「この」独立，な形容词用「で」连接，句尾接助动词「です」。"
+    },
+    {
+      "id": "jp_sent_004",
+      "subdeck": "N5日常造句",
+      "zh": "昨天晚上没看电视就睡了",
+      "chunks": [
+        "昨日",
+        "の",
+        "夜",
+        "テレビ",
+        "を",
+        "見",
+        "ない",
+        "で",
+        "寝",
+        "ました"
+      ],
+      "kana": "きのう の よる テレビ を み ない で ね ました",
+      "note": "「の」连接名词，否定助动词「ない」+「で」表“没做……就……”，「ました」表过去礼貌。"
+    },
+    {
+      "id": "jp_sent_005",
+      "subdeck": "N5日常造句",
+      "zh": "我朋友的房间很小",
+      "chunks": [
+        "私",
+        "の",
+        "友達",
+        "の",
+        "部屋",
+        "は",
+        "とても",
+        "小さい",
+        "です"
+      ],
+      "kana": "わたし の ともだち の へや は とても ちいさい です",
+      "note": "同一句中的多个「の」各自独立，い形容词后接助动词「です」。"
+    },
+    {
+      "id": "jp_sent_006",
+      "subdeck": "N5日常造句",
+      "zh": "请打开教室的窗户",
+      "chunks": [
+        "教室",
+        "の",
+        "窓",
+        "を",
+        "開け",
+        "て",
+        "ください"
+      ],
+      "kana": "きょうしつ の まど を あけ て ください",
+      "note": "「の」连接限定名词，「て」为接续助词，「ください」表礼貌请求。"
+    }
+  ],
+  "progress": {
+    "jp_sent_001": {
+      "card_id": "jp_sent_001",
+      "streak": 2,
+      "mastered": 0,
+      "correct_count": 2
+    },
+    "jp_sent_002": {
+      "card_id": "jp_sent_002",
+      "streak": 0,
+      "mastered": 0,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 0,
+      "interval_days": 0,
+      "due_at": 0,
+      "ease_factor": 2.1
+    },
+    "jp_sent_003": {
+      "card_id": "jp_sent_003",
+      "streak": 1,
+      "mastered": 0,
+      "correct_count": 1
+    }
+  },
+  "rules": {
+    "default_session_size": 15,
+    "requeue_gap": 3,
+    "mastery_target": 4,
+    "review_mode": "classic",
+    "review_choice_count": 1,
+    "review_blur_count": 1,
+    "stages": [
+      {
+        "streak": 0,
+        "template_id": "tpl_sentence_puzzle"
+      },
+      {
+        "streak": 1,
+        "template_id": "tpl_blur_reveal"
+      },
+      {
+        "streak": 2,
+        "template_id": "tpl_sentence_puzzle"
+      },
+      {
+        "streak": 3,
+        "template_id": "tpl_blur_reveal"
+      }
+    ]
+  },
+  "uiSettings": {
+    "theme": "light",
+    "selectedSubdeck": "__ALL__",
+    "sessionSize": 15,
+    "reviewModeQuick": "classic",
+    "allFilterSubdeck": "__ALL__",
+    "importSubdeck": "N5日常造句",
+    "importDelimiterType": "\\t",
+    "importCustomDelimiter": "",
+    "lastSyncedAt": "2026-12-26T06:52:21.929Z"
+  }
+}

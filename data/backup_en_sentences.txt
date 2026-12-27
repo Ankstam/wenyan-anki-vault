@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-27T08:01:34.919Z",
+  "exported_at": "2026-12-27T08:57:18.259Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -2948,6 +2948,75 @@
       "due_at": 1798444894046,
       "ease_factor": 1.7,
       "correct_count": 4
+    },
+    "en_sent_1798342765463_10": {
+      "card_id": "en_sent_1798342765463_10",
+      "streak": 0,
+      "mastered": 0,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 0,
+      "interval_days": 0,
+      "due_at": 0,
+      "ease_factor": 2.3
+    },
+    "en_sent_1798356846393_0": {
+      "card_id": "en_sent_1798356846393_0",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798448209075
+    },
+    "en_sent_1798356846393_1": {
+      "card_id": "en_sent_1798356846393_1",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798448178339,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_2": {
+      "card_id": "en_sent_1798356846393_2",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 3,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798448220792,
+      "ease_factor": 1.9,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_3": {
+      "card_id": "en_sent_1798356846393_3",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 3,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798448237054,
+      "ease_factor": 1.9,
+      "correct_count": 6
+    },
+    "en_sent_1798356846393_4": {
+      "card_id": "en_sent_1798356846393_4",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798448211644,
+      "ease_factor": 2.3,
+      "correct_count": 4
     }
   },
   "rules": {
@@ -2978,13 +3047,13 @@
   },
   "uiSettings": {
     "theme": "light",
-    "selectedSubdeck": "读后续写",
+    "selectedSubdeck": "口语",
     "sessionSize": 5,
     "reviewModeQuick": "classic",
     "allFilterSubdeck": "读后续写",
     "importSubdeck": "口语",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-27T08:01:34.919Z"
+    "lastSyncedAt": "2026-12-27T08:57:18.259Z"
   }
 }

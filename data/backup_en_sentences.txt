@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-27T05:37:47.878Z",
+  "exported_at": "2026-12-27T08:01:34.919Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -709,6 +709,2052 @@
         "warmth"
       ],
       "note": "give way to 固定短语“让位于”；grow closer 变亲密（2025 续写压轴）"
+    },
+    {
+      "id": "en_sent_1798356846393_0",
+      "subdeck": "口语",
+      "zh": "最近怎么样，好久没见了",
+      "chunks": [
+        "How",
+        "have",
+        "you",
+        "been",
+        "lately"
+      ],
+      "note": "现在完成时问近况，比 How are you 自然；lately 常搭完成时"
+    },
+    {
+      "id": "en_sent_1798356846393_1",
+      "subdeck": "口语",
+      "zh": "没啥特别的，就还是老样子",
+      "chunks": [
+        "Not",
+        "much,",
+        "just",
+        "the",
+        "usual",
+        "stuff"
+      ],
+      "note": "回应 What's up 的万能回答；usual stuff 指平时那些琐事"
+    },
+    {
+      "id": "en_sent_1798356846393_2",
+      "subdeck": "口语",
+      "zh": "真高兴终于又能和你碰面叙叙旧",
+      "chunks": [
+        "It's",
+        "great",
+        "to",
+        "finally",
+        "catch",
+        "up",
+        "with",
+        "you"
+      ],
+      "note": "catch up with sb 叙旧聊近况；finally 强调很久没见"
+    },
+    {
+      "id": "en_sent_1798356846393_3",
+      "subdeck": "口语",
+      "zh": "今天的天气再适合出门不过了",
+      "chunks": [
+        "The",
+        "weather",
+        "couldn't",
+        "be",
+        "better",
+        "for",
+        "going",
+        "out"
+      ],
+      "note": "couldn't be + 比较级，用否定形式表达最高级"
+    },
+    {
+      "id": "en_sent_1798356846393_4",
+      "subdeck": "口语",
+      "zh": "你平时周末一般都喜欢做点啥",
+      "chunks": [
+        "What",
+        "do",
+        "you",
+        "usually",
+        "do",
+        "on",
+        "weekends"
+      ],
+      "note": "破冰闲聊高频句；美式常用 on weekends，英式常用 at weekends"
+    },
+    {
+      "id": "en_sent_1798356846393_5",
+      "subdeck": "口语",
+      "zh": "这边刮起风了，看起来快要下雨了",
+      "chunks": [
+        "It's",
+        "getting",
+        "windy",
+        "and",
+        "looks",
+        "like",
+        "rain"
+      ],
+      "note": "get + 形容词表天气变化；looks like 省略主语 It"
+    },
+    {
+      "id": "en_sent_1798356846393_6",
+      "subdeck": "口语",
+      "zh": "顺便一提，这是我之前跟你提过的朋友",
+      "chunks": [
+        "By",
+        "the",
+        "way,",
+        "this",
+        "is",
+        "my",
+        "friend",
+        "I",
+        "told",
+        "you",
+        "about"
+      ],
+      "note": "by the way 转话题；定语从句省略 who/that，介词 about 留句尾"
+    },
+    {
+      "id": "en_sent_1798356846393_7",
+      "subdeck": "口语",
+      "zh": "你今天看起来休息得真不错",
+      "chunks": [
+        "You",
+        "look",
+        "really",
+        "well",
+        "rested",
+        "today"
+      ],
+      "note": "赞美人精神饱满的地道表达；well rested 睡得足、气色好"
+    },
+    {
+      "id": "en_sent_1798356846393_8",
+      "subdeck": "口语",
+      "zh": "抱歉，我待会儿还有事得先走了",
+      "chunks": [
+        "Sorry,",
+        "I",
+        "have",
+        "to",
+        "run",
+        "in",
+        "a",
+        "minute"
+      ],
+      "note": "have to run 口语“得赶紧走了”；in a minute 马上、一会儿"
+    },
+    {
+      "id": "en_sent_1798356846393_9",
+      "subdeck": "口语",
+      "zh": "今天聊得很开心，咱们改天再约",
+      "chunks": [
+        "It",
+        "was",
+        "fun",
+        "chatting",
+        "with",
+        "you,",
+        "let's",
+        "hang",
+        "out",
+        "again",
+        "soon"
+      ],
+      "note": "hang out 一起玩、聚聚；It was fun doing 告别收尾高频"
+    },
+    {
+      "id": "en_sent_1798356846393_10",
+      "subdeck": "口语",
+      "zh": "保持联系，到了家给我发个消息",
+      "chunks": [
+        "Keep",
+        "in",
+        "touch",
+        "and",
+        "text",
+        "me",
+        "when",
+        "you",
+        "get",
+        "home"
+      ],
+      "note": "keep in touch 保持联系；when 从句用一般现在时 get 表将来"
+    },
+    {
+      "id": "en_sent_1798356846393_11",
+      "subdeck": "口语",
+      "zh": "祝你今天愉快，路上注意安全",
+      "chunks": [
+        "Have",
+        "a",
+        "good",
+        "one",
+        "and",
+        "get",
+        "home",
+        "safe"
+      ],
+      "note": "have a good one 替代 day/evening 的百搭告别语"
+    },
+    {
+      "id": "en_sent_1798356846393_12",
+      "subdeck": "口语",
+      "zh": "不好意思，刚才没听清，能再说一遍吗",
+      "chunks": [
+        "Sorry,",
+        "I",
+        "didn't",
+        "quite",
+        "catch",
+        "that,",
+        "could",
+        "you",
+        "repeat",
+        "it"
+      ],
+      "note": "catch 熟词生义“听清”；比 say again 礼貌得多"
+    },
+    {
+      "id": "en_sent_1798356846393_13",
+      "subdeck": "口语",
+      "zh": "你介意稍微说慢一点吗",
+      "chunks": [
+        "Would",
+        "you",
+        "mind",
+        "speaking",
+        "a",
+        "little",
+        "more",
+        "slowly"
+      ],
+      "note": "Would you mind doing 礼貌请求；more slowly 修饰动词"
+    },
+    {
+      "id": "en_sent_1798356846393_14",
+      "subdeck": "口语",
+      "zh": "你刚刚说的那个词是什么意思",
+      "chunks": [
+        "What",
+        "do",
+        "you",
+        "mean",
+        "by",
+        "that",
+        "word"
+      ],
+      "note": "反问确认词义万能句；by 后接对方提到的词"
+    },
+    {
+      "id": "en_sent_1798356846393_15",
+      "subdeck": "口语",
+      "zh": "你的意思是我们明天得早点出发对吧",
+      "chunks": [
+        "So",
+        "you",
+        "mean",
+        "we",
+        "have",
+        "to",
+        "leave",
+        "early",
+        "tomorrow,",
+        "right"
+      ],
+      "note": "复述确认句；句尾 right 用来核实理解是否准确"
+    },
+    {
+      "id": "en_sent_1798356846393_16",
+      "subdeck": "口语",
+      "zh": "嗯，这么说我就完全明白了",
+      "chunks": [
+        "Oh,",
+        "that",
+        "makes",
+        "total",
+        "sense",
+        "now"
+      ],
+      "note": "make sense 有道理、讲得通、懂了；total 加强语气"
+    },
+    {
+      "id": "en_sent_1798356846393_17",
+      "subdeck": "口语",
+      "zh": "让我想想该怎么用话表达",
+      "chunks": [
+        "Let",
+        "me",
+        "think",
+        "how",
+        "to",
+        "put",
+        "this"
+      ],
+      "note": "put 熟词生义“措辞表达”；给自己争取思考时间的垫话"
+    },
+    {
+      "id": "en_sent_1798356846393_18",
+      "subdeck": "口语",
+      "zh": "话到嘴边了，我一时忘了怎么说",
+      "chunks": [
+        "It's",
+        "on",
+        "the",
+        "tip",
+        "of",
+        "my",
+        "tongue"
+      ],
+      "note": "经典习语“话到嘴边却想不起来”，表达词穷救场句"
+    },
+    {
+      "id": "en_sent_1798356846393_19",
+      "subdeck": "口语",
+      "zh": "抱歉刚才走神了，咱们说到哪儿了",
+      "chunks": [
+        "Sorry,",
+        "I",
+        "zoned",
+        "out,",
+        "where",
+        "were",
+        "we"
+      ],
+      "note": "zone out 短语动词“走神、发呆”；where were we 拉回主题"
+    },
+    {
+      "id": "en_sent_1798356846393_20",
+      "subdeck": "口语",
+      "zh": "那个名字听着耳熟，但我一时想不起是谁",
+      "chunks": [
+        "That",
+        "name",
+        "rings",
+        "a",
+        "bell,",
+        "but",
+        "I",
+        "can't",
+        "place",
+        "it"
+      ],
+      "note": "ring a bell 听着耳熟；place 熟词生义“回想起出处/身份”"
+    },
+    {
+      "id": "en_sent_1798356846393_21",
+      "subdeck": "口语",
+      "zh": "说到这个，我昨天正好遇到件类似的事",
+      "chunks": [
+        "Speaking",
+        "of",
+        "which,",
+        "something",
+        "similar",
+        "happened",
+        "to",
+        "me",
+        "yesterday"
+      ],
+      "note": "speaking of which 自然承接前文转话题"
+    },
+    {
+      "id": "en_sent_1798356846393_22",
+      "subdeck": "口语",
+      "zh": "我不是那个意思，可能我说得不太好",
+      "chunks": [
+        "That's",
+        "not",
+        "what",
+        "I",
+        "meant,",
+        "I",
+        "phrased",
+        "it",
+        "badly"
+      ],
+      "note": "澄清误会常用；phrase 作动词表示“表述、措辞”"
+    },
+    {
+      "id": "en_sent_1798356846393_23",
+      "subdeck": "口语",
+      "zh": "算了不提了，等我想起来再跟你说",
+      "chunks": [
+        "Never",
+        "mind,",
+        "I'll",
+        "let",
+        "you",
+        "know",
+        "when",
+        "I",
+        "remember"
+      ],
+      "note": "never mind 没关系、算了；主动收住卡壳的话题"
+    },
+    {
+      "id": "en_sent_1798356846393_24",
+      "subdeck": "口语",
+      "zh": "说实话，我觉得这玩意儿没那么值",
+      "chunks": [
+        "Honestly,",
+        "I",
+        "don't",
+        "think",
+        "it's",
+        "worth",
+        "it"
+      ],
+      "note": "否定前移 I don't think...；be worth it 值得（时间或钱）"
+    },
+    {
+      "id": "en_sent_1798356846393_25",
+      "subdeck": "口语",
+      "zh": "在我看来，这事儿真得看情况",
+      "chunks": [
+        "From",
+        "my",
+        "point",
+        "of",
+        "view,",
+        "it",
+        "really",
+        "depends"
+      ],
+      "note": "it depends 口语万能句“视情况而定”"
+    },
+    {
+      "id": "en_sent_1798356846393_26",
+      "subdeck": "口语",
+      "zh": "我完全同意你的看法，再赞同不过了",
+      "chunks": [
+        "I",
+        "couldn't",
+        "agree",
+        "with",
+        "you",
+        "more",
+        "on",
+        "that"
+      ],
+      "note": "couldn't agree more 否定比较级表最高级“完全同意”"
+    },
+    {
+      "id": "en_sent_1798356846393_27",
+      "subdeck": "口语",
+      "zh": "可不是嘛，我以前也经历过",
+      "chunks": [
+        "Tell",
+        "me",
+        "about",
+        "it,",
+        "I've",
+        "been",
+        "there",
+        "too"
+      ],
+      "note": "Tell me about it 表强烈共鸣“谁说不是呢”；I've been there 感同身受"
+    },
+    {
+      "id": "en_sent_1798356846393_28",
+      "subdeck": "口语",
+      "zh": "我懂你的出发点，但我还是有点担心",
+      "chunks": [
+        "I",
+        "get",
+        "where",
+        "you're",
+        "coming",
+        "from,",
+        "but",
+        "I'm",
+        "still",
+        "worried"
+      ],
+      "note": "先共情再转折；where you're coming from 你的想法/立场"
+    },
+    {
+      "id": "en_sent_1798356846393_29",
+      "subdeck": "口语",
+      "zh": "你说得有道理，不过说起来容易做起来难",
+      "chunks": [
+        "That's",
+        "a",
+        "fair",
+        "point,",
+        "though",
+        "it's",
+        "easier",
+        "said",
+        "than",
+        "done"
+      ],
+      "note": "fair point 有道理；easier said than done 经典口语习语"
+    },
+    {
+      "id": "en_sent_1798356846393_30",
+      "subdeck": "口语",
+      "zh": "我觉得两个选择各有优缺点",
+      "chunks": [
+        "I",
+        "guess",
+        "both",
+        "options",
+        "have",
+        "their",
+        "pros",
+        "and",
+        "cons"
+      ],
+      "note": "pros and cons 利弊优缺点；I guess 缓和主观语气"
+    },
+    {
+      "id": "en_sent_1798356846393_31",
+      "subdeck": "口语",
+      "zh": "老实说，我不确定那样做能不能行得通",
+      "chunks": [
+        "To",
+        "be",
+        "honest,",
+        "I'm",
+        "not",
+        "sure",
+        "that's",
+        "going",
+        "to",
+        "work"
+      ],
+      "note": "委婉反对代替 You're wrong；work 熟词生义“奏效”"
+    },
+    {
+      "id": "en_sent_1798356846393_32",
+      "subdeck": "口语",
+      "zh": "反正我个人完全看不出有什么区别",
+      "chunks": [
+        "I",
+        "personally",
+        "can't",
+        "tell",
+        "the",
+        "difference",
+        "at",
+        "all"
+      ],
+      "note": "tell 熟词生义“分辨”；not at all 加强否定"
+    },
+    {
+      "id": "en_sent_1798356846393_33",
+      "subdeck": "口语",
+      "zh": "往好处想，至少咱们发现得早",
+      "chunks": [
+        "On",
+        "the",
+        "bright",
+        "side,",
+        "at",
+        "least",
+        "we",
+        "caught",
+        "it",
+        "early"
+      ],
+      "note": "on the bright side 往积极面看；catch 熟词生义“及时发现”"
+    },
+    {
+      "id": "en_sent_1798356846393_34",
+      "subdeck": "口语",
+      "zh": "我现在还有点犹豫，睡一觉明天再决定",
+      "chunks": [
+        "I'm",
+        "on",
+        "the",
+        "fence,",
+        "so",
+        "I'll",
+        "sleep",
+        "on",
+        "it"
+      ],
+      "note": "on the fence 摇摆不定；sleep on it 习语“缓一晚上再定”"
+    },
+    {
+      "id": "en_sent_1798356846393_35",
+      "subdeck": "口语",
+      "zh": "归根结底，这事儿全由你自己决定",
+      "chunks": [
+        "At",
+        "the",
+        "end",
+        "of",
+        "the",
+        "day,",
+        "it's",
+        "totally",
+        "up",
+        "to",
+        "you"
+      ],
+      "note": "at the end of the day 归根结底；up to you 由你做主"
+    },
+    {
+      "id": "en_sent_1798356846393_36",
+      "subdeck": "口语",
+      "zh": "不会吧，你肯定是在开玩笑呢",
+      "chunks": [
+        "No",
+        "way,",
+        "you've",
+        "got",
+        "to",
+        "be",
+        "kidding",
+        "me"
+      ],
+      "note": "表示震惊不信的高频口语；have got to 比 must 更口语"
+    },
+    {
+      "id": "en_sent_1798356846393_37",
+      "subdeck": "口语",
+      "zh": "听你这么说我真是松了一口气",
+      "chunks": [
+        "What",
+        "a",
+        "relief",
+        "to",
+        "hear",
+        "that",
+        "from",
+        "you"
+      ],
+      "note": "What a relief 如释重负；后接不定式说明高兴的原因"
+    },
+    {
+      "id": "en_sent_1798356846393_38",
+      "subdeck": "口语",
+      "zh": "别太自责了，谁都有犯错的时候",
+      "chunks": [
+        "Don't",
+        "beat",
+        "yourself",
+        "up,",
+        "we",
+        "all",
+        "make",
+        "mistakes"
+      ],
+      "note": "beat oneself up 习语“过度自责、苛责自己”"
+    },
+    {
+      "id": "en_sent_1798356846393_39",
+      "subdeck": "口语",
+      "zh": "我太懂你的感受了，那肯定让人很抓狂",
+      "chunks": [
+        "I",
+        "totally",
+        "feel",
+        "you,",
+        "that",
+        "must",
+        "be",
+        "so",
+        "frustrating"
+      ],
+      "note": "I feel you 非常口语“我懂你”；must be 表合理推测"
+    },
+    {
+      "id": "en_sent_1798356846393_40",
+      "subdeck": "口语",
+      "zh": "忙了一整天，我现在整个人都累垮了",
+      "chunks": [
+        "I'm",
+        "completely",
+        "wiped",
+        "out",
+        "after",
+        "a",
+        "long",
+        "day"
+      ],
+      "note": "wiped out 精疲力竭，比 very tired 更生动"
+    },
+    {
+      "id": "en_sent_1798356846394_41",
+      "subdeck": "口语",
+      "zh": "谢天谢地，咱们赶在关门前到了",
+      "chunks": [
+        "Thank",
+        "goodness",
+        "we",
+        "made",
+        "it",
+        "before",
+        "it",
+        "closed"
+      ],
+      "note": "make it 及时赶到、成功办到；thank goodness 谢天谢地"
+    },
+    {
+      "id": "en_sent_1798356846394_42",
+      "subdeck": "口语",
+      "zh": "真抱歉，我刚才不是故意显得没礼貌",
+      "chunks": [
+        "I'm",
+        "really",
+        "sorry,",
+        "I",
+        "didn't",
+        "mean",
+        "to",
+        "sound",
+        "rude"
+      ],
+      "note": "mean to do 故意做；sound + 形容词“听起来……”"
+    },
+    {
+      "id": "en_sent_1798356846394_43",
+      "subdeck": "口语",
+      "zh": "别客气，我很乐意帮忙",
+      "chunks": [
+        "Don't",
+        "mention",
+        "it,",
+        "I",
+        "was",
+        "happy",
+        "to",
+        "help"
+      ],
+      "note": "回应道谢的常用地道搭配，比 You're welcome 更随和"
+    },
+    {
+      "id": "en_sent_1798356846394_44",
+      "subdeck": "口语",
+      "zh": "真替你开心，这完全是你应得的",
+      "chunks": [
+        "I'm",
+        "so",
+        "happy",
+        "for",
+        "you,",
+        "you",
+        "really",
+        "deserve",
+        "it"
+      ],
+      "note": "be happy for sb 替某人高兴；deserve 应得、配得上"
+    },
+    {
+      "id": "en_sent_1798356846394_45",
+      "subdeck": "口语",
+      "zh": "放轻松别着急，事情最终都会解决好的",
+      "chunks": [
+        "Take",
+        "it",
+        "easy,",
+        "everything",
+        "will",
+        "work",
+        "out",
+        "eventually"
+      ],
+      "note": "take it easy 放轻松；work out 短语动词“顺利解决”"
+    },
+    {
+      "id": "en_sent_1798356846394_46",
+      "subdeck": "口语",
+      "zh": "我真不敢相信自己在这事上这么粗心",
+      "chunks": [
+        "I",
+        "can't",
+        "believe",
+        "I",
+        "was",
+        "that",
+        "careless",
+        "about",
+        "it"
+      ],
+      "note": "that 作副词修饰形容词，相当于口语中的 so"
+    },
+    {
+      "id": "en_sent_1798356846394_47",
+      "subdeck": "口语",
+      "zh": "稍微歇一会儿什么也不干也是没关系的",
+      "chunks": [
+        "It's",
+        "okay",
+        "to",
+        "just",
+        "take",
+        "a",
+        "break",
+        "and",
+        "do",
+        "nothing"
+      ],
+      "note": "安慰劝歇句；just 缓和语气，表达卸下心理负担"
+    },
+    {
+      "id": "en_sent_1798356846394_48",
+      "subdeck": "口语",
+      "zh": "你有空的话能帮我搭把手吗",
+      "chunks": [
+        "Could",
+        "you",
+        "give",
+        "me",
+        "a",
+        "hand",
+        "if",
+        "you're",
+        "free"
+      ],
+      "note": "give sb a hand 习语“帮个忙”；加 if 从句更体贴"
+    },
+    {
+      "id": "en_sent_1798356846394_49",
+      "subdeck": "口语",
+      "zh": "帮个忙，顺路帮我拿一下快递好吗",
+      "chunks": [
+        "Do",
+        "me",
+        "a",
+        "favor",
+        "and",
+        "pick",
+        "up",
+        "my",
+        "package",
+        "on",
+        "your",
+        "way"
+      ],
+      "note": "do sb a favor 帮个忙；pick up 顺便取货；on your way 顺路"
+    },
+    {
+      "id": "en_sent_1798356846394_50",
+      "subdeck": "口语",
+      "zh": "你明天晚上有空一起随便吃点吗",
+      "chunks": [
+        "Are",
+        "you",
+        "free",
+        "to",
+        "grab",
+        "a",
+        "bite",
+        "tomorrow",
+        "night"
+      ],
+      "note": "grab a bite 极高频口语“随便吃点、约个饭”"
+    },
+    {
+      "id": "en_sent_1798356846394_51",
+      "subdeck": "口语",
+      "zh": "这次我真去不了，咱们改天再约吧",
+      "chunks": [
+        "I'll",
+        "have",
+        "to",
+        "take",
+        "a",
+        "rain",
+        "check",
+        "this",
+        "time"
+      ],
+      "note": "take a rain check 经典习语“改天再约”，委婉拒绝神器"
+    },
+    {
+      "id": "en_sent_1798356846394_52",
+      "subdeck": "口语",
+      "zh": "听着挺好，那咱们先初步定周五下午",
+      "chunks": [
+        "Sounds",
+        "great,",
+        "let's",
+        "aim",
+        "for",
+        "Friday",
+        "afternoon"
+      ],
+      "note": "aim for 表示“争取/初定在某时间”；sounds great 省主语"
+    },
+    {
+      "id": "en_sent_1798356846394_53",
+      "subdeck": "口语",
+      "zh": "如果交通不堵的话，我二十分钟后到",
+      "chunks": [
+        "I'll",
+        "be",
+        "there",
+        "in",
+        "twenty",
+        "minutes,",
+        "if",
+        "traffic",
+        "isn't",
+        "bad"
+      ],
+      "note": "in + 时间段表“……后”；if 条件从句一般现在时表将来"
+    },
+    {
+      "id": "en_sent_1798356846394_54",
+      "subdeck": "口语",
+      "zh": "不好意思我来晚了，半路堵车了",
+      "chunks": [
+        "Sorry",
+        "I'm",
+        "running",
+        "late,",
+        "I",
+        "got",
+        "stuck",
+        "in",
+        "traffic"
+      ],
+      "note": "run late 晚点了/要迟到；get stuck in traffic 被堵在路上"
+    },
+    {
+      "id": "en_sent_1798356846394_55",
+      "subdeck": "口语",
+      "zh": "咱们能不能把计划往后推一小时",
+      "chunks": [
+        "Can",
+        "we",
+        "push",
+        "our",
+        "plan",
+        "back",
+        "by",
+        "an",
+        "hour"
+      ],
+      "note": "push back 短语动词“往后推迟”；by 表示调整幅度"
+    },
+    {
+      "id": "en_sent_1798356846394_56",
+      "subdeck": "口语",
+      "zh": "我先跟家里核实下，晚点再回复你",
+      "chunks": [
+        "Let",
+        "me",
+        "check",
+        "with",
+        "my",
+        "family",
+        "and",
+        "get",
+        "back",
+        "to",
+        "you"
+      ],
+      "note": "check with 跟……确认；get back to sb 稍后答复某人"
+    },
+    {
+      "id": "en_sent_1798356846394_57",
+      "subdeck": "口语",
+      "zh": "我也很想去，但我这会儿日程排得满满的",
+      "chunks": [
+        "I'd",
+        "love",
+        "to,",
+        "but",
+        "my",
+        "schedule",
+        "is",
+        "packed",
+        "right",
+        "now"
+      ],
+      "note": "I'd love to, but... 礼貌拒绝模板；packed 排满的"
+    },
+    {
+      "id": "en_sent_1798356846394_58",
+      "subdeck": "口语",
+      "zh": "我现在动身出门了，一会儿入口见",
+      "chunks": [
+        "I'm",
+        "heading",
+        "out",
+        "now,",
+        "see",
+        "you",
+        "at",
+        "the",
+        "entrance"
+      ],
+      "note": "head out 口语“出发出门”"
+    },
+    {
+      "id": "en_sent_1798356846394_59",
+      "subdeck": "口语",
+      "zh": "你看看什么时间碰面最方便",
+      "chunks": [
+        "When",
+        "works",
+        "best",
+        "for",
+        "you",
+        "to",
+        "meet",
+        "up"
+      ],
+      "note": "work best for sb 对某人最合适；meet up 碰面集合"
+    },
+    {
+      "id": "en_sent_1798356846394_60",
+      "subdeck": "口语",
+      "zh": "昨晚没睡好，我现在整个人昏昏沉沉的",
+      "chunks": [
+        "I",
+        "didn't",
+        "sleep",
+        "well",
+        "last",
+        "night,",
+        "so",
+        "I'm",
+        "feeling",
+        "groggy"
+      ],
+      "note": "groggy 精准形容“没睡醒、头昏发懵”"
+    },
+    {
+      "id": "en_sent_1798356846394_61",
+      "subdeck": "口语",
+      "zh": "我按了三次贪睡键才起得来床",
+      "chunks": [
+        "I",
+        "hit",
+        "snooze",
+        "three",
+        "times",
+        "before",
+        "getting",
+        "out",
+        "of",
+        "bed"
+      ],
+      "note": "hit snooze 按掉闹钟贪睡键；before + 动名词"
+    },
+    {
+      "id": "en_sent_1798356846394_62",
+      "subdeck": "口语",
+      "zh": "我觉得自己好像有点要感冒了",
+      "chunks": [
+        "I",
+        "think",
+        "I'm",
+        "coming",
+        "down",
+        "with",
+        "a",
+        "cold"
+      ],
+      "note": "come down with 短语动词“染上（感冒等小病）”"
+    },
+    {
+      "id": "en_sent_1798356846394_63",
+      "subdeck": "口语",
+      "zh": "家里没牛奶了，我得顺路买点",
+      "chunks": [
+        "We're",
+        "out",
+        "of",
+        "milk,",
+        "so",
+        "I",
+        "need",
+        "to",
+        "pick",
+        "some",
+        "up"
+      ],
+      "note": "be out of 用光了；pick up 在此处指“顺便买”"
+    },
+    {
+      "id": "en_sent_1798356846394_64",
+      "subdeck": "口语",
+      "zh": "今晚不想做饭，咱们点外卖吧",
+      "chunks": [
+        "I",
+        "don't",
+        "feel",
+        "like",
+        "cooking",
+        "tonight,",
+        "let's",
+        "order",
+        "takeout"
+      ],
+      "note": "feel like doing 想要做某事；order takeout 美式“点外卖”"
+    },
+    {
+      "id": "en_sent_1798356846394_65",
+      "subdeck": "口语",
+      "zh": "出门顺便帮我把垃圾倒一下好吗",
+      "chunks": [
+        "Could",
+        "you",
+        "take",
+        "out",
+        "the",
+        "trash",
+        "on",
+        "your",
+        "way",
+        "out"
+      ],
+      "note": "take out the trash 倒垃圾；on your way out 出门顺便"
+    },
+    {
+      "id": "en_sent_1798356846394_66",
+      "subdeck": "口语",
+      "zh": "这个周末我真得洗洗衣服了",
+      "chunks": [
+        "I",
+        "really",
+        "need",
+        "to",
+        "do",
+        "some",
+        "laundry",
+        "this",
+        "weekend"
+      ],
+      "note": "do some laundry 洗衣服，固定搭配用 do 不用 wash"
+    },
+    {
+      "id": "en_sent_1798356846394_67",
+      "subdeck": "口语",
+      "zh": "屋里有点闷，介意我开扇窗吗",
+      "chunks": [
+        "It's",
+        "stuffy",
+        "in",
+        "here,",
+        "do",
+        "you",
+        "mind",
+        "if",
+        "I",
+        "open",
+        "a",
+        "window"
+      ],
+      "note": "stuffy 形容室内闷热不透气；mind if + 一般现在时"
+    },
+    {
+      "id": "en_sent_1798356846394_68",
+      "subdeck": "口语",
+      "zh": "我饿扁了，赶紧去弄点吃的吧",
+      "chunks": [
+        "I'm",
+        "starving,",
+        "let's",
+        "get",
+        "something",
+        "to",
+        "eat",
+        "right",
+        "now"
+      ],
+      "note": "starving 口语夸张表“饿极了”"
+    },
+    {
+      "id": "en_sent_1798356846394_69",
+      "subdeck": "口语",
+      "zh": "今天健身完我的腿酸痛得不行",
+      "chunks": [
+        "My",
+        "legs",
+        "are",
+        "super",
+        "sore",
+        "after",
+        "working",
+        "out",
+        "today"
+      ],
+      "note": "sore 肌肉酸痛；work out 锻炼；super 口语副词“超级”"
+    },
+    {
+      "id": "en_sent_1798356846394_70",
+      "subdeck": "口语",
+      "zh": "我先眯一会儿，回头再继续干活",
+      "chunks": [
+        "I'll",
+        "take",
+        "a",
+        "quick",
+        "nap",
+        "and",
+        "get",
+        "back",
+        "to",
+        "work"
+      ],
+      "note": "take a quick nap 小睡片刻；get back to 回到某事上"
+    },
+    {
+      "id": "en_sent_1798356846394_71",
+      "subdeck": "口语",
+      "zh": "今天就先收工，明天接着弄吧",
+      "chunks": [
+        "Let's",
+        "call",
+        "it",
+        "a",
+        "day",
+        "and",
+        "continue",
+        "tomorrow"
+      ],
+      "note": "call it a day 习语“今天就到这里、收工”"
+    },
+    {
+      "id": "en_sent_1798356846394_72",
+      "subdeck": "口语",
+      "zh": "请给我来一杯冰美式，少冰不加糖",
+      "chunks": [
+        "Can",
+        "I",
+        "get",
+        "an",
+        "iced",
+        "Americano",
+        "with",
+        "less",
+        "ice",
+        "and",
+        "no",
+        "sugar"
+      ],
+      "note": "Can I get... 点单最地道句型；with 引出定制要求"
+    },
+    {
+      "id": "en_sent_1798356846394_73",
+      "subdeck": "口语",
+      "zh": "我对花生过敏，这道菜里面有花生吗",
+      "chunks": [
+        "I'm",
+        "allergic",
+        "to",
+        "peanuts,",
+        "does",
+        "this",
+        "dish",
+        "have",
+        "any"
+      ],
+      "note": "be allergic to 对……过敏；any 指代 peanuts 避免重复"
+    },
+    {
+      "id": "en_sent_1798356846394_74",
+      "subdeck": "口语",
+      "zh": "麻烦帮我打包，顺便结一下账",
+      "chunks": [
+        "Could",
+        "I",
+        "get",
+        "this",
+        "to",
+        "go",
+        "and",
+        "the",
+        "check,",
+        "please"
+      ],
+      "note": "to go 打包（英式 takeaway）；the check 账单（英式 bill）"
+    },
+    {
+      "id": "en_sent_1798356846394_75",
+      "subdeck": "口语",
+      "zh": "咱们各付各的吧，省得麻烦",
+      "chunks": [
+        "Let's",
+        "just",
+        "split",
+        "the",
+        "bill",
+        "to",
+        "keep",
+        "things",
+        "simple"
+      ],
+      "note": "split the bill 分摊账单/AA制；不定式表目的"
+    },
+    {
+      "id": "en_sent_1798356846394_76",
+      "subdeck": "口语",
+      "zh": "我就随便逛逛，谢谢你来问",
+      "chunks": [
+        "I'm",
+        "just",
+        "browsing",
+        "for",
+        "now,",
+        "thanks",
+        "for",
+        "asking"
+      ],
+      "note": "回应店员询问的万能句；browse 随便浏览看看"
+    },
+    {
+      "id": "en_sent_1798356846394_77",
+      "subdeck": "口语",
+      "zh": "不好意思，请问这件有中号的吗",
+      "chunks": [
+        "Excuse",
+        "me,",
+        "do",
+        "you",
+        "have",
+        "this",
+        "in",
+        "a",
+        "medium"
+      ],
+      "note": "in + 尺码/颜色 表示某种码数或颜色；a medium 中号"
+    },
+    {
+      "id": "en_sent_1798356846395_78",
+      "subdeck": "口语",
+      "zh": "这件有点紧，能试一下大一码的吗",
+      "chunks": [
+        "This",
+        "feels",
+        "a",
+        "bit",
+        "tight,",
+        "can",
+        "I",
+        "try",
+        "the",
+        "next",
+        "size",
+        "up"
+      ],
+      "note": "the next size up 大一号（小一号用 down）；a bit 稍微"
+    },
+    {
+      "id": "en_sent_1798356846395_79",
+      "subdeck": "口语",
+      "zh": "请问试衣间在哪，我想先去试穿下",
+      "chunks": [
+        "Where",
+        "are",
+        "the",
+        "fitting",
+        "rooms",
+        "so",
+        "I",
+        "can",
+        "try",
+        "this",
+        "on"
+      ],
+      "note": "fitting room 试衣间；try sth on 试穿（代词放中间）"
+    },
+    {
+      "id": "en_sent_1798356846395_80",
+      "subdeck": "口语",
+      "zh": "这个现在卖断货了，下周才补货",
+      "chunks": [
+        "It's",
+        "sold",
+        "out",
+        "right",
+        "now,",
+        "we'll",
+        "restock",
+        "next",
+        "week"
+      ],
+      "note": "sold out 售罄；restock 动词“补货、重新进货”"
+    },
+    {
+      "id": "en_sent_1798356846395_81",
+      "subdeck": "口语",
+      "zh": "我想退了这个，小票在这儿呢",
+      "chunks": [
+        "I'd",
+        "like",
+        "to",
+        "return",
+        "this,",
+        "and",
+        "here's",
+        "the",
+        "receipt"
+      ],
+      "note": "return 熟词生义“退货”；receipt 收据（字母 p 不发音）"
+    },
+    {
+      "id": "en_sent_1798356846395_82",
+      "subdeck": "口语",
+      "zh": "请问这个商品目前在打折吗",
+      "chunks": [
+        "Is",
+        "this",
+        "item",
+        "on",
+        "sale",
+        "at",
+        "the",
+        "moment"
+      ],
+      "note": "on sale 打折促销（区别于 for sale 待售）"
+    },
+    {
+      "id": "en_sent_1798356846395_83",
+      "subdeck": "口语",
+      "zh": "我在这儿可以刷卡或者用手机付款吗",
+      "chunks": [
+        "Can",
+        "I",
+        "pay",
+        "by",
+        "card",
+        "or",
+        "use",
+        "my",
+        "phone",
+        "here"
+      ],
+      "note": "pay by card 刷卡（无冠词）；pay in cash 付现金"
+    },
+    {
+      "id": "en_sent_1798356846395_84",
+      "subdeck": "口语",
+      "zh": "不好意思，能告诉我最近的地铁站在哪吗",
+      "chunks": [
+        "Excuse",
+        "me,",
+        "could",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "the",
+        "nearest",
+        "subway",
+        "station",
+        "is"
+      ],
+      "note": "宾语从句用陈述语序（station is），避免倒装语序"
+    },
+    {
+      "id": "en_sent_1798356846395_85",
+      "subdeck": "口语",
+      "zh": "沿这条街直走，红绿灯那儿左拐",
+      "chunks": [
+        "Go",
+        "straight",
+        "down",
+        "this",
+        "street",
+        "and",
+        "turn",
+        "left",
+        "at",
+        "the",
+        "light"
+      ],
+      "note": "指路核心表达；at the light 在红绿灯路口处"
+    },
+    {
+      "id": "en_sent_1798356846395_86",
+      "subdeck": "口语",
+      "zh": "请问这趟公交车路过市中心附近吗",
+      "chunks": [
+        "Does",
+        "this",
+        "bus",
+        "go",
+        "anywhere",
+        "near",
+        "downtown"
+      ],
+      "note": "anywhere near 口语“……附近一带”；downtown 市中心"
+    },
+    {
+      "id": "en_sent_1798356846395_87",
+      "subdeck": "口语",
+      "zh": "坐二号线的话，我该在哪一站换乘",
+      "chunks": [
+        "Which",
+        "stop",
+        "do",
+        "I",
+        "transfer",
+        "at",
+        "for",
+        "Line",
+        "Two"
+      ],
+      "note": "transfer 换乘；介词 at 搭配 stop，for 表前往线路"
+    },
+    {
+      "id": "en_sent_1798356846395_88",
+      "subdeck": "口语",
+      "zh": "步行到那儿大概需要多长时间",
+      "chunks": [
+        "How",
+        "long",
+        "does",
+        "it",
+        "take",
+        "to",
+        "get",
+        "there",
+        "on",
+        "foot"
+      ],
+      "note": "It takes time to do 询问耗时；on foot 步行"
+    },
+    {
+      "id": "en_sent_1798356846395_89",
+      "subdeck": "口语",
+      "zh": "不好意思，我觉得我在这附近迷路了",
+      "chunks": [
+        "Sorry,",
+        "I",
+        "think",
+        "I'm",
+        "a",
+        "little",
+        "lost",
+        "around",
+        "here"
+      ],
+      "note": "a little lost 稍微有点迷路；around here 在这附近"
+    },
+    {
+      "id": "en_sent_1798356846395_90",
+      "subdeck": "口语",
+      "zh": "你好，我预订了房间，想办一下入住",
+      "chunks": [
+        "Hi,",
+        "I'd",
+        "like",
+        "to",
+        "check",
+        "in",
+        "for",
+        "my",
+        "reservation"
+      ],
+      "note": "check in 办理入住；reservation 预订"
+    },
+    {
+      "id": "en_sent_1798356846395_91",
+      "subdeck": "口语",
+      "zh": "退房之后我们能把行李先放前台吗",
+      "chunks": [
+        "Can",
+        "we",
+        "leave",
+        "our",
+        "bags",
+        "at",
+        "the",
+        "front",
+        "desk",
+        "after",
+        "checkout"
+      ],
+      "note": "front desk 前台；checkout 退房；寄存行李用 leave"
+    },
+    {
+      "id": "en_sent_1798356846395_92",
+      "subdeck": "口语",
+      "zh": "看起来咱们的航班稍微延误了一点",
+      "chunks": [
+        "It",
+        "looks",
+        "like",
+        "our",
+        "flight",
+        "has",
+        "been",
+        "delayed",
+        "a",
+        "bit"
+      ],
+      "note": "has been delayed 现在完成时被动语态"
+    },
+    {
+      "id": "en_sent_1798356846395_93",
+      "subdeck": "口语",
+      "zh": "麻烦问一下我房间的无线网密码是多少",
+      "chunks": [
+        "Could",
+        "I",
+        "get",
+        "the",
+        "Wi-Fi",
+        "password",
+        "for",
+        "my",
+        "room"
+      ],
+      "note": "礼貌索取信息高频开头 Could I get..."
+    },
+    {
+      "id": "en_sent_1798356846395_94",
+      "subdeck": "口语",
+      "zh": "我不小心坐过站下错地方了",
+      "chunks": [
+        "I",
+        "got",
+        "off",
+        "at",
+        "the",
+        "wrong",
+        "stop",
+        "by",
+        "mistake"
+      ],
+      "note": "get off 下（公交/地铁）；by mistake 不小心、弄错了"
+    },
+    {
+      "id": "en_sent_1798356846395_95",
+      "subdeck": "口语",
+      "zh": "前面那个拐角放我下来就行",
+      "chunks": [
+        "You",
+        "can",
+        "just",
+        "drop",
+        "me",
+        "off",
+        "at",
+        "the",
+        "next",
+        "corner"
+      ],
+      "note": "drop sb off 让某人下车，打车/搭便车必备句"
+    },
+    {
+      "id": "en_sent_1798356846395_96",
+      "subdeck": "口语",
+      "zh": "这个任务的截止时间是什么时候",
+      "chunks": [
+        "When",
+        "is",
+        "the",
+        "deadline",
+        "for",
+        "this",
+        "assignment"
+      ],
+      "note": "deadline 截止日期；assignment 功课或分配的任务"
+    },
+    {
+      "id": "en_sent_1798356846395_97",
+      "subdeck": "口语",
+      "zh": "我卡在这一部分了，能帮我看一眼吗",
+      "chunks": [
+        "I'm",
+        "stuck",
+        "on",
+        "this",
+        "part,",
+        "could",
+        "you",
+        "take",
+        "a",
+        "look"
+      ],
+      "note": "be stuck on 卡在某环节；take a look 看一眼"
+    },
+    {
+      "id": "en_sent_1798356846395_98",
+      "subdeck": "口语",
+      "zh": "我正在收尾剩下的部分，快弄完了",
+      "chunks": [
+        "I'm",
+        "wrapping",
+        "up",
+        "the",
+        "rest,",
+        "almost",
+        "done",
+        "here"
+      ],
+      "note": "wrap up 短语动词“收尾结束”；almost done 快完成了"
+    },
+    {
+      "id": "en_sent_1798356846395_99",
+      "subdeck": "口语",
+      "zh": "你有五分钟抽空跟我过一下细节吗",
+      "chunks": [
+        "Do",
+        "you",
+        "have",
+        "five",
+        "minutes",
+        "to",
+        "go",
+        "over",
+        "the",
+        "details"
+      ],
+      "note": "go over 熟词/短语“仔细检查、过一遍”"
+    },
+    {
+      "id": "en_sent_1798356846395_100",
+      "subdeck": "口语",
+      "zh": "我还没抽得出空弄，晚点去查一下",
+      "chunks": [
+        "I",
+        "haven't",
+        "gotten",
+        "around",
+        "to",
+        "it",
+        "yet,",
+        "I'll",
+        "check",
+        "later"
+      ],
+      "note": "get around to sth 抽空去做某事（美式 gotten，英式 got）"
+    },
+    {
+      "id": "en_sent_1798356846395_101",
+      "subdeck": "口语",
+      "zh": "咱们先别急着定，看看有没有更好的办法",
+      "chunks": [
+        "Let's",
+        "not",
+        "rush",
+        "and",
+        "see",
+        "if",
+        "there's",
+        "a",
+        "better",
+        "way"
+      ],
+      "note": "rush 仓促行事；if 引导宾语从句表“是否”"
+    },
+    {
+      "id": "en_sent_1798356846395_102",
+      "subdeck": "口语",
+      "zh": "盯着点这个，有突发情况随时告诉我",
+      "chunks": [
+        "Keep",
+        "an",
+        "eye",
+        "on",
+        "this",
+        "and",
+        "let",
+        "me",
+        "know",
+        "if",
+        "anything",
+        "comes",
+        "up"
+      ],
+      "note": "keep an eye on 留意；come up （问题/情况）突然冒出来"
+    },
+    {
+      "id": "en_sent_1798356846395_103",
+      "subdeck": "口语",
+      "zh": "我终于摸清问题出在哪并把它修好了",
+      "chunks": [
+        "I",
+        "finally",
+        "figured",
+        "out",
+        "the",
+        "problem",
+        "and",
+        "fixed",
+        "it"
+      ],
+      "note": "figure out 弄明白/找出原因；fix 修理解决"
+    },
+    {
+      "id": "en_sent_1798356846395_104",
+      "subdeck": "口语",
+      "zh": "让我先理理思路，再回答那个问题",
+      "chunks": [
+        "Let",
+        "me",
+        "gather",
+        "my",
+        "thoughts",
+        "before",
+        "I",
+        "answer",
+        "that"
+      ],
+      "note": "gather one's thoughts 整理思绪；地道思维缓冲表达"
+    },
+    {
+      "id": "en_sent_1798356846395_105",
+      "subdeck": "口语",
+      "zh": "记得把文件备份一下，以防万一",
+      "chunks": [
+        "Make",
+        "sure",
+        "to",
+        "back",
+        "up",
+        "your",
+        "files",
+        "just",
+        "in",
+        "case"
+      ],
+      "note": "back up 备份；just in case 以防万一"
+    },
+    {
+      "id": "en_sent_1798356846395_106",
+      "subdeck": "口语",
+      "zh": "我明天得把落下的活儿给补上",
+      "chunks": [
+        "I",
+        "need",
+        "to",
+        "catch",
+        "up",
+        "on",
+        "my",
+        "work",
+        "tomorrow"
+      ],
+      "note": "catch up on 补上落下的进度（工作/功课/睡眠）"
+    },
+    {
+      "id": "en_sent_1798356846395_107",
+      "subdeck": "口语",
+      "zh": "你给我的那个小建议帮了大忙",
+      "chunks": [
+        "That",
+        "tip",
+        "you",
+        "gave",
+        "me",
+        "was",
+        "a",
+        "huge",
+        "help"
+      ],
+      "note": "定语从句省 that；a huge help 名词化表达“帮大忙”"
+    },
+    {
+      "id": "en_sent_1798356846395_108",
+      "subdeck": "口语",
+      "zh": "不好意思，你那边断断续续的，我信号不好",
+      "chunks": [
+        "Sorry,",
+        "you're",
+        "breaking",
+        "up,",
+        "I",
+        "have",
+        "a",
+        "bad",
+        "signal"
+      ],
+      "note": "break up 电话里指“声音断断续续”；bad signal 信号差"
+    },
+    {
+      "id": "en_sent_1798356846395_109",
+      "subdeck": "口语",
+      "zh": "我这会儿正忙，等会儿给你回电话",
+      "chunks": [
+        "I'm",
+        "busy",
+        "at",
+        "the",
+        "moment,",
+        "I'll",
+        "call",
+        "you",
+        "back",
+        "later"
+      ],
+      "note": "call sb back 回电话；at the moment 此刻"
+    },
+    {
+      "id": "en_sent_1798356846395_110",
+      "subdeck": "口语",
+      "zh": "不好意思，刚才电话突然断线了",
+      "chunks": [
+        "Sorry,",
+        "we",
+        "got",
+        "cut",
+        "off",
+        "a",
+        "second",
+        "ago"
+      ],
+      "note": "get cut off 通话中断；a second ago 刚刚"
+    },
+    {
+      "id": "en_sent_1798356846395_111",
+      "subdeck": "口语",
+      "zh": "方便的时候把截图发给我吧",
+      "chunks": [
+        "Just",
+        "send",
+        "me",
+        "a",
+        "screenshot",
+        "whenever",
+        "you're",
+        "ready"
+      ],
+      "note": "whenever 引导时间/让步状语“随时方便的时候”"
+    },
+    {
+      "id": "en_sent_1798356846395_112",
+      "subdeck": "口语",
+      "zh": "我手机快没电了，得找个充电器",
+      "chunks": [
+        "My",
+        "phone",
+        "is",
+        "about",
+        "to",
+        "die,",
+        "I",
+        "need",
+        "a",
+        "charger"
+      ],
+      "note": "be about to die 手机“快关机没电了”，生动地道"
+    },
+    {
+      "id": "en_sent_1798356846395_113",
+      "subdeck": "口语",
+      "zh": "无线网又断了，我去重启一下路由器",
+      "chunks": [
+        "The",
+        "Wi-Fi",
+        "is",
+        "down",
+        "again,",
+        "I'll",
+        "restart",
+        "the",
+        "router"
+      ],
+      "note": "be down （网络/服务）挂了、断连（熟词生义）"
+    },
+    {
+      "id": "en_sent_1798356846395_114",
+      "subdeck": "口语",
+      "zh": "我联系不上他，估计他正忙呢",
+      "chunks": [
+        "I",
+        "can't",
+        "get",
+        "hold",
+        "of",
+        "him,",
+        "maybe",
+        "he's",
+        "busy"
+      ],
+      "note": "get hold of sb 联系上某人，比 get in touch 更口语"
+    },
+    {
+      "id": "en_sent_1798356846396_115",
+      "subdeck": "口语",
+      "zh": "记得点开看看我刚发给你的那个链接",
+      "chunks": [
+        "Check",
+        "out",
+        "the",
+        "link",
+        "I",
+        "just",
+        "sent",
+        "you"
+      ],
+      "note": "check out 打开看看；定语从句省略关系代词"
+    },
+    {
+      "id": "en_sent_1798356846396_116",
+      "subdeck": "口语",
+      "zh": "这软件一直闪退，我打算重装试试",
+      "chunks": [
+        "This",
+        "app",
+        "keeps",
+        "crashing,",
+        "so",
+        "I'll",
+        "reinstall",
+        "it"
+      ],
+      "note": "keep doing 反复一直；crash 程序闪退崩溃"
+    },
+    {
+      "id": "en_sent_1798356846396_117",
+      "subdeck": "口语",
+      "zh": "抱歉回晚了，我刚才才看到你的消息",
+      "chunks": [
+        "Sorry",
+        "for",
+        "the",
+        "late",
+        "reply,",
+        "I",
+        "just",
+        "saw",
+        "your",
+        "message"
+      ],
+      "note": "回消息晚了的标配致歉句"
+    },
+    {
+      "id": "en_sent_1798356846396_118",
+      "subdeck": "口语",
+      "zh": "地址发你了，直接跟着导航走就行",
+      "chunks": [
+        "I",
+        "just",
+        "sent",
+        "you",
+        "the",
+        "address,",
+        "just",
+        "follow",
+        "the",
+        "map"
+      ],
+      "note": "follow the map 跟着导航走；两个 just 体现随性语气"
+    },
+    {
+      "id": "en_sent_1798356846396_119",
+      "subdeck": "口语",
+      "zh": "得挂了，有人敲门，回头再聊",
+      "chunks": [
+        "Gotta",
+        "go,",
+        "someone's",
+        "at",
+        "the",
+        "door,",
+        "talk",
+        "to",
+        "you",
+        "later"
+      ],
+      "note": "gotta = have got to 口语缩略；结尾告别高频连句"
     }
   ],
   "progress": {
@@ -831,6 +2877,77 @@
       "due_at": 1798436041747,
       "ease_factor": 2.3,
       "correct_count": 4
+    },
+    "en_sent_1798342745149_5": {
+      "card_id": "en_sent_1798342745149_5",
+      "streak": 0,
+      "mastered": 0,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 0,
+      "interval_days": 0,
+      "due_at": 0,
+      "ease_factor": 2.3
+    },
+    "en_sent_1798342765463_5": {
+      "card_id": "en_sent_1798342765463_5",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 3,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798444455488,
+      "ease_factor": 1.9,
+      "correct_count": 4
+    },
+    "en_sent_1798342765463_6": {
+      "card_id": "en_sent_1798342765463_6",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 6,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798444713346,
+      "ease_factor": 1.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342765463_7": {
+      "card_id": "en_sent_1798342765463_7",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798444333079,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798342765463_8": {
+      "card_id": "en_sent_1798342765463_8",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 6,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798444857360,
+      "ease_factor": 1.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342765463_9": {
+      "card_id": "en_sent_1798342765463_9",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798444894046,
+      "ease_factor": 1.7,
+      "correct_count": 4
     }
   },
   "rules": {
@@ -861,13 +2978,13 @@
   },
   "uiSettings": {
     "theme": "light",
-    "selectedSubdeck": "作文",
+    "selectedSubdeck": "读后续写",
     "sessionSize": 5,
     "reviewModeQuick": "classic",
-    "allFilterSubdeck": "__ALL__",
-    "importSubdeck": "读后续写",
+    "allFilterSubdeck": "读后续写",
+    "importSubdeck": "口语",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-27T05:37:47.878Z"
+    "lastSyncedAt": "2026-12-27T08:01:34.919Z"
   }
 }

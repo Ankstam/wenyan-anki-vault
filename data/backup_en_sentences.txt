@@ -1,0 +1,811 @@
+{
+  "schema": "en_sentence_backup_v1",
+  "exported_at": "2026-12-27T04:15:58.330Z",
+  "cards": [
+    {
+      "id": "en_sent_1798342745149_0",
+      "subdeck": "作文",
+      "zh": "我写信是为了与你分享我上周五在公园上的一节难忘的美术课",
+      "chunks": [
+        "I'm",
+        "writing",
+        "to",
+        "share",
+        "with",
+        "you",
+        "an",
+        "unforgettable",
+        "art",
+        "class",
+        "in",
+        "a",
+        "park",
+        "last",
+        "Friday"
+      ],
+      "note": "不定式作目的状语；share with sb sth（宾语较长后置）；可替换 art class 与 park（2024 分享类开头）"
+    },
+    {
+      "id": "en_sent_1798342745149_1",
+      "subdeck": "作文",
+      "zh": "那节让我印象深刻的课在宁静的公园里举行",
+      "chunks": [
+        "The",
+        "class,",
+        "which",
+        "left",
+        "a",
+        "deep",
+        "impression",
+        "on",
+        "me,",
+        "was",
+        "held",
+        "in",
+        "a",
+        "peaceful",
+        "park"
+      ],
+      "note": "非限制性定语从句 which 指代先行词；leave a deep impression on sb；一般过去时被动"
+    },
+    {
+      "id": "en_sent_1798342745149_2",
+      "subdeck": "作文",
+      "zh": "谈到增设新栏目时，我坚信这个选项更好",
+      "chunks": [
+        "When",
+        "it",
+        "comes",
+        "to",
+        "adding",
+        "a",
+        "new",
+        "column,",
+        "I",
+        "am",
+        "firmly",
+        "convinced",
+        "that",
+        "this",
+        "option",
+        "is",
+        "better"
+      ],
+      "note": "When it comes to doing（to 为介词）；that 引导宾语从句（2025 建议类开头）"
+    },
+    {
+      "id": "en_sent_1798342745149_3",
+      "subdeck": "作文",
+      "zh": "然而，真正的智慧不在于一次抓住所有，而在于知道什么最值得优先考虑",
+      "chunks": [
+        "However,",
+        "true",
+        "wisdom",
+        "lies",
+        "not",
+        "in",
+        "grasping",
+        "everything",
+        "at",
+        "once,",
+        "but",
+        "in",
+        "knowing",
+        "what",
+        "deserves",
+        "priority"
+      ],
+      "note": "not in doing A, but in doing B 对比结构；what 引导宾语从句（2026 排序类开头）"
+    },
+    {
+      "id": "en_sent_1798342745149_4",
+      "subdeck": "作文",
+      "zh": "考虑到个人成长和可持续发展，我会把睡眠排在第一位",
+      "chunks": [
+        "Taking",
+        "both",
+        "personal",
+        "growth",
+        "and",
+        "sustainable",
+        "development",
+        "into",
+        "account,",
+        "I",
+        "would",
+        "put",
+        "sleep",
+        "first"
+      ],
+      "note": "现在分词短语作状语；take sth into account；put sth first（2026 排序类）"
+    },
+    {
+      "id": "en_sent_1798342745149_5",
+      "subdeck": "作文",
+      "zh": "我的作品描绘了湖边的美景，也反映了我内心的平静",
+      "chunks": [
+        "My",
+        "finished",
+        "work",
+        "depicted",
+        "the",
+        "beauty",
+        "by",
+        "the",
+        "lake,",
+        "reflecting",
+        "my",
+        "inner",
+        "peace"
+      ],
+      "note": "现在分词 reflecting 作伴随或结果状语；depict 描绘；可替换具体画面（2024 主体）"
+    },
+    {
+      "id": "en_sent_1798342745149_6",
+      "subdeck": "作文",
+      "zh": "一方面，它为同学们提供了一个记录校园快乐瞬间的平台",
+      "chunks": [
+        "For",
+        "one",
+        "thing,",
+        "it",
+        "offers",
+        "students",
+        "a",
+        "platform",
+        "to",
+        "record",
+        "joyful",
+        "campus",
+        "moments"
+      ],
+      "note": "for one thing 引出理由一；offer sb sth；不定式 to record 作后置定语（2025 主体）"
+    },
+    {
+      "id": "en_sent_1798342745149_7",
+      "subdeck": "作文",
+      "zh": "另一方面，它不仅能促进互动，还能激发我们的好奇心",
+      "chunks": [
+        "For",
+        "another,",
+        "it",
+        "can",
+        "not",
+        "only",
+        "boost",
+        "interaction",
+        "but",
+        "also",
+        "spark",
+        "our",
+        "curiosity"
+      ],
+      "note": "for another 承接；not only... but also... 连接并列动词原形（2025 主体）"
+    },
+    {
+      "id": "en_sent_1798342745149_8",
+      "subdeck": "作文",
+      "zh": "毫无疑问，这是让校报更具吸引力的好方法",
+      "chunks": [
+        "There",
+        "is",
+        "no",
+        "doubt",
+        "that",
+        "it",
+        "is",
+        "a",
+        "great",
+        "way",
+        "to",
+        "make",
+        "our",
+        "newspaper",
+        "more",
+        "appealing"
+      ],
+      "note": "There is no doubt that 固定句型；make sth + adj 作宾补（2025 主体）"
+    },
+    {
+      "id": "en_sent_1798342745149_9",
+      "subdeck": "作文",
+      "zh": "睡眠值得最高优先级，因为它让我们在压力下保持情绪稳定",
+      "chunks": [
+        "Sleep",
+        "deserves",
+        "top",
+        "priority",
+        "because",
+        "it",
+        "keeps",
+        "us",
+        "emotionally",
+        "stable",
+        "under",
+        "pressure"
+      ],
+      "note": "because 引导原因状语从句；keep sb + adj；副词修饰形容词（2026 主体）"
+    },
+    {
+      "id": "en_sent_1798342745150_10",
+      "subdeck": "作文",
+      "zh": "在此基础上，学习自然排在第二位，为未来挑战做好准备",
+      "chunks": [
+        "On",
+        "this",
+        "foundation,",
+        "study",
+        "naturally",
+        "comes",
+        "second,",
+        "equipping",
+        "us",
+        "for",
+        "future",
+        "challenges"
+      ],
+      "note": "现在分词 equipping 作结果状语；equip sb for sth 为……装备/做好准备（2026 主体）"
+    },
+    {
+      "id": "en_sent_1798342745150_11",
+      "subdeck": "作文",
+      "zh": "社交虽然在拓宽视野方面很有价值，但应该排在第三位",
+      "chunks": [
+        "Socializing,",
+        "though",
+        "valuable",
+        "in",
+        "broadening",
+        "horizons,",
+        "should",
+        "be",
+        "placed",
+        "third"
+      ],
+      "note": "though 引导省略让步从句；in + doing；情态动词被动语态（2026 主体）"
+    },
+    {
+      "id": "en_sent_1798342745150_12",
+      "subdeck": "作文",
+      "zh": "这次经历提醒我，走进大自然能让人焕发活力并激发创造力",
+      "chunks": [
+        "This",
+        "experience",
+        "reminded",
+        "me",
+        "that",
+        "stepping",
+        "into",
+        "nature",
+        "refreshes",
+        "our",
+        "minds",
+        "and",
+        "inspires",
+        "creativity"
+      ],
+      "note": "remind sb that 引导宾语从句；动名词 stepping into nature 作主语，谓语用单三（2024 结尾）"
+    },
+    {
+      "id": "en_sent_1798342745150_13",
+      "subdeck": "作文",
+      "zh": "我真心希望您能考虑我的建议，并期待您的回复",
+      "chunks": [
+        "I",
+        "do",
+        "hope",
+        "you",
+        "will",
+        "take",
+        "my",
+        "suggestion",
+        "into",
+        "consideration",
+        "and",
+        "look",
+        "forward",
+        "to",
+        "your",
+        "reply"
+      ],
+      "note": "do hope 表强调；take sth into consideration；look forward to 后接名词（2025 结尾）"
+    },
+    {
+      "id": "en_sent_1798342745150_14",
+      "subdeck": "作文",
+      "zh": "只有当休息为学习提供能量时，大学生活才能带来平衡的发展",
+      "chunks": [
+        "Only",
+        "when",
+        "rest",
+        "fuels",
+        "learning",
+        "can",
+        "college",
+        "years",
+        "lead",
+        "us",
+        "toward",
+        "balanced",
+        "development"
+      ],
+      "note": "only + 状语从句置句首引发主句部分倒装（can 提前）；fuel 熟词生义作动词“推动”（2026 结尾）"
+    },
+    {
+      "id": "en_sent_1798342765462_0",
+      "subdeck": "读后续写",
+      "zh": "看着队伍越来越短，一阵无助感涌上我的心头",
+      "chunks": [
+        "A",
+        "wave",
+        "of",
+        "helplessness",
+        "washed",
+        "over",
+        "me",
+        "as",
+        "I",
+        "watched",
+        "the",
+        "queue",
+        "thinning",
+        "out"
+      ],
+      "note": "a wave of + 抽象情绪词；wash over 席卷；thin 熟词生义作动词“变稀/变短”（2024 续写）"
+    },
+    {
+      "id": "en_sent_1798342765462_1",
+      "subdeck": "读后续写",
+      "zh": "恐慌袭来，我的心脏在胸口剧烈地跳动着",
+      "chunks": [
+        "Panic",
+        "set",
+        "in,",
+        "leaving",
+        "my",
+        "heart",
+        "pounding",
+        "violently",
+        "against",
+        "my",
+        "chest"
+      ],
+      "note": "set in（坏情绪/天气）开始并持续；leaving + 宾语 + doing 作结果状语（通用困境）"
+    },
+    {
+      "id": "en_sent_1798342765462_2",
+      "subdeck": "读后续写",
+      "zh": "站在尴尬的沉默中，我完全不知道接下来该怎么办",
+      "chunks": [
+        "Standing",
+        "there",
+        "in",
+        "awkward",
+        "silence,",
+        "I",
+        "felt",
+        "completely",
+        "at",
+        "a",
+        "loss",
+        "for",
+        "what",
+        "to",
+        "do",
+        "next"
+      ],
+      "note": "现在分词 Standing 作伴随状语；at a loss 不知所措；疑问词 + to do（通用困境）"
+    },
+    {
+      "id": "en_sent_1798342765462_3",
+      "subdeck": "读后续写",
+      "zh": "我既绝望又尴尬，向他露出了一个歉意的微笑",
+      "chunks": [
+        "Feeling",
+        "both",
+        "desperate",
+        "and",
+        "embarrassed,",
+        "I",
+        "flashed",
+        "him",
+        "an",
+        "apologetic",
+        "smile"
+      ],
+      "note": "现在分词作原因伴随状语；flash 熟词生义“迅速露出（微笑/表情）”（2024 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_4",
+      "subdeck": "读后续写",
+      "zh": "当我设身处地为他着想时，一阵悔意席卷了我",
+      "chunks": [
+        "A",
+        "wave",
+        "of",
+        "regret",
+        "swept",
+        "over",
+        "me",
+        "when",
+        "I",
+        "put",
+        "myself",
+        "in",
+        "his",
+        "shoes"
+      ],
+      "note": "sweep over 席卷；put oneself in sb's shoes 习语“设身处地”（2025 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_5",
+      "subdeck": "读后续写",
+      "zh": "我意识到忽视他的感受是多么欠考虑且不体贴",
+      "chunks": [
+        "I",
+        "realized",
+        "how",
+        "thoughtless",
+        "and",
+        "inconsiderate",
+        "I",
+        "had",
+        "been",
+        "to",
+        "ignore",
+        "his",
+        "feelings"
+      ],
+      "note": "how 引导宾语从句感叹语序；过去完成时 had been 表“过去的过去”（2025 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_6",
+      "subdeck": "读后续写",
+      "zh": "我突然意识到，在他最黑暗的日子里，这只狗一直是他安慰的源泉",
+      "chunks": [
+        "It",
+        "struck",
+        "me",
+        "that",
+        "the",
+        "dog",
+        "was",
+        "a",
+        "constant",
+        "source",
+        "of",
+        "comfort",
+        "in",
+        "his",
+        "darkest",
+        "days"
+      ],
+      "note": "It struck me that 我突然意识到（strike 熟词生义）；可替换核心人或物（2025 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_7",
+      "subdeck": "读后续写",
+      "zh": "为了弥补过错，我决定去拜访他并由衷地道歉",
+      "chunks": [
+        "Determined",
+        "to",
+        "make",
+        "things",
+        "right,",
+        "I",
+        "decided",
+        "to",
+        "visit",
+        "him",
+        "and",
+        "apologize",
+        "sincerely"
+      ],
+      "note": "过去分词 Determined 作原因状语；make things right 弥补过错（2025 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_8",
+      "subdeck": "读后续写",
+      "zh": "令我大大松了一口气的是，他非但没有生气，反而挥了挥手",
+      "chunks": [
+        "To",
+        "my",
+        "immense",
+        "relief,",
+        "instead",
+        "of",
+        "getting",
+        "angry,",
+        "he",
+        "simply",
+        "waved",
+        "a",
+        "hand"
+      ],
+      "note": "to one's relief 固定结构；instead of + doing 介词短语（2024 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_9",
+      "subdeck": "读后续写",
+      "zh": "他用真诚温暖的声音主动提出开车送我去车站",
+      "chunks": [
+        "With",
+        "genuine",
+        "warmth",
+        "in",
+        "his",
+        "voice,",
+        "he",
+        "offered",
+        "to",
+        "drive",
+        "me",
+        "to",
+        "the",
+        "station"
+      ],
+      "note": "With + 抽象名词短语作方式状语；offer to do 主动提出做某事（2026 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_10",
+      "subdeck": "读后续写",
+      "zh": "我心中涌起一股感激之情，不仅是因为安全到达，更因为陌生人的温暖",
+      "chunks": [
+        "I",
+        "felt",
+        "a",
+        "surge",
+        "of",
+        "gratitude,",
+        "not",
+        "just",
+        "for",
+        "arriving",
+        "safely,",
+        "but",
+        "for",
+        "a",
+        "stranger's",
+        "warmth"
+      ],
+      "note": "a surge of 一股/一阵；not just for... but for... 递进结构（2024/2026 通用）"
+    },
+    {
+      "id": "en_sent_1798342765463_11",
+      "subdeck": "读后续写",
+      "zh": "看到我站在门外，他惊讶地瞪大了眼睛",
+      "chunks": [
+        "Seeing",
+        "me",
+        "standing",
+        "outside,",
+        "he",
+        "widened",
+        "his",
+        "eyes",
+        "in",
+        "surprise"
+      ],
+      "note": "现在分词作时间状语；see sb doing；in surprise 惊讶地（2025 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_12",
+      "subdeck": "读后续写",
+      "zh": "听完我的道歉，他沉默了一会儿，随后脸上慢慢露出了微笑",
+      "chunks": [
+        "Hearing",
+        "my",
+        "apology,",
+        "he",
+        "fell",
+        "silent,",
+        "and",
+        "then",
+        "a",
+        "smile",
+        "slowly",
+        "spread",
+        "across",
+        "his",
+        "face"
+      ],
+      "note": "fall silent 变得沉默；a smile spread across one's face 经典神态描写（2025 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_13",
+      "subdeck": "读后续写",
+      "zh": "她紧紧地拥抱了他们，泪水瞬间涌上了眼眶",
+      "chunks": [
+        "Tears",
+        "welled",
+        "up",
+        "in",
+        "her",
+        "eyes",
+        "as",
+        "she",
+        "hugged",
+        "them",
+        "tightly"
+      ],
+      "note": "well up 涌出（热泪盈眶）；as 引导时间状语从句（2026 续写）"
+    },
+    {
+      "id": "en_sent_1798342765463_14",
+      "subdeck": "读后续写",
+      "zh": "我们愉快地聊着天，彼此之间的紧张气氛渐渐消散了",
+      "chunks": [
+        "We",
+        "chatted",
+        "pleasantly",
+        "as",
+        "all",
+        "the",
+        "tension",
+        "between",
+        "us",
+        "faded",
+        "away"
+      ],
+      "note": "fade away 逐渐消散；as 引导伴随时间状语从句（通用和解）"
+    },
+    {
+      "id": "en_sent_1798342765463_15",
+      "subdeck": "读后续写",
+      "zh": "风暴终于过去了，世界在冬日的阳光下闪闪发光",
+      "chunks": [
+        "The",
+        "storm",
+        "finally",
+        "passed,",
+        "leaving",
+        "the",
+        "world",
+        "sparkling",
+        "under",
+        "the",
+        "winter",
+        "sun"
+      ],
+      "note": "leaving + 宾语 + doing 写景结果状语；sparkling 闪闪发光（2026 续写压轴）"
+    },
+    {
+      "id": "en_sent_1798342765463_16",
+      "subdeck": "读后续写",
+      "zh": "即使在最严酷的冬天，善良也像春天的花朵一样绽放",
+      "chunks": [
+        "Even",
+        "in",
+        "the",
+        "harshest",
+        "winters,",
+        "kindness",
+        "blooms",
+        "like",
+        "spring",
+        "flowers"
+      ],
+      "note": "even in 让步状语；最高级 harshest；比喻修辞升华主题（2024/2026 通用压轴）"
+    },
+    {
+      "id": "en_sent_1798342765463_17",
+      "subdeck": "读后续写",
+      "zh": "从那时起，我们的关系变得更亲密，误会也让位于和谐与温暖",
+      "chunks": [
+        "From",
+        "then",
+        "on,",
+        "our",
+        "bond",
+        "grew",
+        "closer,",
+        "and",
+        "misunderstandings",
+        "gave",
+        "way",
+        "to",
+        "harmony",
+        "and",
+        "warmth"
+      ],
+      "note": "give way to 固定短语“让位于”；grow closer 变亲密（2025 续写压轴）"
+    }
+  ],
+  "progress": {
+    "en_sent_1798342765462_0": {
+      "card_id": "en_sent_1798342765462_0",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798431185959
+    },
+    "en_sent_1798342765462_1": {
+      "card_id": "en_sent_1798342765462_1",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798431271923,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342765462_2": {
+      "card_id": "en_sent_1798342765462_2",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798431333722,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798342765462_3": {
+      "card_id": "en_sent_1798342765462_3",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798431305997,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342765463_4": {
+      "card_id": "en_sent_1798342765463_4",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798431356846,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    }
+  },
+  "rules": {
+    "default_session_size": 5,
+    "requeue_gap": 3,
+    "mastery_target": 4,
+    "review_mode": "classic",
+    "review_choice_count": 1,
+    "review_blur_count": 1,
+    "stages": [
+      {
+        "streak": 0,
+        "template_id": "tpl_sentence_puzzle"
+      },
+      {
+        "streak": 1,
+        "template_id": "tpl_blur_reveal"
+      },
+      {
+        "streak": 2,
+        "template_id": "tpl_sentence_puzzle"
+      },
+      {
+        "streak": 3,
+        "template_id": "tpl_blur_reveal"
+      }
+    ]
+  },
+  "uiSettings": {
+    "theme": "light",
+    "selectedSubdeck": "读后续写",
+    "sessionSize": 5,
+    "reviewModeQuick": "classic",
+    "allFilterSubdeck": "__ALL__",
+    "importSubdeck": "读后续写",
+    "importDelimiterType": "\\t",
+    "importCustomDelimiter": "",
+    "lastSyncedAt": "2026-12-27T04:15:58.330Z"
+  }
+}

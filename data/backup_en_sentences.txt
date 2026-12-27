@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-27T04:15:58.330Z",
+  "exported_at": "2026-12-27T05:37:47.878Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -769,6 +769,68 @@
       "due_at": 1798431356846,
       "ease_factor": 2.1,
       "correct_count": 4
+    },
+    "en_sent_1798342745149_0": {
+      "card_id": "en_sent_1798342745149_0",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798435718113,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342745149_1": {
+      "card_id": "en_sent_1798342745149_1",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 5,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798436152975,
+      "ease_factor": 1.5,
+      "starred": 1,
+      "correct_count": 4
+    },
+    "en_sent_1798342745149_2": {
+      "card_id": "en_sent_1798342745149_2",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798435836173,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342745149_3": {
+      "starred": 1,
+      "card_id": "en_sent_1798342745149_3",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 8,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798436266891,
+      "ease_factor": 1.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342745149_4": {
+      "card_id": "en_sent_1798342745149_4",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798436041747,
+      "ease_factor": 2.3,
+      "correct_count": 4
     }
   },
   "rules": {
@@ -799,13 +861,13 @@
   },
   "uiSettings": {
     "theme": "light",
-    "selectedSubdeck": "读后续写",
+    "selectedSubdeck": "作文",
     "sessionSize": 5,
     "reviewModeQuick": "classic",
     "allFilterSubdeck": "__ALL__",
     "importSubdeck": "读后续写",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-27T04:15:58.330Z"
+    "lastSyncedAt": "2026-12-27T05:37:47.878Z"
   }
 }

@@ -1,0 +1,219 @@
+{
+  "version": 2,
+  "exported_at": "2026-12-27T13:46:42.062Z",
+  "subjects": [
+    "数学"
+  ],
+  "decks": [
+    {
+      "subject": "数学",
+      "name": "数列"
+    }
+  ],
+  "cards": [
+    {
+      "id": "math_1798379192201_0_273",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "数列与集合的本质区别是什么？",
+      "answer": "数列有序、可重复；集合无序、互异",
+      "note": "例如 1,2,1 与 2,1,1 是不同数列；{a_n} 表示整个数列，a_n 仅表示第 n 项",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192201_1_623",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出奇数列 1, 3, 5, 7, ... 的通项公式。",
+      "answer": "$a_n = 2n - 1$",
+      "note": "相邻两项差为 2，代 $n=1$ 得 $2(1)-1=1$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192201_2_575",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出偶数列 2, 4, 6, 8, ... 的通项公式。",
+      "answer": "$a_n = 2n$",
+      "note": "相邻两项差为 2，代 $n=1$ 得 $2$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192201_3_35",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出平方数列 1, 4, 9, 16, 25, ... 的通项公式。",
+      "answer": "$a_n = n^2$",
+      "note": "常见变形：2, 5, 10, 17,... 为 $n^2 + 1$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192201_4_427",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出 2 的幂数列 2, 4, 8, 16, 32, ... 的通项公式。",
+      "answer": "$a_n = 2^n$",
+      "note": "每项翻倍；常见变形：1, 3, 7, 15,... 为 $2^n - 1$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192202_5_679",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出“奇负偶正”和“奇正偶负”的正负交替符号开关。",
+      "answer": "奇负偶正：$(-1)^n$；奇正偶负：$(-1)^{n+1}$",
+      "note": "$(-1)^{n+1}$ 与 $(-1)^{n-1}$ 等价；手写时 $-1$ 必须加括号",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192202_6_799",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出整数数列 9, 99, 999, ... 的通项公式。",
+      "answer": "$a_n = 10^n - 1$",
+      "note": "遇到 $7, 77, 777, \\dots$ 等，在外面乘 $\\frac{a}{9}$ 即可",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192202_7_917",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "写出小数数列 0.9, 0.99, 0.999, ... 的通项公式。",
+      "answer": "$a_n = 1 - \\dfrac{1}{10^n}$",
+      "note": "遇到 $0.8, 0.88, 0.888, \\dots$ 等，在外面乘 $\\frac{a}{9}$ 即可",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192203_8_276",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "求数列通项公式时，遇到分数中混有整数（如 1, 2, 8）怎么办？",
+      "answer": "先看前后邻居规律，将整数改写成同规律分数",
+      "note": "例如 $1$ 可伪装成 $\\frac{5}{5}$，再分子分母分开找规律",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192203_9_35",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "knowledge",
+      "question": "判断某个数是不是数列的项，解出 $n$ 后有什么要求？",
+      "answer": "$n$ 必须是正整数（$n \\in \\mathbf{N}^*$）",
+      "note": "令 $a_n =$ 该数解方程；若解出负数、分数或无理数则不是",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192203_10_346",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $-1, 7, -13, 19, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = (-1)^n (6n - 5)$",
+      "note": "奇负偶正用 $(-1)^n$；剥离符号看 1, 7, 13, 19，差为 6 得 $6n-5$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192204_11_436",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $2, -4, 6, -8, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = (-1)^{n+1} \\cdot 2n$",
+      "note": "奇正偶负用 $(-1)^{n+1}$；剥离符号看 2, 4, 6, 8 得 $2n$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192205_12_831",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $\\dfrac{1}{2}, 2, \\dfrac{9}{2}, 8, \\dfrac{25}{2}, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = \\dfrac{n^2}{2}$",
+      "note": "统一分母为 2：$\\frac{1}{2}, \\frac{4}{2}, \\frac{9}{2}, \\frac{16}{2}, \\frac{25}{2}$，分子为平方数 $n^2$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192205_13_597",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $0.8, 0.88, 0.888, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = \\dfrac{8}{9}\\left(1 - \\dfrac{1}{10^n}\\right)$",
+      "note": "先借用 $0.9, 0.99, 0.999$ 写成 $1 - \\frac{1}{10^n}$，再乘 $\\frac{8}{9}$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192207_14_931",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $0.3, 0.33, 0.333, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = \\dfrac{1}{3}\\left(1 - \\dfrac{1}{10^n}\\right)$",
+      "note": "$\\frac{3}{9}$ 记得约分为 $\\frac{1}{3}$，再乘 $1 - \\frac{1}{10^n}$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192208_15_811",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $\\dfrac{1}{2}, \\dfrac{1}{4}, -\\dfrac{5}{8}, \\dfrac{13}{16}, -\\dfrac{29}{32}, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = (-1)^n \\dfrac{2^n - 3}{2^n}$",
+      "note": "分母为 $2^n$，分子为分母减 3 即 $2^n-3$；$n=1$ 时分子 $-1$ 与 $(-1)^1$ 负负得正",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798379192209_16_88",
+      "subject": "数学",
+      "deck": "数列",
+      "type": "problem",
+      "question": "写出数列 $\\dfrac{3}{2}, 1, \\dfrac{7}{10}, \\dfrac{9}{17}, \\dots$ 的一个通项公式。",
+      "answer": "$a_n = \\dfrac{2n + 1}{n^2 + 1}$",
+      "note": "将 $1$ 改写为 $\\frac{5}{5}$；分子 3,5,7,9 为 $2n+1$，分母 2,5,10,17 为 $n^2+1$",
+      "starred": 0,
+      "correct_count": 0,
+      "wrong_count": 0
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema": "jp_sentence_backup_v1",
-  "exported_at": "2026-12-27T00:31:29.304Z",
+  "exported_at": "2026-12-27T02:00:55.987Z",
   "cards": [
     {
       "id": "jp_sent_1798330027873_1",
@@ -1974,6 +1974,66 @@
       "interval_days": 1,
       "ease_factor": 2.5,
       "due_at": 1798417888103
+    },
+    "jp_sent_1798330568194_5": {
+      "card_id": "jp_sent_1798330568194_5",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 7,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798423251871,
+      "ease_factor": 2.1
+    },
+    "jp_sent_1798330568194_6": {
+      "card_id": "jp_sent_1798330568194_6",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798423158681,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "jp_sent_1798330568194_7": {
+      "card_id": "jp_sent_1798330568194_7",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798423082276,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "jp_sent_1798330568194_8": {
+      "card_id": "jp_sent_1798330568194_8",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798423188362,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "jp_sent_1798330568194_9": {
+      "card_id": "jp_sent_1798330568194_9",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798423213248,
+      "ease_factor": 2.3,
+      "correct_count": 4
     }
   },
   "rules": {
@@ -2011,6 +2071,6 @@
     "importSubdeck": "N5造句",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-27T00:31:29.304Z"
+    "lastSyncedAt": "2026-12-27T02:00:55.987Z"
   }
 }

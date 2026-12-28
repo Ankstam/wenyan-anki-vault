@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-28T10:50:35.899Z",
+  "exported_at": "2026-12-28T11:56:01.263Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -3102,6 +3102,66 @@
       "due_at": 1798541434834,
       "ease_factor": 2.1,
       "correct_count": 4
+    },
+    "en_sent_1798342745149_9": {
+      "card_id": "en_sent_1798342745149_9",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 3,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798545211070,
+      "ease_factor": 1.9,
+      "correct_count": 4
+    },
+    "en_sent_1798342745150_10": {
+      "card_id": "en_sent_1798342745150_10",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798545115742,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798342745150_11": {
+      "card_id": "en_sent_1798342745150_11",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798545183565,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798342745150_12": {
+      "card_id": "en_sent_1798342745150_12",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798545099283,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798342745150_13": {
+      "card_id": "en_sent_1798342745150_13",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798545355773,
+      "ease_factor": 2.1,
+      "correct_count": 4
     }
   },
   "rules": {
@@ -3139,6 +3199,6 @@
     "importSubdeck": "口语",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-28T10:50:35.899Z"
+    "lastSyncedAt": "2026-12-28T11:56:01.263Z"
   }
 }

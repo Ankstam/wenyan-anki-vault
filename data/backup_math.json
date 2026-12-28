@@ -1,10 +1,12 @@
 {
   "version": 2,
-  "exported_at": "2026-12-28T05:56:56.819Z",
+  "exported_at": "2026-12-28T15:20:39.826Z",
   "subjects": [
     "数学",
     "化学选修二",
-    "物理必修"
+    "物理必修",
+    "地理选必一",
+    "物理选修二"
   ],
   "decks": [
     {
@@ -30,6 +32,14 @@
     {
       "subject": "物理必修",
       "name": "二级公式和动能定理"
+    },
+    {
+      "subject": "地理选必一",
+      "name": "自然环境的整体性"
+    },
+    {
+      "subject": "物理选修二",
+      "name": "电磁感应"
     }
   ],
   "cards": [
@@ -42,7 +52,7 @@
       "answer": "$a_n = 2n - 1$",
       "note": "相邻两项差为 2，代 $n=1$ 得 $2(1)-1=1$",
       "starred": 0,
-      "correct_count": 4,
+      "correct_count": 5,
       "wrong_count": 1
     },
     {
@@ -54,7 +64,7 @@
       "answer": "$a_n = 2n$",
       "note": "相邻两项差为 2，代 $n=1$ 得 $2$",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -66,7 +76,7 @@
       "answer": "$a_n = n^2$",
       "note": "常见变形：2, 5, 10, 17,... 为 $n^2 + 1$",
       "starred": 0,
-      "correct_count": 4,
+      "correct_count": 5,
       "wrong_count": 2
     },
     {
@@ -78,7 +88,7 @@
       "answer": "$a_n = 2^n$",
       "note": "每项翻倍；常见变形：1, 3, 7, 15,... 为 $2^n - 1$",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -90,7 +100,7 @@
       "answer": "奇负偶正：$(-1)^n$；奇正偶负：$(-1)^{n+1}$",
       "note": "$(-1)^{n+1}$ 与 $(-1)^{n-1}$ 等价；手写时 $-1$ 必须加括号",
       "starred": 0,
-      "correct_count": 3,
+      "correct_count": 4,
       "wrong_count": 1
     },
     {
@@ -102,7 +112,7 @@
       "answer": "$a_n = 10^n - 1$",
       "note": "遇到 $7, 77, 777, \\dots$ 等，在外面乘 $\\frac{a}{9}$ 即可",
       "starred": 0,
-      "correct_count": 4,
+      "correct_count": 5,
       "wrong_count": 2
     },
     {
@@ -114,7 +124,7 @@
       "answer": "$a_n = 1 - \\dfrac{1}{10^n}$",
       "note": "遇到 $0.8, 0.88, 0.888, \\dots$ 等，在外面乘 $\\frac{a}{9}$ 即可",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -126,7 +136,7 @@
       "answer": "先看前后邻居规律，将整数改写成同规律分数",
       "note": "例如 $1$ 可伪装成 $\\frac{5}{5}$，再分子分母分开找规律",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -138,7 +148,7 @@
       "answer": "$n$ 必须是正整数（$n \\in \\mathbf{N}^*$）",
       "note": "令 $a_n =$ 该数解方程；若解出负数、分数或无理数则不是",
       "starred": 0,
-      "correct_count": 3,
+      "correct_count": 4,
       "wrong_count": 1
     },
     {
@@ -150,7 +160,7 @@
       "answer": "$a_n = (-1)^n (6n - 5)$",
       "note": "奇负偶正用 $(-1)^n$；剥离符号看 1, 7, 13, 19，差为 6 得 $6n-5$",
       "starred": 0,
-      "correct_count": 3,
+      "correct_count": 4,
       "wrong_count": 1
     },
     {
@@ -162,7 +172,7 @@
       "answer": "$a_n = (-1)^{n+1} \\cdot 2n$",
       "note": "奇正偶负用 $(-1)^{n+1}$；剥离符号看 2, 4, 6, 8 得 $2n$",
       "starred": 0,
-      "correct_count": 3,
+      "correct_count": 4,
       "wrong_count": 1
     },
     {
@@ -174,7 +184,7 @@
       "answer": "$a_n = \\dfrac{n^2}{2}$",
       "note": "统一分母为 2：$\\frac{1}{2}, \\frac{4}{2}, \\frac{9}{2}, \\frac{16}{2}, \\frac{25}{2}$，分子为平方数 $n^2$",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -186,7 +196,7 @@
       "answer": "$a_n = \\dfrac{8}{9}\\left(1 - \\dfrac{1}{10^n}\\right)$",
       "note": "先借用 $0.9, 0.99, 0.999$ 写成 $1 - \\frac{1}{10^n}$，再乘 $\\frac{8}{9}$",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -198,7 +208,7 @@
       "answer": "$a_n = \\dfrac{1}{3}\\left(1 - \\dfrac{1}{10^n}\\right)$",
       "note": "$\\frac{3}{9}$ 记得约分为 $\\frac{1}{3}$，再乘 $1 - \\frac{1}{10^n}$",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -210,7 +220,7 @@
       "answer": "$a_n = (-1)^n \\dfrac{2^n - 3}{2^n}$",
       "note": "分母为 $2^n$，分子为分母减 3 即 $2^n-3$；$n=1$ 时分子 $-1$ 与 $(-1)^1$ 负负得正",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -222,7 +232,7 @@
       "answer": "$a_n = \\dfrac{2n + 1}{n^2 + 1}$",
       "note": "将 $1$ 改写为 $\\frac{5}{5}$；分子 3,5,7,9 为 $2n+1$，分母 2,5,10,17 为 $n^2+1$",
       "starred": 0,
-      "correct_count": 2,
+      "correct_count": 3,
       "wrong_count": 0
     },
     {
@@ -1013,6 +1023,246 @@
       "question": "质量 $m=1\\text{ kg}$ 的小球从高 $h=1\\text{ m}$ 处静止下落，受平均空气阻力 $f=2\\text{ N}$（$g=10\\text{ m/s}^2$），求落地速度 $v$。",
       "answer": "$v = 4\\text{ m/s}$",
       "note": "代入 $W_G + W_f = \\frac{1}{2}mv^2 - 0$：$mgh - fh = \\frac{1}{2}mv^2$，即 $10 - 2 = \\frac{1}{2}\\times 1\\times v^2$，得 $v^2 = 16$，$v = 4\\text{ m/s}$。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577001_0_192",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "自然环境的整体性原理在高考主观题中通常从哪 3 个角度作答？",
+      "answer": "①各要素相互联系、相互制约（牵一发而动全身）；②某一要素变化会引起其他要素及整个环境的变化（连锁反应）；③某一地区变化会影响其他地区（区域联系）",
+      "note": "答题模板：先点明改变了哪个要素（如植被/水文），再按“要素→要素→整体”逐层推导因果链，切忌空喊口号。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_1_30",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "自然地理环境的五大组成要素是什么？它们之间通过哪些作用实现整体联系？",
+      "answer": "五大要素：气候（大气）、地貌（地形）、水文、土壤、生物；三大联系：物质迁移、能量交换、信息流（水循环、生物循环、岩石圈物质循环）",
+      "note": "常考选择题判断“体现了哪种循环或作用”；记住口诀“气、地、土、水、生”。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_2_447",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "植被破坏（如滥伐森林、过度开垦）会引发哪些连锁反应？（必背因果链）",
+      "answer": "植被减少→蒸腾减弱、气候趋干（温差变大）；涵养水源减弱→下渗减少、地表径流增加（洪涝多发）；保持水土减弱→水土流失加剧、河流含沙量增大、土壤肥力下降",
+      "note": "典型案例：黄土高原水土流失导致黄河下游泥沙淤积、形成“地上河”、加剧洪涝。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_3_41",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "水利工程（如修建大坝/水库）对上下游自然地理环境有哪些主要影响？（整体性常考）",
+      "answer": "库区：水域面积扩大、湿度增加、温差减小、泥沙淤积；下游：径流量季节变化减小（防洪）、输沙量减少（河口三角洲萎缩、海水倒灌、土壤肥力下降）",
+      "note": "注意“不利影响”是高考高频设问点，尤其是对河口三角洲、鱼类洄游和沿岸盐碱化的影响。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_4_85",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "湿地（沼泽、湖泊）萎缩或被排干围垦，会引发哪些生态环境问题？",
+      "answer": "调蓄洪水能力下降→旱涝灾害加剧；净化水质能力减弱→水污染加重；调节局地气候能力下降→气候变干、温差增大；生物多样性锐减",
+      "note": "答题时把湿地五大生态功能（蓄水防洪、净化水质、调节气候、涵养水源、维护生物多样性）反着写即可。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_5_850",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "自然地理系统“稳定阈限”和“演替”在考试中怎么判定？",
+      "answer": "日常/周期性变化（如昼夜、季节变化）未超阈限→不发生演替；剧烈干扰超过稳定阈限→原平衡被打破，形成新结构、新功能、新平衡（发生演替）",
+      "note": "例：自然林地遭毁灭性砍伐或气候剧变后演变为荒漠，即超过稳定阈限。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_6_373",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "分析某地“缺乏天然良港”的自然条件答题模板（对应苏门答腊岛类题型）？",
+      "answer": "①海岸线平直，缺乏优良避风港湾；②沿岸水浅或河流泥沙淤积严重，不利于大型船只停靠；③风浪大（如常遭强涌浪/拍岸浪袭击），泊船条件差",
+      "note": "社会经济条件补充（若题目未限“自然”）：腹地狭小、经济落后、交通不便等。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798437577002_7_688",
+      "subject": "地理选必一",
+      "deck": "自然环境的整体性",
+      "type": "knowledge",
+      "question": "如何用整体性原理分析“某物种栖息地破碎化/濒危”的原因？（对应树袋熊、美洲鹤类题型）",
+      "answer": "①自然要素改变：气候变化、水源减少、食物链断裂；②人为干扰：开发土地、分散建房、修路筑渠割裂连续栖息地；③整体平衡被破坏：即便局部恢复单一要素，短期内也难以重建原生态系统",
+      "note": "关键词得分点：栖息地面积缩小、生态廊道被阻断、栖息地破碎化、食物来源减少。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081745_0_107",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "法拉第电磁感应定律的公式是什么？适用于求平均值还是瞬时值？",
+      "answer": "$E = n\\frac{\\Delta\\Phi}{\\Delta t}$",
+      "note": "求平均值；面积不变时可写作 $E = nS\\frac{\\Delta B}{\\Delta t}$，$n$ 为线圈匝数，$\\Delta\\Phi$ 为磁通量变化量。",
+      "starred": 0,
+      "correct_count": 3,
+      "wrong_count": 2
+    },
+    {
+      "id": "math_1798470081746_1_16",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "平动导体切割磁感线产生感应电动势的公式是什么？",
+      "answer": "$E = Blv\\sin\\theta$",
+      "note": "$\\theta$ 为速度 $v$ 与磁感应强度 $B$ 的夹角；垂直时 $\\sin\\theta = 1$ 即 $E = Blv$，可用于求瞬时值或平均值。",
+      "starred": 0,
+      "correct_count": 2,
+      "wrong_count": 2
+    },
+    {
+      "id": "math_1798470081747_2_319",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "矩形线圈在匀强磁场中绕轴匀速转动时，感应电动势大小是否变化？最大值公式是什么？",
+      "answer": "会周期性变化；最大值 $E_m = nBS\\omega$",
+      "note": "单匝为 $BS\\omega$，当线圈平面**平行于磁场**时达到最大值；若从与磁场垂直的“中性面”开始计时，瞬时值为 $e = nBS\\omega\\sin\\omega t$。",
+      "starred": 0,
+      "correct_count": 2,
+      "wrong_count": 2
+    },
+    {
+      "id": "math_1798470081750_3_725",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "为什么矩形线圈平面平行于磁场时电动势为 $E = BS\\omega$？（推导思路）",
+      "answer": "两条长边 $l_2$ 均垂直切割磁感线，转动半径 $r = \\frac{l_1}{2}$，$v = \\omega r = \\frac{l_1\\omega}{2}$",
+      "note": "单边电动势 $E_1 = Bl_2 v = \\frac{1}{2}Bl_1 l_2\\omega$，两边串联得 $E = 2E_1 = Bl_1 l_2\\omega = BS\\omega$（$S = l_1 l_2$）。",
+      "starred": 0,
+      "correct_count": 2,
+      "wrong_count": 2
+    },
+    {
+      "id": "math_1798470081752_4_286",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "长为 $l$ 的单根导体棒绕端点以角速度 $\\omega$ 在匀强磁场中匀速转动时，感应电动势公式是什么？",
+      "answer": "$E = \\frac{1}{2}Bl^2\\omega$",
+      "note": "记住系数有 $\\frac{1}{2}$，只与棒长平方 $l^2$ 和角速度 $\\omega$ 有关；可由平均速度法 $\\bar{v} = \\frac{0+\\omega l}{2}$ 代入 $E=Bl\\bar{v}$，或由 $\\Delta S = \\frac{1}{2}l^2\\omega\\Delta t$ 代入法拉第定律推导。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081755_5_475",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "单根导体棒若不是绕端点转动，而是绕距离两端分别为 $l_1、l_2$ 的点转动，两端电势差公式是什么？",
+      "answer": "$E = \\frac{1}{2}B\\omega\\left|l_1^2 - l_2^2\\right|$",
+      "note": "两端电势差等于两段各自产生的感应电动势之差。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081758_6_353",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "电磁流量计中，圆管直径为 $d$、磁感应强度为 $B$、管壁电势差为 $U$，求流速 $v$ 和液体流量 $Q$ 的公式。",
+      "answer": "$v = \\frac{U}{Bd}$；$Q = \\frac{\\pi d U}{4B}$",
+      "note": "推导：受力平衡 $qvB = q\\frac{U}{d}$ 得 $U = Bdv$；再由 $Q = S_{\\text{截}}v = \\frac{\\pi d^2}{4}\\cdot\\frac{U}{Bd}$ 消去 $v$ 即可。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081758_7_955",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "电磁感应中，通过导体某一横截面的电荷量 $q$ 的二级公式是什么？",
+      "answer": "$q = n\\frac{\\Delta\\Phi}{R+r}$",
+      "note": "分母一定是回路**总电阻** $R+r$，电荷量只与匝数、磁通量变化量和总电阻有关，与运动快慢（时间）无关。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081760_8_937",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "单棒切割磁感线在闭合回路中受到的安培力（阻力）二级公式是什么？",
+      "answer": "$F_{\\text{安}} = \\frac{B^2L^2v}{R+r}$",
+      "note": "由 $E=BLv$、$I=\\frac{E}{R+r}$、$F_{\\text{安}}=BIL$ 联立得出；常结合平衡方程（如匀速/最大速度）求 $v_m$。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081760_9_449",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "knowledge",
+      "question": "为什么扬声器可以临时当话筒使用？",
+      "answer": "对着纸盆说话使纸盆和线圈振动，线圈在永久磁场中切割磁感线，产生随声音变化的感应电流",
+      "note": "利用了电磁感应原理，实现了声信号（机械能）到电信号（电能）的转化。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081763_10_411",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "problem",
+      "question": "一根长为 $l = 0.4\\text{ m}$ 的导体棒，在 $B = 0.5\\text{ T}$ 的匀强磁场中绕其一端以 $\\omega = 10\\text{ rad/s}$ 匀速转动（棒与磁场垂直），求感应电动势。",
+      "answer": "$0.4\\text{ V}$",
+      "note": "代入单棒绕端点转动公式：$E = \\frac{1}{2}Bl^2\\omega = \\frac{1}{2}\\times 0.5\\times 0.4^2\\times 10 = 0.4\\text{ V}$。",
+      "starred": 0,
+      "correct_count": 1,
+      "wrong_count": 0
+    },
+    {
+      "id": "math_1798470081767_11_243",
+      "subject": "物理选修二",
+      "deck": "电磁感应",
+      "type": "problem",
+      "question": "一矩形线圈共 $n=100$ 匝，面积 $S=0.02\\text{ m}^2$，在 $B=0.5\\text{ T}$ 的匀强磁场中以 $\\omega=50\\text{ rad/s}$ 匀速转动，求线圈平面平行于磁场时的感应电动势。",
+      "answer": "$50\\text{ V}$",
+      "note": "此时电动势最大，代入 $E_m = nBS\\omega = 100\\times 0.5\\times 0.02\\times 50 = 50\\text{ V}$。",
       "starred": 0,
       "correct_count": 1,
       "wrong_count": 0

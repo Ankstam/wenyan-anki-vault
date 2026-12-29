@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-29T02:57:22.854Z",
+  "exported_at": "2026-12-29T06:51:14.607Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -2755,6 +2755,1917 @@
         "later"
       ],
       "note": "gotta = have got to 口语缩略；结尾告别高频连句"
+    },
+    {
+      "id": "en_sent_1798523553014_0",
+      "subdeck": "B1",
+      "zh": "他每个周末都去公园跑步",
+      "chunks": [
+        "He",
+        "goes",
+        "running",
+        "in",
+        "the",
+        "park",
+        "every",
+        "weekend"
+      ],
+      "note": "[B1-时态 1/8] 一般现在时：三单 + V-s/es + 频率时间；go doing 表从事某运动"
+    },
+    {
+      "id": "en_sent_1798523553014_1",
+      "subdeck": "B1",
+      "zh": "我们正在为下周的会议做准备",
+      "chunks": [
+        "We",
+        "are",
+        "preparing",
+        "for",
+        "the",
+        "meeting",
+        "next",
+        "week"
+      ],
+      "note": "[B1-时态 2/8] 现在进行时：be + V-ing；prepare for 为……做准备"
+    },
+    {
+      "id": "en_sent_1798523553014_2",
+      "subdeck": "B1",
+      "zh": "她去年买了一台新电脑",
+      "chunks": [
+        "She",
+        "bought",
+        "a",
+        "new",
+        "computer",
+        "last",
+        "year"
+      ],
+      "note": "[B1-时态 3/8] 一般过去时：V-ed/不规则过去式 + 具体过去时间"
+    },
+    {
+      "id": "en_sent_1798523553015_3",
+      "subdeck": "B1",
+      "zh": "电话响时我正在厨房做饭",
+      "chunks": [
+        "I",
+        "was",
+        "cooking",
+        "in",
+        "the",
+        "kitchen",
+        "when",
+        "the",
+        "phone",
+        "rang"
+      ],
+      "note": "[B1-时态 4/8] 过去进行时作背景：was/were doing + when + 一般过去时"
+    },
+    {
+      "id": "en_sent_1798523553015_4",
+      "subdeck": "B1",
+      "zh": "我以前从未见过这么美的日落",
+      "chunks": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "such",
+        "a",
+        "beautiful",
+        "sunset",
+        "before"
+      ],
+      "note": "[B1-时态 5/8] 现在完成时(经历)：have/has + never + V-pp；可替换为 ever/twice"
+    },
+    {
+      "id": "en_sent_1798523553015_5",
+      "subdeck": "B1",
+      "zh": "她在这个城市已经住了五年",
+      "chunks": [
+        "She",
+        "has",
+        "lived",
+        "in",
+        "this",
+        "city",
+        "for",
+        "five",
+        "years"
+      ],
+      "note": "[B1-时态 6/8] 现在完成时(持续)：have/has + V-pp + for + 时间段（或 since + 时间点）"
+    },
+    {
+      "id": "en_sent_1798523553015_6",
+      "subdeck": "B1",
+      "zh": "我们到达车站时火车已经开走了",
+      "chunks": [
+        "When",
+        "we",
+        "arrived",
+        "at",
+        "the",
+        "station",
+        "the",
+        "train",
+        "had",
+        "already",
+        "left"
+      ],
+      "note": "[B1-时态 7/8] 过去完成时：had + V-pp 表过去的过去（书面在 station 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523553015_7",
+      "subdeck": "B1",
+      "zh": "他打算明年暑假去日本旅游",
+      "chunks": [
+        "He",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "to",
+        "Japan",
+        "next",
+        "summer"
+      ],
+      "note": "[B1-时态 8/8] 将来计划：be going to + V 原形；临时决定或预测可替换为 will + V"
+    },
+    {
+      "id": "en_sent_1798523553015_8",
+      "subdeck": "B1",
+      "zh": "我们得在九点前到达机场",
+      "chunks": [
+        "We",
+        "have",
+        "to",
+        "arrive",
+        "at",
+        "the",
+        "airport",
+        "before",
+        "nine"
+      ],
+      "note": "[B1-情态 1/6] 客观义务：have to + V 原形（主观强制可用 must）"
+    },
+    {
+      "id": "en_sent_1798523553015_9",
+      "subdeck": "B1",
+      "zh": "今天是周日你不必起得太早",
+      "chunks": [
+        "You",
+        "do",
+        "not",
+        "have",
+        "to",
+        "get",
+        "up",
+        "early",
+        "on",
+        "Sunday"
+      ],
+      "note": "[B1-情态 2/6] 不必：do not have to + V 原形（区别于 must not 表禁止）"
+    },
+    {
+      "id": "en_sent_1798523553016_10",
+      "subdeck": "B1",
+      "zh": "你应该多喝水并保持充足睡眠",
+      "chunks": [
+        "You",
+        "should",
+        "drink",
+        "more",
+        "water",
+        "and",
+        "get",
+        "enough",
+        "sleep"
+      ],
+      "note": "[B1-情态 3/6] 建议/责任：should + V 原形（可替换为 ought to）"
+    },
+    {
+      "id": "en_sent_1798523553016_11",
+      "subdeck": "B1",
+      "zh": "她今天下午可能会来拜访我们",
+      "chunks": [
+        "She",
+        "might",
+        "visit",
+        "us",
+        "this",
+        "afternoon"
+      ],
+      "note": "[B1-情态 4/6] 现在/将来推测：might/may/could + V 原形表“可能”"
+    },
+    {
+      "id": "en_sent_1798523553016_12",
+      "subdeck": "B1",
+      "zh": "你能帮我把这扇门打开吗",
+      "chunks": [
+        "Could",
+        "you",
+        "please",
+        "open",
+        "the",
+        "door",
+        "for",
+        "me"
+      ],
+      "note": "[B1-情态 5/6] 礼貌请求：Could/Would you (please) + V 原形"
+    },
+    {
+      "id": "en_sent_1798523553016_13",
+      "subdeck": "B1",
+      "zh": "我昨天本该听从你的建议的",
+      "chunks": [
+        "I",
+        "should",
+        "have",
+        "taken",
+        "your",
+        "advice",
+        "yesterday"
+      ],
+      "note": "[B1-情态 6/6] 过去遗憾/责备：should have + V-pp（否定用 should not have done）"
+    },
+    {
+      "id": "en_sent_1798523553016_14",
+      "subdeck": "B1",
+      "zh": "这里每天都生产数千部手机",
+      "chunks": [
+        "Thousands",
+        "of",
+        "phones",
+        "are",
+        "produced",
+        "here",
+        "every",
+        "day"
+      ],
+      "note": "[B1-被动 1/4] 一般现在被动：am/is/are + V-pp"
+    },
+    {
+      "id": "en_sent_1798523553016_15",
+      "subdeck": "B1",
+      "zh": "这座桥是由一名年轻设计师建造的",
+      "chunks": [
+        "This",
+        "bridge",
+        "was",
+        "built",
+        "by",
+        "a",
+        "young",
+        "designer"
+      ],
+      "note": "[B1-被动 2/4] 一般过去被动：was/were + V-pp + by + 施动者"
+    },
+    {
+      "id": "en_sent_1798523553016_16",
+      "subdeck": "B1",
+      "zh": "这条规则必须被所有人遵守",
+      "chunks": [
+        "This",
+        "rule",
+        "must",
+        "be",
+        "followed",
+        "by",
+        "everyone"
+      ],
+      "note": "[B1-被动 3/4] 情态动词被动：must/can/should + be + V-pp"
+    },
+    {
+      "id": "en_sent_1798523553016_17",
+      "subdeck": "B1",
+      "zh": "父母让我每天练习弹钢琴",
+      "chunks": [
+        "My",
+        "parents",
+        "make",
+        "me",
+        "practice",
+        "the",
+        "piano",
+        "every",
+        "day"
+      ],
+      "note": "[B1-使役 4/4] 使役主动：make/let/have + 宾语 + V 原形（不带 to）"
+    },
+    {
+      "id": "en_sent_1798523553016_18",
+      "subdeck": "B1",
+      "zh": "我觉得这个主意非常实用",
+      "chunks": [
+        "I",
+        "think",
+        "that",
+        "this",
+        "idea",
+        "is",
+        "very",
+        "useful"
+      ],
+      "note": "[B1-从句 1/8] 宾语从句(陈述)：think/believe/know + that + 陈述语序（that 常可省）"
+    },
+    {
+      "id": "en_sent_1798523553016_19",
+      "subdeck": "B1",
+      "zh": "她问我是否喜欢那家餐厅",
+      "chunks": [
+        "She",
+        "asked",
+        "me",
+        "whether",
+        "I",
+        "liked",
+        "that",
+        "restaurant"
+      ],
+      "note": "[B1-从句 2/8] 宾语从句(是否)：whether/if + 陈述语序（主句过去时触发从句时态后移）"
+    },
+    {
+      "id": "en_sent_1798523553016_20",
+      "subdeck": "B1",
+      "zh": "我不知道他住在哪里",
+      "chunks": [
+        "I",
+        "do",
+        "not",
+        "know",
+        "where",
+        "he",
+        "lives"
+      ],
+      "note": "[B1-从句 3/8] 宾语从句(疑问词)：where/what/when/how + 主语 + 谓语"
+    },
+    {
+      "id": "en_sent_1798523553016_21",
+      "subdeck": "B1",
+      "zh": "我认识那个正在窗边看书的女孩",
+      "chunks": [
+        "I",
+        "know",
+        "the",
+        "girl",
+        "who",
+        "is",
+        "reading",
+        "by",
+        "the",
+        "window"
+      ],
+      "note": "[B1-从句 4/8] 定语从句(人)：先行词 + who/that + 谓语；by 表“在……旁边”"
+    },
+    {
+      "id": "en_sent_1798523553016_22",
+      "subdeck": "B1",
+      "zh": "她昨晚买的那本书非常有趣",
+      "chunks": [
+        "The",
+        "book",
+        "which",
+        "she",
+        "bought",
+        "last",
+        "night",
+        "is",
+        "very",
+        "interesting"
+      ],
+      "note": "[B1-从句 5/8] 定语从句(物)：先行词 + which/that + 从句（作宾语时关系词可省）"
+    },
+    {
+      "id": "en_sent_1798523553016_23",
+      "subdeck": "B1",
+      "zh": "那个父亲是医生的男孩很聪明",
+      "chunks": [
+        "The",
+        "boy",
+        "whose",
+        "father",
+        "is",
+        "a",
+        "doctor",
+        "is",
+        "very",
+        "smart"
+      ],
+      "note": "[B1-从句 6/8] 定语从句(所属)：先行词 + whose + 名词 + 谓语"
+    },
+    {
+      "id": "en_sent_1798523553016_24",
+      "subdeck": "B1",
+      "zh": "这就是我十年前出生的城镇",
+      "chunks": [
+        "This",
+        "is",
+        "the",
+        "town",
+        "where",
+        "I",
+        "was",
+        "born",
+        "ten",
+        "years",
+        "ago"
+      ],
+      "note": "[B1-从句 7/8] 定语从句(关系副词)：地点 + where + 完整从句（时间可用 when）"
+    },
+    {
+      "id": "en_sent_1798523553016_25",
+      "subdeck": "B1",
+      "zh": "问题是我们的时间不够了",
+      "chunks": [
+        "The",
+        "problem",
+        "is",
+        "that",
+        "we",
+        "do",
+        "not",
+        "have",
+        "enough",
+        "time"
+      ],
+      "note": "[B1-从句 8/8] 表语从句：抽象名词(problem/fact/reason) + is + that 完整句（that 不可省）"
+    },
+    {
+      "id": "en_sent_1798523553016_26",
+      "subdeck": "B1",
+      "zh": "她一回家就开始做作业",
+      "chunks": [
+        "She",
+        "started",
+        "her",
+        "homework",
+        "as",
+        "soon",
+        "as",
+        "she",
+        "got",
+        "home"
+      ],
+      "note": "[B1-状语 1/6] 时间状语：as soon as 表“一……就……”；可替换为 when/before/after"
+    },
+    {
+      "id": "en_sent_1798523553017_27",
+      "subdeck": "B1",
+      "zh": "直到雨停了我们才离开大楼",
+      "chunks": [
+        "We",
+        "did",
+        "not",
+        "leave",
+        "the",
+        "building",
+        "until",
+        "the",
+        "rain",
+        "stopped"
+      ],
+      "note": "[B1-状语 2/6] 时间状语：not... until... 表“直到……才……”"
+    },
+    {
+      "id": "en_sent_1798523553017_28",
+      "subdeck": "B1",
+      "zh": "因为下雨我们不得不取消了比赛",
+      "chunks": [
+        "Because",
+        "it",
+        "was",
+        "raining",
+        "we",
+        "had",
+        "to",
+        "cancel",
+        "the",
+        "match"
+      ],
+      "note": "[B1-状语 3/6] 原因状语：Because + 从句，主句表结果（不可与 so 连用；书面在 raining 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523553017_29",
+      "subdeck": "B1",
+      "zh": "尽管天气很冷他还是去游泳了",
+      "chunks": [
+        "Although",
+        "the",
+        "weather",
+        "was",
+        "cold",
+        "he",
+        "still",
+        "went",
+        "swimming"
+      ],
+      "note": "[B1-状语 4/6] 让步状语：Although/Though + 从句（不可与 but 连用；书面在 cold 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523553017_30",
+      "subdeck": "B1",
+      "zh": "除非你努力学习否则无法通过考试",
+      "chunks": [
+        "You",
+        "will",
+        "not",
+        "pass",
+        "the",
+        "exam",
+        "unless",
+        "you",
+        "study",
+        "hard"
+      ],
+      "note": "[B1-状语 5/6] 条件状语：unless 表“除非”，遵循主将从现原则"
+    },
+    {
+      "id": "en_sent_1798523553017_31",
+      "subdeck": "B1",
+      "zh": "他说话很大声以便大家都能听见",
+      "chunks": [
+        "He",
+        "spoke",
+        "loudly",
+        "so",
+        "that",
+        "everyone",
+        "could",
+        "hear",
+        "him"
+      ],
+      "note": "[B1-状语 6/6] 目的状语：so that + 从句（常含 can/could/will）表“以便”"
+    },
+    {
+      "id": "en_sent_1798523553017_32",
+      "subdeck": "B1",
+      "zh": "为了通过考试她每天早上都早起",
+      "chunks": [
+        "To",
+        "pass",
+        "the",
+        "exam",
+        "she",
+        "gets",
+        "up",
+        "early",
+        "every",
+        "morning"
+      ],
+      "note": "[B1-非谓语 1/5] 不定式目的状语：To do sth. + 主句（书面在句首时需加逗号）"
+    },
+    {
+      "id": "en_sent_1798523553017_33",
+      "subdeck": "B1",
+      "zh": "每天早起跑步对健康有益",
+      "chunks": [
+        "Running",
+        "every",
+        "morning",
+        "is",
+        "good",
+        "for",
+        "your",
+        "health"
+      ],
+      "note": "[B1-非谓语 2/5] 动名词作主语：V-ing 短语作主语，谓语动词用单数"
+    },
+    {
+      "id": "en_sent_1798523553017_34",
+      "subdeck": "B1",
+      "zh": "走去学校每天要花我二十分钟",
+      "chunks": [
+        "It",
+        "takes",
+        "me",
+        "twenty",
+        "minutes",
+        "to",
+        "walk",
+        "to",
+        "school",
+        "every",
+        "day"
+      ],
+      "note": "[B1-非谓语 3/5] 形式主语：It takes sb. + 时间 + to do sth.（可拓展 It is + adj. + for sb. to do）"
+    },
+    {
+      "id": "en_sent_1798523553017_35",
+      "subdeck": "B1",
+      "zh": "他离开房间时没有关灯就走了",
+      "chunks": [
+        "He",
+        "left",
+        "the",
+        "room",
+        "without",
+        "turning",
+        "off",
+        "the",
+        "lights"
+      ],
+      "note": "[B1-非谓语 4/5] 介词 + 动名词：without/by/after + V-ing；turn off 为动词短语"
+    },
+    {
+      "id": "en_sent_1798523553017_36",
+      "subdeck": "B1",
+      "zh": "我决定每天坚持练习口语",
+      "chunks": [
+        "I",
+        "decided",
+        "to",
+        "keep",
+        "practicing",
+        "spoken",
+        "English",
+        "every",
+        "day"
+      ],
+      "note": "[B1-非谓语 5/5] 搭配对照：decide to do（后接不定式）vs keep/enjoy/finish doing（后接动名词）"
+    },
+    {
+      "id": "en_sent_1798523553017_37",
+      "subdeck": "B1",
+      "zh": "如果明天下雨我们就待在家里",
+      "chunks": [
+        "If",
+        "it",
+        "rains",
+        "tomorrow",
+        "we",
+        "will",
+        "stay",
+        "at",
+        "home"
+      ],
+      "note": "[B1-条件虚拟 1/3] 第一类真实条件句(主将从现)：If + 一般现在时 + will + V 原形（书面加逗号）"
+    },
+    {
+      "id": "en_sent_1798523553017_38",
+      "subdeck": "B1",
+      "zh": "如果我有足够的钱我就会环游世界",
+      "chunks": [
+        "If",
+        "I",
+        "had",
+        "enough",
+        "money",
+        "I",
+        "would",
+        "travel",
+        "around",
+        "the",
+        "world"
+      ],
+      "note": "[B1-条件虚拟 2/3] 第二类条件句(对现在虚拟)：If + 过去式(be 用 were) + would + V 原形（书面加逗号）"
+    },
+    {
+      "id": "en_sent_1798523553018_39",
+      "subdeck": "B1",
+      "zh": "我希望我现在会说流利的日语",
+      "chunks": [
+        "I",
+        "wish",
+        "I",
+        "spoke",
+        "fluent",
+        "Japanese",
+        "now"
+      ],
+      "note": "[B1-条件虚拟 3/3] wish 对现在虚拟：wish + 过去式（be 用 were）"
+    },
+    {
+      "id": "en_sent_1798523553018_40",
+      "subdeck": "B1",
+      "zh": "这个房间和那个房间一样大",
+      "chunks": [
+        "This",
+        "room",
+        "is",
+        "as",
+        "large",
+        "as",
+        "that",
+        "one"
+      ],
+      "note": "[B1-比较程度 1/4] 同级比较：as + 原级 + as（否定用 not as/so... as）"
+    },
+    {
+      "id": "en_sent_1798523553018_41",
+      "subdeck": "B1",
+      "zh": "这个计划比我预想的要难得多",
+      "chunks": [
+        "This",
+        "plan",
+        "is",
+        "much",
+        "more",
+        "difficult",
+        "than",
+        "I",
+        "expected"
+      ],
+      "note": "[B1-比较程度 2/4] 比较级修饰：much/far/a bit + 比较级 + than + 对象或从句"
+    },
+    {
+      "id": "en_sent_1798523553018_42",
+      "subdeck": "B1",
+      "zh": "她太累了以至于无法继续工作",
+      "chunks": [
+        "She",
+        "is",
+        "too",
+        "tired",
+        "to",
+        "keep",
+        "working"
+      ],
+      "note": "[B1-比较程度 3/4] 固定框架：too + adj./adv. + (for sb.) + to do；keep doing 持续做"
+    },
+    {
+      "id": "en_sent_1798523553018_43",
+      "subdeck": "B1",
+      "zh": "这道题太简单了人人都能做对",
+      "chunks": [
+        "This",
+        "question",
+        "is",
+        "so",
+        "easy",
+        "that",
+        "everyone",
+        "can",
+        "answer",
+        "it"
+      ],
+      "note": "[B1-比较程度 4/4] 结果状语：so + adj./adv. + that + 完整结果从句"
+    },
+    {
+      "id": "en_sent_1798523553018_44",
+      "subdeck": "B1",
+      "zh": "我喜欢轻音乐我哥哥也一样",
+      "chunks": [
+        "I",
+        "like",
+        "soft",
+        "music",
+        "and",
+        "so",
+        "does",
+        "my",
+        "brother"
+      ],
+      "note": "[B1-强调倒装 1/2] 附和倒装：肯定用 So + 助动词/be/情态 + 主语；否定用 Neither/Nor"
+    },
+    {
+      "id": "en_sent_1798523553018_45",
+      "subdeck": "B1",
+      "zh": "正是他的建议改变了我的人生",
+      "chunks": [
+        "It",
+        "was",
+        "his",
+        "advice",
+        "that",
+        "changed",
+        "my",
+        "life"
+      ],
+      "note": "[B1-强调倒装 2/2] 强调句：It is/was + 被强调部分 + that/who + 其余部分"
+    },
+    {
+      "id": "en_sent_1798523814049_0",
+      "subdeck": "B2",
+      "zh": "他今天早上一直在写那份报告",
+      "chunks": [
+        "He",
+        "has",
+        "been",
+        "writing",
+        "that",
+        "report",
+        "all",
+        "morning"
+      ],
+      "note": "[B2-时态 1/6] 现在完成进行时：have/has been + V-ing，强调持续且尚未结束"
+    },
+    {
+      "id": "en_sent_1798523814049_1",
+      "subdeck": "B2",
+      "zh": "雨停之前已经下了整整两个小时",
+      "chunks": [
+        "It",
+        "had",
+        "been",
+        "raining",
+        "for",
+        "two",
+        "hours",
+        "before",
+        "it",
+        "stopped"
+      ],
+      "note": "[B2-时态 2/6] 过去完成进行时：had been + V-ing，强调某过去节点前持续了多久"
+    },
+    {
+      "id": "en_sent_1798523814049_2",
+      "subdeck": "B2",
+      "zh": "明天这个时候我们正在飞往东京",
+      "chunks": [
+        "This",
+        "time",
+        "tomorrow",
+        "we",
+        "will",
+        "be",
+        "flying",
+        "to",
+        "Tokyo"
+      ],
+      "note": "[B2-时态 3/6] 将来进行时：will be + V-ing，表将来特定时刻正在进行的动作"
+    },
+    {
+      "id": "en_sent_1798523814049_3",
+      "subdeck": "B2",
+      "zh": "到年底她将已经学完两千个单词",
+      "chunks": [
+        "By",
+        "the",
+        "end",
+        "of",
+        "the",
+        "year",
+        "she",
+        "will",
+        "have",
+        "learned",
+        "two",
+        "thousand",
+        "words"
+      ],
+      "note": "[B2-时态 4/6] 将来完成时：by + 将来时间 + will have + V-pp（书面在 year 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_4",
+      "subdeck": "B2",
+      "zh": "我以前住在海边后来搬进了城里",
+      "chunks": [
+        "I",
+        "used",
+        "to",
+        "live",
+        "by",
+        "the",
+        "sea",
+        "before",
+        "moving",
+        "to",
+        "the",
+        "city"
+      ],
+      "note": "[B2-时态 5/6] 过去习惯/状态：used to + V 原形（暗示现在已不再如此）"
+    },
+    {
+      "id": "en_sent_1798523814050_5",
+      "subdeck": "B2",
+      "zh": "我正在适应每天早上六点半起床",
+      "chunks": [
+        "I",
+        "am",
+        "getting",
+        "used",
+        "to",
+        "waking",
+        "up",
+        "at",
+        "six",
+        "thirty",
+        "every",
+        "day"
+      ],
+      "note": "[B2-时态 6/6] 习惯于：be/get used to + V-ing/名词（此处 to 为介词）"
+    },
+    {
+      "id": "en_sent_1798523814050_6",
+      "subdeck": "B2",
+      "zh": "地上是湿的昨晚肯定下过大雨",
+      "chunks": [
+        "The",
+        "ground",
+        "is",
+        "wet",
+        "so",
+        "it",
+        "must",
+        "have",
+        "rained",
+        "heavily",
+        "last",
+        "night"
+      ],
+      "note": "[B2-情态 1/6] 过去肯定推测：must have + V-pp（书面在 so 前加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_7",
+      "subdeck": "B2",
+      "zh": "他不可能已经回家了我刚才在教室看见他",
+      "chunks": [
+        "He",
+        "cannot",
+        "have",
+        "gone",
+        "home",
+        "because",
+        "I",
+        "just",
+        "saw",
+        "him",
+        "in",
+        "class"
+      ],
+      "note": "[B2-情态 2/6] 过去否定推测：cannot/could not have + V-pp（意为“不可能做过……”）"
+    },
+    {
+      "id": "en_sent_1798523814050_8",
+      "subdeck": "B2",
+      "zh": "她今天早上可能错过了那班早班公交",
+      "chunks": [
+        "She",
+        "might",
+        "have",
+        "missed",
+        "the",
+        "early",
+        "bus",
+        "this",
+        "morning"
+      ],
+      "note": "[B2-情态 3/6] 过去可能推测：might/may/could have + V-pp（不确定猜测）"
+    },
+    {
+      "id": "en_sent_1798523814050_9",
+      "subdeck": "B2",
+      "zh": "你原本可以更早一点告诉我的",
+      "chunks": [
+        "You",
+        "could",
+        "have",
+        "told",
+        "me",
+        "about",
+        "that",
+        "much",
+        "earlier"
+      ],
+      "note": "[B2-情态 4/6] 过去未实现机会：could have + V-pp（意为“本来能够……”）"
+    },
+    {
+      "id": "en_sent_1798523814050_10",
+      "subdeck": "B2",
+      "zh": "你其实不必买这么多食物的",
+      "chunks": [
+        "You",
+        "need",
+        "not",
+        "have",
+        "bought",
+        "so",
+        "much",
+        "food"
+      ],
+      "note": "[B2-情态 5/6] 本不必做却做了：need not have + V-pp（区别于 didn't need to）"
+    },
+    {
+      "id": "en_sent_1798523814050_11",
+      "subdeck": "B2",
+      "zh": "你最好在天气变冷前带上外套",
+      "chunks": [
+        "You",
+        "had",
+        "better",
+        "bring",
+        "a",
+        "jacket",
+        "before",
+        "it",
+        "gets",
+        "cold"
+      ],
+      "note": "[B2-情态 6/6] 强烈建议：had better (not) + V 原形（可对比偏好 would rather do... than do）"
+    },
+    {
+      "id": "en_sent_1798523814050_12",
+      "subdeck": "B2",
+      "zh": "图书馆目前正在翻修中",
+      "chunks": [
+        "The",
+        "library",
+        "is",
+        "being",
+        "renovated",
+        "at",
+        "the",
+        "moment"
+      ],
+      "note": "[B2-被动 1/6] 现在进行被动：am/is/are being + V-pp（此刻正在被……）"
+    },
+    {
+      "id": "en_sent_1798523814050_13",
+      "subdeck": "B2",
+      "zh": "昨晚被偷的自行车已经找到了",
+      "chunks": [
+        "The",
+        "bike",
+        "stolen",
+        "yesterday",
+        "has",
+        "already",
+        "been",
+        "found"
+      ],
+      "note": "[B2-被动 2/6] 现在完成被动：have/has been + V-pp；含过去分词后置定语"
+    },
+    {
+      "id": "en_sent_1798523814050_14",
+      "subdeck": "B2",
+      "zh": "据说这位科学家住在乡下",
+      "chunks": [
+        "The",
+        "scientist",
+        "is",
+        "said",
+        "to",
+        "live",
+        "in",
+        "the",
+        "countryside"
+      ],
+      "note": "[B2-被动 3/6] 报导型被动：be said/believed/thought + to do（可改 It is said that...）"
+    },
+    {
+      "id": "en_sent_1798523814050_15",
+      "subdeck": "B2",
+      "zh": "他被认为完成了那个困难的项目",
+      "chunks": [
+        "He",
+        "is",
+        "believed",
+        "to",
+        "have",
+        "finished",
+        "that",
+        "difficult",
+        "project"
+      ],
+      "note": "[B2-被动 4/6] 报导型完成被动：be believed/said + to have + V-pp（动作已完成）"
+    },
+    {
+      "id": "en_sent_1798523814050_16",
+      "subdeck": "B2",
+      "zh": "我周末去修了一下我的笔记本电脑",
+      "chunks": [
+        "I",
+        "had",
+        "my",
+        "laptop",
+        "repaired",
+        "over",
+        "the",
+        "weekend"
+      ],
+      "note": "[B2-使役 5/6] 使役被动：have/get + 宾语 + V-pp（请人做或遭遇某事被做）"
+    },
+    {
+      "id": "en_sent_1798523814050_17",
+      "subdeck": "B2",
+      "zh": "所有员工都被要求准时出席会议",
+      "chunks": [
+        "All",
+        "employees",
+        "were",
+        "made",
+        "to",
+        "attend",
+        "the",
+        "meeting",
+        "on",
+        "time"
+      ],
+      "note": "[B2-使役 6/6] 使役被动还原 to：be made/seen/heard + to do（主动无 to 被动补 to）"
+    },
+    {
+      "id": "en_sent_1798523814050_18",
+      "subdeck": "B2",
+      "zh": "最让我惊讶的是他毫不犹豫地答应了",
+      "chunks": [
+        "What",
+        "surprised",
+        "me",
+        "most",
+        "was",
+        "that",
+        "he",
+        "agreed",
+        "immediately"
+      ],
+      "note": "[B2-从句 1/10] 主语从句 + 表语从句：What 从句作主语（单数）+ was + that 从句"
+    },
+    {
+      "id": "en_sent_1798523814050_19",
+      "subdeck": "B2",
+      "zh": "显然这个系统需要一次彻底更新",
+      "chunks": [
+        "It",
+        "is",
+        "clear",
+        "that",
+        "this",
+        "system",
+        "needs",
+        "a",
+        "complete",
+        "update"
+      ],
+      "note": "[B2-从句 2/10] 形式主语：It is + clear/likely/surprising + that 从句"
+    },
+    {
+      "id": "en_sent_1798523814050_20",
+      "subdeck": "B2",
+      "zh": "我们能否成功取决于团队合作",
+      "chunks": [
+        "Whether",
+        "we",
+        "succeed",
+        "depends",
+        "on",
+        "our",
+        "teamwork"
+      ],
+      "note": "[B2-从句 3/10] 句首主语从句：表“是否”放句首须用 Whether（不可用 if），谓语单数"
+    },
+    {
+      "id": "en_sent_1798523814050_21",
+      "subdeck": "B2",
+      "zh": "他获胜的消息让所有朋友都很开心",
+      "chunks": [
+        "The",
+        "news",
+        "that",
+        "he",
+        "won",
+        "made",
+        "all",
+        "his",
+        "friends",
+        "happy"
+      ],
+      "note": "[B2-从句 4/10] 同位语从句：抽象名词(news/fact/idea) + that 完整句（that 不作成分且不可省）"
+    },
+    {
+      "id": "en_sent_1798523814050_22",
+      "subdeck": "B2",
+      "zh": "那就是我决定换一份工作的原因",
+      "chunks": [
+        "That",
+        "is",
+        "why",
+        "I",
+        "decided",
+        "to",
+        "change",
+        "my",
+        "job"
+      ],
+      "note": "[B2-从句 5/10] 表语从句：That is why(结果) / because(原因) / what(内容) + 陈述从句"
+    },
+    {
+      "id": "en_sent_1798523814050_23",
+      "subdeck": "B2",
+      "zh": "我发现老师标记重点很有帮助",
+      "chunks": [
+        "I",
+        "find",
+        "it",
+        "helpful",
+        "that",
+        "the",
+        "teacher",
+        "highlights",
+        "key",
+        "points"
+      ],
+      "note": "[B2-从句 6/10] 形式宾语：find/think/make/consider + it + adj. + that 从句（或 to do）"
+    },
+    {
+      "id": "en_sent_1798523814050_24",
+      "subdeck": "B2",
+      "zh": "他通过了考试这让他的父母很骄傲",
+      "chunks": [
+        "He",
+        "passed",
+        "the",
+        "exam",
+        "which",
+        "made",
+        "his",
+        "parents",
+        "very",
+        "proud"
+      ],
+      "note": "[B2-从句 7/10] 非限制性定语从句：which 指代前面整句话（书面在 which 前加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_25",
+      "subdeck": "B2",
+      "zh": "我姐姐是一名建筑师现在住在伦敦",
+      "chunks": [
+        "My",
+        "sister",
+        "who",
+        "is",
+        "an",
+        "architect",
+        "now",
+        "lives",
+        "in",
+        "London"
+      ],
+      "note": "[B2-从句 8/10] 非限制性定语从句(人)：补充说明，书面在 who 从句前后加逗号，禁用 that"
+    },
+    {
+      "id": "en_sent_1798523814050_26",
+      "subdeck": "B2",
+      "zh": "这是我工作了五年的那家公司",
+      "chunks": [
+        "This",
+        "is",
+        "the",
+        "company",
+        "in",
+        "which",
+        "I",
+        "worked",
+        "for",
+        "five",
+        "years"
+      ],
+      "note": "[B2-从句 9/10] 介词 + 关系代词：介词前置 + which(物)/whom(人)；in which 相当于 where"
+    },
+    {
+      "id": "en_sent_1798523814050_27",
+      "subdeck": "B2",
+      "zh": "他有三本书其中两本是用日语写的",
+      "chunks": [
+        "He",
+        "has",
+        "three",
+        "books",
+        "two",
+        "of",
+        "which",
+        "are",
+        "written",
+        "in",
+        "Japanese"
+      ],
+      "note": "[B2-从句 10/10] 数量 + of which/whom 定语从句（书面在 two 前加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_28",
+      "subdeck": "B2",
+      "zh": "只要你保持专注就能按时完成",
+      "chunks": [
+        "As",
+        "long",
+        "as",
+        "you",
+        "stay",
+        "focused",
+        "you",
+        "can",
+        "finish",
+        "on",
+        "time"
+      ],
+      "note": "[B2-状语 1/6] 条件状语：as long as / provided that 表“只要”（书面在 focused 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_29",
+      "subdeck": "B2",
+      "zh": "带上雨伞吧以防下午下雨",
+      "chunks": [
+        "Take",
+        "an",
+        "umbrella",
+        "in",
+        "case",
+        "it",
+        "rains",
+        "this",
+        "afternoon"
+      ],
+      "note": "[B2-状语 2/6] 预防状语：in case + 一般现在时/should 表“以防万一”"
+    },
+    {
+      "id": "en_sent_1798523814050_30",
+      "subdeck": "B2",
+      "zh": "他喜欢独自工作而我喜欢团队合作",
+      "chunks": [
+        "He",
+        "prefers",
+        "working",
+        "alone",
+        "whereas",
+        "I",
+        "enjoy",
+        "teamwork"
+      ],
+      "note": "[B2-状语 3/6] 对比状语：whereas/while 强对比“然而/而”（书面在 whereas 前加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_31",
+      "subdeck": "B2",
+      "zh": "无论这个问题多难我们都必须解决它",
+      "chunks": [
+        "No",
+        "matter",
+        "how",
+        "hard",
+        "this",
+        "problem",
+        "is",
+        "we",
+        "must",
+        "solve",
+        "it"
+      ],
+      "note": "[B2-状语 4/6] 让步状语：no matter how / however + adj./adv. + 主谓（书面在 is 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_32",
+      "subdeck": "B2",
+      "zh": "正如你之前预料的那样价格上涨了",
+      "chunks": [
+        "Just",
+        "as",
+        "you",
+        "expected",
+        "the",
+        "price",
+        "went",
+        "up",
+        "rapidly"
+      ],
+      "note": "[B2-状语 5/6] 方式状语：just as + 从句表“正如……”（书面在 expected 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_33",
+      "subdeck": "B2",
+      "zh": "既然大家都到了我们就开始开会吧",
+      "chunks": [
+        "Now",
+        "that",
+        "everyone",
+        "is",
+        "here",
+        "let",
+        "us",
+        "start",
+        "the",
+        "meeting"
+      ],
+      "note": "[B2-状语 6/6] 原因状语：now that 表“既然”，let us 等价于口语 let's（书面在 here 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_34",
+      "subdeck": "B2",
+      "zh": "正在门口等你的那个人是新经理",
+      "chunks": [
+        "The",
+        "man",
+        "waiting",
+        "at",
+        "the",
+        "door",
+        "is",
+        "the",
+        "new",
+        "manager"
+      ],
+      "note": "[B2-非谓语 1/10] 现在分词后置定语：名词 + V-ing（主动/进行，等价 who is waiting）"
+    },
+    {
+      "id": "en_sent_1798523814050_35",
+      "subdeck": "B2",
+      "zh": "这封用英文写的邮件非常清晰",
+      "chunks": [
+        "The",
+        "email",
+        "written",
+        "in",
+        "English",
+        "is",
+        "very",
+        "clear"
+      ],
+      "note": "[B2-非谓语 2/10] 过去分词后置定语：名词 + V-pp（被动/完成，等价 which is written）"
+    },
+    {
+      "id": "en_sent_1798523814050_36",
+      "subdeck": "B2",
+      "zh": "他坐在房间里安静地看书",
+      "chunks": [
+        "He",
+        "sat",
+        "in",
+        "the",
+        "room",
+        "reading",
+        "a",
+        "book",
+        "quietly"
+      ],
+      "note": "[B2-非谓语 3/10] 现在分词伴随状语：主句 + V-ing（逻辑主语与主句一致；书面在 room 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_37",
+      "subdeck": "B2",
+      "zh": "由于受到那场演说的鼓舞他决定重新开始",
+      "chunks": [
+        "Inspired",
+        "by",
+        "the",
+        "speech",
+        "he",
+        "decided",
+        "to",
+        "start",
+        "again"
+      ],
+      "note": "[B2-非谓语 4/10] 过去分词状语：V-pp + 主句（被动/原因感受；书面在 speech 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_38",
+      "subdeck": "B2",
+      "zh": "完成所有作业后他出去玩了",
+      "chunks": [
+        "Having",
+        "finished",
+        "his",
+        "homework",
+        "he",
+        "went",
+        "out",
+        "to",
+        "play"
+      ],
+      "note": "[B2-非谓语 5/10] 分词完成式：Having + V-pp 强调动作明确早于主句（书面在 homework 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_39",
+      "subdeck": "B2",
+      "zh": "这道数学题很容易理解",
+      "chunks": [
+        "This",
+        "math",
+        "problem",
+        "is",
+        "easy",
+        "to",
+        "understand"
+      ],
+      "note": "[B2-非谓语 6/10] 主动表被动：主语 + be + easy/hard/safe + to do"
+    },
+    {
+      "id": "en_sent_1798523814050_40",
+      "subdeck": "B2",
+      "zh": "他闭着眼睛躺在沙发上休息",
+      "chunks": [
+        "He",
+        "lay",
+        "on",
+        "the",
+        "sofa",
+        "with",
+        "his",
+        "eyes",
+        "closed"
+      ],
+      "note": "[B2-非谓语 7/10] with 复合结构：with + 名词 + V-pp/V-ing/adj./介短 作伴随状语"
+    },
+    {
+      "id": "en_sent_1798523814050_41",
+      "subdeck": "B2",
+      "zh": "我不介意他借用我的字典",
+      "chunks": [
+        "I",
+        "do",
+        "not",
+        "mind",
+        "his",
+        "borrowing",
+        "my",
+        "dictionary"
+      ],
+      "note": "[B2-非谓语 8/10] 动名词复合结构：物主代词/所有格/宾格 + V-ing 作宾语或主语"
+    },
+    {
+      "id": "en_sent_1798523814050_42",
+      "subdeck": "B2",
+      "zh": "我刚才看到她在公园里跑步",
+      "chunks": [
+        "I",
+        "saw",
+        "her",
+        "running",
+        "in",
+        "the",
+        "park",
+        "just",
+        "now"
+      ],
+      "note": "[B2-非谓语 9/10] 感官宾补：see/hear/notice + 宾语 + V-ing(正在做) / V 原形(全过程)"
+    },
+    {
+      "id": "en_sent_1798523814050_43",
+      "subdeck": "B2",
+      "zh": "他急忙赶到车站却发现火车已经走了",
+      "chunks": [
+        "He",
+        "hurried",
+        "to",
+        "the",
+        "station",
+        "only",
+        "to",
+        "find",
+        "the",
+        "train",
+        "gone"
+      ],
+      "note": "[B2-非谓语 10/10] 意外结果不定式：only to do 表出乎意料的结果（书面在 station 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_44",
+      "subdeck": "B2",
+      "zh": "如果你早点出发就会赶上火车",
+      "chunks": [
+        "If",
+        "you",
+        "had",
+        "left",
+        "earlier",
+        "you",
+        "would",
+        "have",
+        "caught",
+        "the",
+        "train"
+      ],
+      "note": "[B2-虚拟 1/8] 第三类条件句(对过去虚拟)：If + had done + would/could have done（书面加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814050_45",
+      "subdeck": "B2",
+      "zh": "如果他昨晚睡好了现在就不会这么困",
+      "chunks": [
+        "If",
+        "he",
+        "had",
+        "slept",
+        "well",
+        "last",
+        "night",
+        "he",
+        "would",
+        "not",
+        "be",
+        "so",
+        "tired",
+        "now"
+      ],
+      "note": "[B2-虚拟 2/8] 混合虚拟：If + had done(过去条件) + would do(现在结果)（书面加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814051_46",
+      "subdeck": "B2",
+      "zh": "真希望我当年在学校学了另一门外语",
+      "chunks": [
+        "I",
+        "wish",
+        "I",
+        "had",
+        "learned",
+        "another",
+        "foreign",
+        "language",
+        "in",
+        "school"
+      ],
+      "note": "[B2-虚拟 3/8] wish 对过去虚拟：wish + had + V-pp 表事后遗憾"
+    },
+    {
+      "id": "en_sent_1798523814051_47",
+      "subdeck": "B2",
+      "zh": "要是明天不下雨该有多好",
+      "chunks": [
+        "If",
+        "only",
+        "it",
+        "would",
+        "not",
+        "rain",
+        "tomorrow"
+      ],
+      "note": "[B2-虚拟 4/8] if only 强烈虚拟感叹：对将来用 would/could + V（对过去用 had done）"
+    },
+    {
+      "id": "en_sent_1798523814051_48",
+      "subdeck": "B2",
+      "zh": "他说起那个城市就好像他去过一样",
+      "chunks": [
+        "He",
+        "talks",
+        "about",
+        "the",
+        "city",
+        "as",
+        "if",
+        "he",
+        "had",
+        "been",
+        "there"
+      ],
+      "note": "[B2-虚拟 5/8] as if/though 虚拟：与过去事实相反用 had done（与现在相反用过去式/were）"
+    },
+    {
+      "id": "en_sent_1798523814051_49",
+      "subdeck": "B2",
+      "zh": "医生建议他每天走五千步",
+      "chunks": [
+        "The",
+        "doctor",
+        "suggested",
+        "that",
+        "he",
+        "should",
+        "walk",
+        "five",
+        "thousand",
+        "steps",
+        "daily"
+      ],
+      "note": "[B2-虚拟 6/8] 建议/要求类虚拟：suggest/demand/insist/order + that + (should) + V 原形"
+    },
+    {
+      "id": "en_sent_1798523814051_50",
+      "subdeck": "B2",
+      "zh": "我们该认真开始准备这场考试了",
+      "chunks": [
+        "It",
+        "is",
+        "high",
+        "time",
+        "we",
+        "started",
+        "preparing",
+        "for",
+        "this",
+        "exam"
+      ],
+      "note": "[B2-虚拟 7/8] 固定虚拟句型：It is (high/about) time (that) + 主语 + 过去式（或 should + V）"
+    },
+    {
+      "id": "en_sent_1798523814051_51",
+      "subdeck": "B2",
+      "zh": "没有你的帮助我不可能完成这项任务",
+      "chunks": [
+        "Without",
+        "your",
+        "help",
+        "I",
+        "could",
+        "not",
+        "have",
+        "finished",
+        "this",
+        "task"
+      ],
+      "note": "[B2-虚拟 8/8] 含蓄虚拟条件：without/but for + 名词，主句直接用 would/could (have) + V"
+    },
+    {
+      "id": "en_sent_1798523814051_52",
+      "subdeck": "B2",
+      "zh": "你练习得越多英语就会说得越流利",
+      "chunks": [
+        "The",
+        "more",
+        "you",
+        "practice",
+        "the",
+        "more",
+        "fluently",
+        "you",
+        "will",
+        "speak"
+      ],
+      "note": "[B2-比较程度 1/4] 双比较级：The + 比较级 + 主谓, the + 比较级 + 主谓（书面在 practice 后加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814051_53",
+      "subdeck": "B2",
+      "zh": "那是一部如此精彩的电影我看了两遍",
+      "chunks": [
+        "It",
+        "was",
+        "such",
+        "a",
+        "great",
+        "movie",
+        "that",
+        "I",
+        "watched",
+        "it",
+        "twice"
+      ],
+      "note": "[B2-比较程度 2/4] 名词结果状语：such (a/an) + adj. + 名词 + that + 从句（对比 so + adj./adv.）"
+    },
+    {
+      "id": "en_sent_1798523814051_54",
+      "subdeck": "B2",
+      "zh": "这个新房间是旧房间的两倍大",
+      "chunks": [
+        "This",
+        "new",
+        "room",
+        "is",
+        "twice",
+        "as",
+        "big",
+        "as",
+        "the",
+        "old",
+        "one"
+      ],
+      "note": "[B2-比较程度 3/4] 倍数比较：倍数(twice/three times) + as + 原级 + as（或 + 比较级 + than）"
+    },
+    {
+      "id": "en_sent_1798523814051_55",
+      "subdeck": "B2",
+      "zh": "她已经足够成熟可以自己做决定",
+      "chunks": [
+        "She",
+        "is",
+        "old",
+        "enough",
+        "to",
+        "make",
+        "her",
+        "own",
+        "decisions"
+      ],
+      "note": "[B2-比较程度 4/4] enough 后置：adj./adv. + enough + (for sb.) + to do"
+    },
+    {
+      "id": "en_sent_1798523814051_56",
+      "subdeck": "B2",
+      "zh": "我现在真正需要的只是一杯热茶",
+      "chunks": [
+        "All",
+        "I",
+        "need",
+        "right",
+        "now",
+        "is",
+        "a",
+        "cup",
+        "of",
+        "hot",
+        "tea"
+      ],
+      "note": "[B2-强调倒装 1/8] 伪分裂句：All/What + 从句 + be + 焦点成分"
+    },
+    {
+      "id": "en_sent_1798523814051_57",
+      "subdeck": "B2",
+      "zh": "他不仅会说英语还会说日语",
+      "chunks": [
+        "Not",
+        "only",
+        "does",
+        "he",
+        "speak",
+        "English",
+        "but",
+        "he",
+        "also",
+        "speaks",
+        "Japanese"
+      ],
+      "note": "[B2-强调倒装 2/8] 否定并列倒装：Not only + 助动词 + 主语 + V（后半句正常语序，书面在 but 前加逗号）"
+    },
+    {
+      "id": "en_sent_1798523814051_58",
+      "subdeck": "B2",
+      "zh": "我从来没有见过如此壮观的夜景",
+      "chunks": [
+        "Never",
+        "have",
+        "I",
+        "seen",
+        "such",
+        "an",
+        "amazing",
+        "night",
+        "view"
+      ],
+      "note": "[B2-强调倒装 3/8] 否定词句首倒装：Never/Seldom/Rarely/Little + 助动词/情态 + 主语 + 谓语"
+    },
+    {
+      "id": "en_sent_1798523814051_59",
+      "subdeck": "B2",
+      "zh": "只有用这种方法你才能解决问题",
+      "chunks": [
+        "Only",
+        "in",
+        "this",
+        "way",
+        "can",
+        "you",
+        "solve",
+        "the",
+        "problem"
+      ],
+      "note": "[B2-强调倒装 4/8] Only 倒装：Only + 状语(介短/副词/从句) + 助动词/情态 + 主语 + V"
+    },
+    {
+      "id": "en_sent_1798523814051_60",
+      "subdeck": "B2",
+      "zh": "他跑得如此之快以至于没人能追上",
+      "chunks": [
+        "So",
+        "fast",
+        "did",
+        "he",
+        "run",
+        "that",
+        "nobody",
+        "could",
+        "catch",
+        "up"
+      ],
+      "note": "[B2-强调倒装 5/8] so 句首倒装：So + adj./adv. + 助动词 + 主语 + V + that 从句"
+    },
+    {
+      "id": "en_sent_1798523814051_61",
+      "subdeck": "B2",
+      "zh": "过马路时你一定要注意车辆",
+      "chunks": [
+        "When",
+        "crossing",
+        "the",
+        "street",
+        "you",
+        "must",
+        "watch",
+        "for",
+        "cars"
+      ],
+      "note": "[B2-强调倒装 6/8] 状语从句省略：主语一致时 when/while/though + V-ing/V-pp/adj.（省主语和 be）"
+    },
+    {
+      "id": "en_sent_1798523814051_62",
+      "subdeck": "B2",
+      "zh": "昨晚我确实给你发过一条消息",
+      "chunks": [
+        "I",
+        "did",
+        "send",
+        "you",
+        "a",
+        "message",
+        "last",
+        "night"
+      ],
+      "note": "[B2-强调倒装 7/8] 助动词强调谓语：do/does/did + V 原形（意为“确实/真的”）"
+    },
+    {
+      "id": "en_sent_1798523814051_63",
+      "subdeck": "B2",
+      "zh": "山顶上矗立着一座古老的塔",
+      "chunks": [
+        "On",
+        "the",
+        "top",
+        "of",
+        "the",
+        "hill",
+        "stands",
+        "an",
+        "old",
+        "tower"
+      ],
+      "note": "[B2-强调倒装 8/8] 完全倒装：方位介短/副词 + 不及物动词 + 名词主语"
     }
   ],
   "progress": {
@@ -3293,10 +5204,152 @@
       "due_at": 1798599436451,
       "ease_factor": 2.3,
       "correct_count": 4
+    },
+    "en_sent_1798523553014_0": {
+      "card_id": "en_sent_1798523553014_0",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798610603345,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553014_1": {
+      "card_id": "en_sent_1798523553014_1",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798610610656,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553014_2": {
+      "card_id": "en_sent_1798523553014_2",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798610612663,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553015_3": {
+      "card_id": "en_sent_1798523553015_3",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798610651296,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553015_4": {
+      "card_id": "en_sent_1798523553015_4",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798611915923,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553015_5": {
+      "card_id": "en_sent_1798523553015_5",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "starred": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798611987250
+    },
+    "en_sent_1798523553015_6": {
+      "card_id": "en_sent_1798523553015_6",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798612091809,
+      "ease_factor": 2.3,
+      "starred": 1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553015_7": {
+      "card_id": "en_sent_1798523553015_7",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798612178448,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553015_8": {
+      "card_id": "en_sent_1798523553015_8",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613376734,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553015_9": {
+      "card_id": "en_sent_1798523553015_9",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613463619,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_10": {
+      "card_id": "en_sent_1798523553016_10",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613472814,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_11": {
+      "card_id": "en_sent_1798523553016_11",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798613473739
     }
   },
   "rules": {
-    "default_session_size": 5,
+    "default_session_size": 8,
     "requeue_gap": 3,
     "mastery_target": 4,
     "review_mode": "classic",
@@ -3323,13 +5376,13 @@
   },
   "uiSettings": {
     "theme": "light",
-    "selectedSubdeck": "口语",
-    "sessionSize": 5,
+    "selectedSubdeck": "B1",
+    "sessionSize": 8,
     "reviewModeQuick": "classic",
-    "allFilterSubdeck": "读后续写",
-    "importSubdeck": "口语",
+    "allFilterSubdeck": "B2",
+    "importSubdeck": "B2",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-29T02:57:22.854Z"
+    "lastSyncedAt": "2026-12-29T06:51:14.607Z"
   }
 }

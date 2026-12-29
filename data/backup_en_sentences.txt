@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-29T06:51:14.607Z",
+  "exported_at": "2026-12-29T07:29:18.036Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -5346,6 +5346,287 @@
       "interval_days": 1,
       "ease_factor": 2.5,
       "due_at": 1798613473739
+    },
+    "en_sent_1798523553016_12": {
+      "card_id": "en_sent_1798523553016_12",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613804371,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_13": {
+      "starred": 1,
+      "card_id": "en_sent_1798523553016_13",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 6,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613899162,
+      "ease_factor": 2.3
+    },
+    "en_sent_1798523553016_14": {
+      "starred": 1,
+      "card_id": "en_sent_1798523553016_14",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613828024,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_15": {
+      "card_id": "en_sent_1798523553016_15",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798613835079
+    },
+    "en_sent_1798523553016_16": {
+      "starred": 1,
+      "card_id": "en_sent_1798523553016_16",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798613951381,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_17": {
+      "card_id": "en_sent_1798523553016_17",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798614023952
+    },
+    "en_sent_1798523553016_18": {
+      "card_id": "en_sent_1798523553016_18",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798614029318
+    },
+    "en_sent_1798523553016_19": {
+      "card_id": "en_sent_1798523553016_19",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614038779,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_20": {
+      "card_id": "en_sent_1798523553016_20",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614446378,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_21": {
+      "card_id": "en_sent_1798523553016_21",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798614493736
+    },
+    "en_sent_1798523553016_22": {
+      "card_id": "en_sent_1798523553016_22",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614475450,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_23": {
+      "starred": 1,
+      "card_id": "en_sent_1798523553016_23",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614429177,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_24": {
+      "card_id": "en_sent_1798523553016_24",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614594270,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_25": {
+      "card_id": "en_sent_1798523553016_25",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614722879,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553016_26": {
+      "card_id": "en_sent_1798523553016_26",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 3,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614862069,
+      "ease_factor": 1.9,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_27": {
+      "card_id": "en_sent_1798523553017_27",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798614860871,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_28": {
+      "card_id": "en_sent_1798523553017_28",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798615393454,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_29": {
+      "card_id": "en_sent_1798523553017_29",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798615411148,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_30": {
+      "card_id": "en_sent_1798523553017_30",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798615473604,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_31": {
+      "card_id": "en_sent_1798523553017_31",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798615430492,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_32": {
+      "card_id": "en_sent_1798523553017_32",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798615625403
+    },
+    "en_sent_1798523553017_33": {
+      "card_id": "en_sent_1798523553017_33",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798615724289,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_34": {
+      "card_id": "en_sent_1798523553017_34",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798615752955,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523553017_35": {
+      "starred": 1,
+      "card_id": "en_sent_1798523553017_35",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798615736508
     }
   },
   "rules": {
@@ -5383,6 +5664,6 @@
     "importSubdeck": "B2",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-29T06:51:14.607Z"
+    "lastSyncedAt": "2026-12-29T07:29:18.036Z"
   }
 }

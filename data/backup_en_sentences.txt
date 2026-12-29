@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-29T01:48:23.757Z",
+  "exported_at": "2026-12-29T02:57:22.854Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -3065,9 +3065,13 @@
     },
     "en_sent_1798356846393_5": {
       "card_id": "en_sent_1798356846393_5",
-      "streak": 1,
-      "mastered": 0,
-      "correct_count": 1
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798595953391
     },
     "en_sent_1798342745149_6": {
       "card_id": "en_sent_1798342745149_6",
@@ -3183,15 +3187,112 @@
     },
     "en_sent_1798342745150_14": {
       "card_id": "en_sent_1798342745150_14",
-      "streak": 0,
-      "mastered": 0,
+      "streak": 4,
+      "mastered": 1,
       "lapsed": true,
-      "lapses": 5,
-      "reps": 0,
-      "interval_days": 0,
-      "due_at": 0,
-      "ease_factor": 1.5,
-      "starred": 1
+      "lapses": 8,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798595610257,
+      "ease_factor": 1.3,
+      "starred": 1,
+      "correct_count": 6
+    },
+    "en_sent_1798356846393_6": {
+      "card_id": "en_sent_1798356846393_6",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798595957198,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_7": {
+      "card_id": "en_sent_1798356846393_7",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798595966448,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_8": {
+      "card_id": "en_sent_1798356846393_8",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798595993068,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_9": {
+      "card_id": "en_sent_1798356846393_9",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 3,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798599399445,
+      "ease_factor": 1.9,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_10": {
+      "card_id": "en_sent_1798356846393_10",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798599415971,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_11": {
+      "card_id": "en_sent_1798356846393_11",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798599441957,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_12": {
+      "card_id": "en_sent_1798356846393_12",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798599429849,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798356846393_13": {
+      "card_id": "en_sent_1798356846393_13",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798599436451,
+      "ease_factor": 2.3,
+      "correct_count": 4
     }
   },
   "rules": {
@@ -3222,13 +3323,13 @@
   },
   "uiSettings": {
     "theme": "light",
-    "selectedSubdeck": "作文",
+    "selectedSubdeck": "口语",
     "sessionSize": 5,
     "reviewModeQuick": "classic",
     "allFilterSubdeck": "读后续写",
     "importSubdeck": "口语",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-29T01:48:23.757Z"
+    "lastSyncedAt": "2026-12-29T02:57:22.854Z"
   }
 }

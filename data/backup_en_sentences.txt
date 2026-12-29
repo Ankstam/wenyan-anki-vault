@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2026-12-28T22:47:39.096Z",
+  "exported_at": "2026-12-29T01:48:23.757Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -3127,15 +3127,15 @@
     },
     "en_sent_1798342745150_10": {
       "card_id": "en_sent_1798342745150_10",
-      "streak": 0,
-      "mastered": 0,
+      "streak": 4,
+      "mastered": 1,
       "lapsed": true,
       "lapses": 3,
-      "reps": 0,
-      "interval_days": 0,
-      "due_at": 0,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798592068089,
       "ease_factor": 1.9,
-      "correct_count": 4,
+      "correct_count": 8,
       "starred": 0,
       "relearn_priority": 1798497967253
     },
@@ -3169,17 +3169,29 @@
     },
     "en_sent_1798342745150_13": {
       "card_id": "en_sent_1798342745150_13",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798592094860,
+      "ease_factor": 1.7,
+      "correct_count": 8,
+      "starred": 0,
+      "relearn_priority": 1798498056268
+    },
+    "en_sent_1798342745150_14": {
+      "card_id": "en_sent_1798342745150_14",
       "streak": 0,
       "mastered": 0,
       "lapsed": true,
-      "lapses": 3,
+      "lapses": 5,
       "reps": 0,
       "interval_days": 0,
       "due_at": 0,
-      "ease_factor": 1.9,
-      "correct_count": 4,
-      "starred": 0,
-      "relearn_priority": 1798498056268
+      "ease_factor": 1.5,
+      "starred": 1
     }
   },
   "rules": {
@@ -3217,6 +3229,6 @@
     "importSubdeck": "口语",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2026-12-28T22:47:39.096Z"
+    "lastSyncedAt": "2026-12-29T01:48:23.757Z"
   }
 }

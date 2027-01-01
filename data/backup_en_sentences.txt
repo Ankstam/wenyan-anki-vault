@@ -1,6 +1,6 @@
 {
   "schema": "en_sentence_backup_v1",
-  "exported_at": "2027-01-01T08:34:35.165Z",
+  "exported_at": "2027-01-01T10:38:48.587Z",
   "cards": [
     {
       "id": "en_sent_1798342745149_0",
@@ -6602,10 +6602,157 @@
       "due_at": 1798878872667,
       "ease_factor": 2.3,
       "correct_count": 4
+    },
+    "en_sent_1798523814051_52": {
+      "starred": 1,
+      "card_id": "en_sent_1798523814051_52",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 5,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798880440437,
+      "ease_factor": 1.5,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_53": {
+      "card_id": "en_sent_1798523814051_53",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798880437798,
+      "ease_factor": 1.7,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_54": {
+      "card_id": "en_sent_1798523814051_54",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798880439539,
+      "ease_factor": 2.1,
+      "correct_count": 6
+    },
+    "en_sent_1798523814051_55": {
+      "card_id": "en_sent_1798523814051_55",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798880434969,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_56": {
+      "card_id": "en_sent_1798523814051_56",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798880825614,
+      "ease_factor": 2.1,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_57": {
+      "card_id": "en_sent_1798523814051_57",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798886307350,
+      "ease_factor": 1.7,
+      "correct_count": 8
+    },
+    "en_sent_1798523814051_58": {
+      "starred": 1,
+      "card_id": "en_sent_1798523814051_58",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798880861402,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_59": {
+      "card_id": "en_sent_1798523814051_59",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798885827333,
+      "ease_factor": 2.1,
+      "starred": 1,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_60": {
+      "starred": 1,
+      "card_id": "en_sent_1798523814051_60",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 8,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798886310222,
+      "ease_factor": 1.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_61": {
+      "card_id": "en_sent_1798523814051_61",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 1,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798886274251,
+      "ease_factor": 2.3,
+      "correct_count": 4
+    },
+    "en_sent_1798523814051_62": {
+      "starred": 1,
+      "card_id": "en_sent_1798523814051_62",
+      "streak": 4,
+      "mastered": 1,
+      "correct_count": 4,
+      "reps": 1,
+      "interval_days": 1,
+      "ease_factor": 2.5,
+      "due_at": 1798886308404
+    },
+    "en_sent_1798523814051_63": {
+      "card_id": "en_sent_1798523814051_63",
+      "streak": 4,
+      "mastered": 1,
+      "lapsed": true,
+      "lapses": 2,
+      "reps": 1,
+      "interval_days": 1,
+      "due_at": 1798886327810,
+      "ease_factor": 2.1,
+      "correct_count": 4
     }
   },
   "rules": {
-    "default_session_size": 10,
+    "default_session_size": 13,
     "requeue_gap": 3,
     "mastery_target": 4,
     "review_mode": "classic",
@@ -6633,12 +6780,12 @@
   "uiSettings": {
     "theme": "light",
     "selectedSubdeck": "B2",
-    "sessionSize": 10,
+    "sessionSize": 13,
     "reviewModeQuick": "classic",
     "allFilterSubdeck": "B2",
     "importSubdeck": "B2",
     "importDelimiterType": "\\t",
     "importCustomDelimiter": "",
-    "lastSyncedAt": "2027-01-01T08:34:35.165Z"
+    "lastSyncedAt": "2027-01-01T10:38:48.587Z"
   }
 }
